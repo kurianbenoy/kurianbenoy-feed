@@ -1,0 +1,51 @@
+---
+import Base from "../layouts/Base.astro";
+import { getSources, topicName } from "../data/load.ts";
+import { shortDate } from "../data/format.ts";
+
+const { sources } = getSources();
+const groups = [
+  { title: "People you follow", list: sources.filter((s) => s.follow) },
+  { title: "Fast sources", list: sources.filter((s) => !s.follow && s.speed === "fast") },
+  { title: "Slow sources", list: sources.filter((s) => !s.follow && s.speed === "slow") },
+  { title: "Papers", list: sources.filter((s) => !s.follow && s.speed === "papers") },
+];
+const failing = sources.filter((s) => s.failing);
+---
+
+<Base title="Sources">
+  <h1>Sources</h1>
+  <p class="note">
+    {sources.filter((s) => s.status === "active").length} sources, listed in <code>data/sources.json</code>.{" "}
+    {failing.length ? `${failing.length} failing.` : "None failing."}
+  </p>
+  {
+    groups.map((g) => (
+      <section class="srcgroup">
+        <h2>{g.title}</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col">Topics</th>
+              <th scope="col">Last read</th>
+            </tr>
+          </thead>
+          <tbody>
+            {g.list.map((s) => (
+              <tr class:list={{ failing: s.failing }}>
+                <td>
+                  <a href={s.site_url}>{s.name}</a>
+                  {s.status === "paused" && <span class="tag">paused</span>}
+                  {s.failing && <span class="tag bad">failing: {s.last_error}</span>}
+                </td>
+                <td>{s.topics.map(topicName).join(", ")}</td>
+                <td>{s.last_ok_at ? shortDate(s.last_ok_at) : "never"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    ))
+  }
+</Base>

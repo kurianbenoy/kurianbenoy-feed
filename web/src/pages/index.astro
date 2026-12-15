@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import DayView from "../components/DayView.astro";
+import { getToday } from "../data/load.ts";
+import { longDate, timeOfDay } from "../data/format.ts";
+
+const day = getToday();
+---
+
+<Base>
+  <div class="dayhead">
+    <h1>{longDate(day.date)}</h1>
+    <p class="note">
+      Read from {day.source_count} sources, last at {timeOfDay(day.generated_at)} IST.
+      {day.failing_sources.length > 0 && <a href="/sources/">{day.failing_sources.length} failing</a>}
+    </p>
+  </div>
+  <DayView day={day} />
+</Base>

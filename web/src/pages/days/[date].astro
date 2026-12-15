@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../layouts/Base.astro";
+import DayView from "../../components/DayView.astro";
+import { getDays } from "../../data/load.ts";
+import { longDate } from "../../data/format.ts";
+import type { Day } from "../../data/schema.ts";
+
+export const getStaticPaths = (() => getDays().map((day) => ({ params: { date: day.date }, props: { day } }))) satisfies GetStaticPaths;
+
+const { day } = Astro.props as { day: Day };
+---
+
+<Base title={longDate(day.date)}>
+  <div class="dayhead">
+    <h1>{longDate(day.date)}</h1>
+    <p class="note">As it stood at the end of that day. <a href="/days/">All days</a></p>
+  </div>
+  <DayView day={day} />
+</Base>

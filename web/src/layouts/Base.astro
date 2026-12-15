@@ -1,0 +1,58 @@
+---
+import "../styles/site.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = "Kurian's daily reading, sorted by how long you have." } = Astro.props;
+const fullTitle = title ? `${title} · kurianbenoy-feed` : "kurianbenoy-feed";
+const path = Astro.url.pathname;
+const nav = [
+  { href: "/", label: "Today" },
+  { href: "/days/", label: "Past days" },
+  { href: "/topics/", label: "Topics" },
+  { href: "/sources/", label: "Sources" },
+  { href: "/about/", label: "About" },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="kurianbenoy-feed" href="/feed.xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the reading</a>
+    <header class="masthead">
+      <a class="logo" href="/">kurianbenoy<span>-feed</span></a>
+      <nav aria-label="Main">
+        <ul>
+          {
+            nav.map((n) => (
+              <li>
+                <a href={n.href} aria-current={(n.href === "/" ? path === "/" : path.startsWith(n.href)) ? "page" : undefined}>
+                  {n.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="foot">
+      <p>Every link goes to the original. No tracking, no cookies, no scripts. <a href="/feed.xml">Atom feed</a></p>
+    </footer>
+  </body>
+</html>

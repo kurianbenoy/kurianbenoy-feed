@@ -1,0 +1,43 @@
+---
+import type { Card } from "../data/schema.ts";
+import { host, shortDate } from "../data/format.ts";
+
+interface Props {
+  card: Card;
+  /** "line": one line, for the wire; "read": with the opening line, for long reads, papers and people. */
+  variant?: "line" | "read";
+}
+const { card, variant = "read" } = Astro.props;
+const byline = card.author && !card.source_name.includes(card.author) ? `${card.author}, ${card.source_name}` : card.source_name;
+---
+
+{
+  variant === "line" ? (
+    <li class="line">
+      <a href={card.url}>{card.title}</a>
+      <span class="meta">
+        {card.source_name}
+        {card.paywall && <span class="tag" title="This site may ask for a subscription">{card.paywall}</span>}
+      </span>
+    </li>
+  ) : (
+    <li class="read">
+      <h3>
+        <a href={card.url}>{card.title}</a>
+      </h3>
+      {card.opening_line && (
+        <blockquote cite={card.url}>
+          <p>{card.opening_line}</p>
+        </blockquote>
+      )}
+      <p class="meta">
+        <span>{card.preprint ? card.author || card.source_name : byline}</span>
+        <span>{shortDate(card.published_at)}</span>
+        {card.read_minutes && <span>{card.read_minutes} min read</span>}
+        {card.preprint && <span class="tag">preprint, not peer reviewed</span>}
+        {card.paywall && <span class="tag" title="This site may ask for a subscription">{card.paywall}</span>}
+        <span class="host">{host(card.url)}</span>
+      </p>
+    </li>
+  )
+}

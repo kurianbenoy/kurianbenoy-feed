@@ -1,0 +1,68 @@
+---
+import type { Day } from "../data/schema.ts";
+import Section from "./Section.astro";
+import Item from "./Item.astro";
+
+interface Props {
+  day: Day;
+}
+const { day } = Astro.props;
+---
+
+{
+  day.following.length > 0 ? (
+    <Section id="following" title="From people you follow" time="new" lead>
+      <ul class="reads">
+        {day.following.map((c) => (
+          <Item card={c} />
+        ))}
+      </ul>
+    </Section>
+  ) : (
+    <Section id="following" title="From people you follow" time="new" lead>
+      <p class="empty">Nothing new from the people you follow this week.</p>
+    </Section>
+  )
+}
+
+<Section id="new" title="What's new" time="1′" note="The last three days, a line at a time.">
+  {
+    day.new.length ? (
+      <ul class="lines">
+        {day.new.map((c) => (
+          <Item card={c} variant="line" />
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">Nothing new from the fast sources.</p>
+    )
+  }
+</Section>
+
+<Section id="long-reads" title="Long reads" time="10′" note="Each opens with the writer's own first words.">
+  {
+    day.long_reads.length ? (
+      <ul class="reads">
+        {day.long_reads.map((c) => (
+          <Item card={c} />
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">No long reads in the last two weeks.</p>
+    )
+  }
+</Section>
+
+<Section id="papers" title="Papers" time="10′" note="New on arXiv in speech, audio and Indic languages. Opening line from the abstract.">
+  {
+    day.papers.length ? (
+      <ul class="reads">
+        {day.papers.map((c) => (
+          <Item card={c} />
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">No matching papers in the last three days.</p>
+    )
+  }
+</Section>

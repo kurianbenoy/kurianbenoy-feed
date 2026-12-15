@@ -1,0 +1,1071 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15",
+  "topics": [
+    {
+      "slug": "ai-ml",
+      "name": "AI and machine learning"
+    },
+    {
+      "slug": "speech-audio",
+      "name": "Speech and audio"
+    },
+    {
+      "slug": "indic-malayalam",
+      "name": "Indic and Malayalam language tech"
+    },
+    {
+      "slug": "markets-india",
+      "name": "Indian markets"
+    },
+    {
+      "slug": "markets-us",
+      "name": "US markets"
+    },
+    {
+      "slug": "personal-finance",
+      "name": "Personal finance"
+    },
+    {
+      "slug": "open-source",
+      "name": "Open source"
+    },
+    {
+      "slug": "python-devtools",
+      "name": "Python and developer tools"
+    }
+  ],
+  "paper_keywords": {
+    "speech-audio": [
+      "speech",
+      "asr",
+      "tts",
+      "text-to-speech",
+      "speech recognition",
+      "spoken",
+      "audio",
+      "voice",
+      "speaker",
+      "whisper",
+      "phoneme",
+      "prosody"
+    ],
+    "indic-malayalam": [
+      "malayalam",
+      "indic",
+      "indian language",
+      "hindi",
+      "tamil",
+      "telugu",
+      "kannada",
+      "bengali",
+      "marathi",
+      "dravidian",
+      "code-mixed",
+      "code-switch"
+    ]
+  },
+  "sources": [
+    {
+      "id": "jason-braganza",
+      "name": "Jason Braganza (Janusworx)",
+      "kind": "feed",
+      "feed_url": "https://janusworx.com/personal/index.xml",
+      "site_url": "https://janusworx.com/personal/",
+      "speed": "slow",
+      "topics": [
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Jason Braganza"
+    },
+    {
+      "id": "santhosh-thottingal",
+      "name": "Santhosh Thottingal",
+      "kind": "feed",
+      "feed_url": "https://thottingal.in/index.xml",
+      "site_url": "https://thottingal.in/",
+      "speed": "slow",
+      "topics": [
+        "indic-malayalam",
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Santhosh Thottingal"
+    },
+    {
+      "id": "kavya-manohar",
+      "name": "Kavya Manohar",
+      "kind": "feed",
+      "feed_url": "https://kavyamanohar.com/index.xml",
+      "site_url": "https://kavyamanohar.com/",
+      "speed": "slow",
+      "topics": [
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Kavya Manohar"
+    },
+    {
+      "id": "mr-money-mustache",
+      "name": "Mr. Money Mustache",
+      "kind": "feed",
+      "feed_url": "https://www.mrmoneymustache.com/feed/",
+      "site_url": "https://www.mrmoneymustache.com/blog/",
+      "speed": "slow",
+      "topics": [
+        "personal-finance"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Mr. Money Mustache"
+    },
+    {
+      "id": "alex-strick-technical",
+      "name": "Alex Strick van Linschoten (technical)",
+      "kind": "feed",
+      "feed_url": "https://alexstrick.com/technical.xml",
+      "site_url": "https://alexstrick.com/all.html",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Alex Strick van Linschoten"
+    },
+    {
+      "id": "alex-strick-personal",
+      "name": "Alex Strick van Linschoten (personal)",
+      "kind": "feed",
+      "feed_url": "https://alexstrick.com/personal.xml",
+      "site_url": "https://alexstrick.com/all.html",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Alex Strick van Linschoten"
+    },
+    {
+      "id": "himansu-didwania",
+      "name": "Himansu Didwania",
+      "kind": "feed",
+      "feed_url": "https://hdidwania.github.io/rss.xml",
+      "site_url": "https://hdidwania.github.io/",
+      "speed": "slow",
+      "topics": [
+        "speech-audio",
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Himansu Didwania"
+    },
+    {
+      "id": "neha-sharma",
+      "name": "Neha Sharma",
+      "kind": "sitemap",
+      "feed_url": "https://nehasharma.dev/sitemap.xml",
+      "site_url": "https://nehasharma.dev/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Neha Sharma",
+      "include": "^https://nehasharma\\.dev/posts/"
+    },
+    {
+      "id": "sv-praveen",
+      "name": "SV Praveen",
+      "kind": "page_links",
+      "feed_url": "https://svp19.github.io/",
+      "site_url": "https://svp19.github.io/",
+      "speed": "slow",
+      "topics": [
+        "speech-audio",
+        "indic-malayalam"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "SV Praveen",
+      "exclude": "(twitter\\.com|x\\.com|linkedin\\.com|github\\.com/svp19$|stackoverflow\\.com|kaggle\\.com|fonts\\.|cdn\\.|\\.css|\\.svg|\\.png|\\.jpg|#)"
+    },
+    {
+      "id": "rachel-thomas",
+      "name": "Rachel Thomas",
+      "kind": "feed",
+      "feed_url": "https://rachel.fast.ai/index.xml",
+      "site_url": "https://rachel.fast.ai/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Rachel Thomas"
+    },
+    {
+      "id": "jeremy-howard",
+      "name": "Jeremy Howard",
+      "kind": "feed",
+      "feed_url": "https://jeremy.fast.ai/feed.xml",
+      "site_url": "https://jeremy.fast.ai/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Jeremy Howard"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "kind": "feed",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "site_url": "https://simonwillison.net/",
+      "speed": "fast",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Simon Willison"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face blog",
+      "kind": "feed",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "site_url": "https://huggingface.co/blog",
+      "speed": "fast",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research blog",
+      "kind": "feed",
+      "feed_url": "https://research.google/blog/rss/",
+      "site_url": "https://research.google/blog/",
+      "speed": "fast",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind blog",
+      "kind": "feed",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "site_url": "https://deepmind.google/discover/blog/",
+      "speed": "fast",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "kind": "feed",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "site_url": "https://openai.com/news/",
+      "speed": "fast",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "lilian-weng",
+      "name": "Lil'Log",
+      "kind": "feed",
+      "feed_url": "https://lilianweng.github.io/index.xml",
+      "site_url": "https://lilianweng.github.io/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Lilian Weng"
+    },
+    {
+      "id": "sebastian-raschka",
+      "name": "Ahead of AI",
+      "kind": "feed",
+      "feed_url": "https://magazine.sebastianraschka.com/feed",
+      "site_url": "https://magazine.sebastianraschka.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Sebastian Raschka"
+    },
+    {
+      "id": "fastai",
+      "name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "kind": "feed",
+      "feed_url": "https://www.fast.ai/index.xml",
+      "site_url": "https://www.fast.ai/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "answer-ai",
+      "name": "Answer.AI",
+      "kind": "feed",
+      "feed_url": "https://www.answer.ai/index.xml",
+      "site_url": "https://www.answer.ai/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "eugene-yan",
+      "name": "Eugene Yan",
+      "kind": "feed",
+      "feed_url": "https://eugeneyan.com/rss/",
+      "site_url": "https://eugeneyan.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Eugene Yan"
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "kind": "feed",
+      "feed_url": "https://www.interconnects.ai/feed",
+      "site_url": "https://www.interconnects.ai/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Nathan Lambert"
+    },
+    {
+      "id": "hamel-husain",
+      "name": "Hamel Husain",
+      "kind": "feed",
+      "feed_url": "https://hamel.dev/index.xml",
+      "site_url": "https://hamel.dev/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Hamel Husain"
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "kind": "feed",
+      "feed_url": "https://jack-clark.net/feed/",
+      "site_url": "https://jack-clark.net/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Jack Clark"
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "kind": "feed",
+      "feed_url": "https://www.latent.space/feed",
+      "site_url": "https://www.latent.space/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "karpathy",
+      "name": "Andrej Karpathy",
+      "kind": "feed",
+      "feed_url": "https://karpathy.bearblog.dev/feed/",
+      "site_url": "https://karpathy.bearblog.dev/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Andrej Karpathy"
+    },
+    {
+      "id": "one-useful-thing",
+      "name": "One Useful Thing",
+      "kind": "feed",
+      "feed_url": "https://www.oneusefulthing.org/feed",
+      "site_url": "https://www.oneusefulthing.org/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Ethan Mollick"
+    },
+    {
+      "id": "smc-blog",
+      "name": "Swathanthra Malayalam Computing",
+      "kind": "feed",
+      "feed_url": "https://blog.smc.org.in/feed/",
+      "site_url": "https://blog.smc.org.in/",
+      "speed": "slow",
+      "topics": [
+        "indic-malayalam",
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "python-insider",
+      "name": "Python Insider",
+      "kind": "feed",
+      "feed_url": "https://blog.python.org/feeds/posts/default",
+      "site_url": "https://blog.python.org/",
+      "speed": "fast",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "psf-news",
+      "name": "Python Software Foundation News",
+      "kind": "feed",
+      "feed_url": "https://pyfound.blogspot.com/feeds/posts/default",
+      "site_url": "https://pyfound.blogspot.com/",
+      "speed": "fast",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "pypi-blog",
+      "name": "PyPI blog",
+      "kind": "feed",
+      "feed_url": "https://blog.pypi.org/feed_rss_created.xml",
+      "site_url": "https://blog.pypi.org/",
+      "speed": "fast",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "astral",
+      "name": "Astral blog",
+      "kind": "feed",
+      "feed_url": "https://astral.sh/blog/rss.xml",
+      "site_url": "https://astral.sh/blog",
+      "speed": "fast",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "github-blog",
+      "name": "The GitHub Blog",
+      "kind": "feed",
+      "feed_url": "https://github.blog/feed/",
+      "site_url": "https://github.blog/",
+      "speed": "fast",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "lwn",
+      "name": "LWN.net headlines",
+      "kind": "feed",
+      "feed_url": "https://lwn.net/headlines/rss",
+      "site_url": "https://lwn.net/",
+      "speed": "fast",
+      "topics": [
+        "open-source"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "lobsters",
+      "name": "Lobsters",
+      "kind": "feed",
+      "feed_url": "https://lobste.rs/rss",
+      "site_url": "https://lobste.rs/",
+      "speed": "fast",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "hacker-news-300",
+      "name": "Hacker News (300+ points)",
+      "kind": "feed",
+      "feed_url": "https://hnrss.org/frontpage?points=300",
+      "site_url": "https://news.ycombinator.com/",
+      "speed": "fast",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "real-python",
+      "name": "Real Python",
+      "kind": "feed",
+      "feed_url": "https://realpython.com/atom.xml",
+      "site_url": "https://realpython.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "julia-evans",
+      "name": "Julia Evans",
+      "kind": "feed",
+      "feed_url": "https://jvns.ca/atom.xml",
+      "site_url": "https://jvns.ca/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Julia Evans"
+    },
+    {
+      "id": "hynek",
+      "name": "Hynek Schlawack",
+      "kind": "feed",
+      "feed_url": "https://hynek.me/index.xml",
+      "site_url": "https://hynek.me/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Hynek Schlawack"
+    },
+    {
+      "id": "python-speed",
+      "name": "Python⇒Speed",
+      "kind": "feed",
+      "feed_url": "https://pythonspeed.com/atom.xml",
+      "site_url": "https://pythonspeed.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Itamar Turner-Trauring"
+    },
+    {
+      "id": "dan-luu",
+      "name": "Dan Luu",
+      "kind": "feed",
+      "feed_url": "https://danluu.com/atom.xml",
+      "site_url": "https://danluu.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Dan Luu"
+    },
+    {
+      "id": "pragmatic-engineer",
+      "name": "The Pragmatic Engineer",
+      "kind": "feed",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
+      "site_url": "https://newsletter.pragmaticengineer.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Gergely Orosz"
+    },
+    {
+      "id": "swyx",
+      "name": "swyx",
+      "kind": "feed",
+      "feed_url": "https://www.swyx.io/rss.xml",
+      "site_url": "https://www.swyx.io/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "swyx"
+    },
+    {
+      "id": "damodaran",
+      "name": "Musings on Markets",
+      "kind": "feed",
+      "feed_url": "https://aswathdamodaran.blogspot.com/feeds/posts/default",
+      "site_url": "https://aswathdamodaran.blogspot.com/",
+      "speed": "slow",
+      "topics": [
+        "markets-us",
+        "markets-india"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Aswath Damodaran"
+    },
+    {
+      "id": "wealth-common-sense",
+      "name": "A Wealth of Common Sense",
+      "kind": "feed",
+      "feed_url": "https://awealthofcommonsense.com/feed/",
+      "site_url": "https://awealthofcommonsense.com/",
+      "speed": "fast",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Ben Carlson"
+    },
+    {
+      "id": "abnormal-returns",
+      "name": "Abnormal Returns",
+      "kind": "feed",
+      "feed_url": "https://abnormalreturns.com/feed/",
+      "site_url": "https://abnormalreturns.com/",
+      "speed": "fast",
+      "topics": [
+        "markets-us"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "Tadas Viskanta"
+    },
+    {
+      "id": "federal-reserve",
+      "name": "Federal Reserve press releases",
+      "kind": "feed",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "site_url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+      "speed": "fast",
+      "topics": [
+        "markets-us"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "livemint-markets",
+      "name": "Mint: markets",
+      "kind": "feed",
+      "feed_url": "https://www.livemint.com/rss/markets",
+      "site_url": "https://www.livemint.com/market",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "et-markets",
+      "name": "Economic Times: markets",
+      "kind": "feed",
+      "feed_url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+      "site_url": "https://economictimes.indiatimes.com/markets",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "bs-markets",
+      "name": "Business Standard: markets",
+      "kind": "feed",
+      "feed_url": "https://www.business-standard.com/rss/markets-106.rss",
+      "site_url": "https://www.business-standard.com/markets",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "businessline-markets",
+      "name": "BusinessLine: markets",
+      "kind": "feed",
+      "feed_url": "https://www.thehindubusinessline.com/markets/feeder/default.rss",
+      "site_url": "https://www.thehindubusinessline.com/markets/",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "rbi-press",
+      "name": "RBI press releases",
+      "kind": "feed",
+      "feed_url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "site_url": "https://www.rbi.org.in/",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "sebi",
+      "name": "SEBI updates",
+      "kind": "feed",
+      "feed_url": "https://www.sebi.gov.in/sebirss.xml",
+      "site_url": "https://www.sebi.gov.in/",
+      "speed": "fast",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "zerodha-z-connect",
+      "name": "Z-Connect by Zerodha",
+      "kind": "feed",
+      "feed_url": "https://zerodha.com/z-connect/feed",
+      "site_url": "https://zerodha.com/z-connect/",
+      "speed": "slow",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "freefincal",
+      "name": "freefincal",
+      "kind": "feed",
+      "feed_url": "https://freefincal.com/feed/",
+      "site_url": "https://freefincal.com/",
+      "speed": "slow",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15",
+      "author": "M. Pattabiraman"
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "kind": "feed",
+      "feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "site_url": "https://arxiv.org/list/cs.CL/new",
+      "speed": "papers",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "arxiv-eess-as",
+      "name": "arXiv eess.AS",
+      "kind": "feed",
+      "feed_url": "https://rss.arxiv.org/rss/eess.AS",
+      "site_url": "https://arxiv.org/list/eess.AS/new",
+      "speed": "papers",
+      "topics": [
+        "speech-audio"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "arxiv-cs-sd",
+      "name": "arXiv cs.SD",
+      "kind": "feed",
+      "feed_url": "https://rss.arxiv.org/rss/cs.SD",
+      "site_url": "https://arxiv.org/list/cs.SD/new",
+      "speed": "papers",
+      "topics": [
+        "speech-audio"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "kind": "feed",
+      "feed_url": "https://rss.arxiv.org/rss/cs.LG",
+      "site_url": "https://arxiv.org/list/cs.LG/new",
+      "speed": "papers",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-15"
+    }
+  ]
+}

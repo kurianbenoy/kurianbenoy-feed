@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>A Blog</title><link>https://blog.example.com/</link>
+<item><title>A long essay</title><link>https://blog.example.com/essay?utm_source=rss</link>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<content:encoded><![CDATA[<p>Short.</p><p>The river was higher than anyone in the village remembered. We walked to the bridge anyway.</p><p>LONGTEXT</p>]]></content:encoded></item>
+<item><title>A note</title><link>https://blog.example.com/note</link><pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate><description>A short note.</description></item>
+<item><title></title><link>https://blog.example.com/untitled</link></item>
+</channel></rss>

@@ -1,0 +1,22 @@
+---
+import Base from "../../layouts/Base.astro";
+import { allCards, getSources } from "../../data/load.ts";
+
+const { topics } = getSources();
+const cards = allCards();
+const count = (slug: string) => cards.filter((c) => c.topics.includes(slug)).length;
+---
+
+<Base title="Topics">
+  <h1>Topics</h1>
+  <ul class="daylist">
+    {
+      Object.entries(topics).map(([slug, name]) => (
+        <li>
+          <a href={`/topics/${slug}/`}>{name}</a>
+          <span class="meta">{count(slug)} items</span>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

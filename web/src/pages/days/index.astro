@@ -1,0 +1,23 @@
+---
+import Base from "../../layouts/Base.astro";
+import { getDays } from "../../data/load.ts";
+import { longDate } from "../../data/format.ts";
+
+const days = getDays();
+---
+
+<Base title="Past days">
+  <h1>Past days</h1>
+  <ul class="daylist">
+    {
+      days.map((d) => (
+        <li>
+          <a href={`/days/${d.date}/`}>{longDate(d.date)}</a>
+          <span class="meta">
+            {d.following.length} from people you follow · {d.long_reads.length} long reads · {d.papers.length} papers
+          </span>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

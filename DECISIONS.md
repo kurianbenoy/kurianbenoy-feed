@@ -1,0 +1,74 @@
+# Decisions
+
+Numbered and append-only. Each says what was decided, why, and what was rejected. If you reverse
+one, add a new entry that says so.
+
+## 1. Pipeline in Python, site in Astro, joined by JSON files (15 Dec 2026)
+
+The pipeline writes `data/site_cache/*.json`; the static site reads only those, checked by Zod at
+build. Either half can change without the other. Same shape as Pry (its decisions 1 and 3).
+Rejected: one Python program rendering HTML (harder to keep a strict CSP and good templates).
+
+## 2. No language model calls (15 Dec 2026)
+
+The spec asks for near-zero cost and no LLM calls. Ranking is rules: recency, a 1–3 source weight,
+at most 3 items per source per section. Papers are filtered by keywords.
+Rejected for now: LLM topic tagging and ranking.
+
+## 3. People you follow lead the page (15 Dec 2026)
+
+Any new post in the last 7 days from a source with `follow: true` sits above everything else,
+whatever its length or topic. The spec names eight people; all eight are in the registry.
+
+## 4. Sites without a feed are watched (15 Dec 2026)
+
+Neha Sharma's site has no feed but a sitemap: new `/posts/` URLs are new posts. SV Praveen's site has
+no feed or blog page: new links on his home page are shown, minus social and asset links. Himansu
+Didwania's `rss.xml` exists but is empty, so it is read as a feed and will show posts when they
+appear. A watched site's first read records what is already there and shows nothing.
+
+## 5. Only reader is Kurian: no indexing (15 Dec 2026)
+
+Every page has `noindex, nofollow`, `robots.txt` disallows all, and `_headers` sends
+`X-Robots-Tag`. No sitemap.xml.
+
+## 6. No scripts, no outside files (15 Dec 2026)
+
+The site has no JavaScript at all and uses system fonts, so nothing is fetched from another site and
+the CSP can be `default-src 'none'; style-src 'self'; img-src 'self'`. Light and dark follow the
+system setting. Astro telemetry is turned off in every npm script.
+
+## 7. Opening lines are verbatim (15 Dec 2026)
+
+A long read shows the writer's first sentence as written (a sentence under 60 characters takes the
+next one too), at most 280 characters, cut at a word with … when longer. Papers show the first
+sentence of the abstract. Pages of metered or paid sources are never fetched; their feed's own
+text is used if it has any.
+
+## 8. Same story, one headline (15 Dec 2026)
+
+In What's new, two headlines sharing 60% or more of their words count as one story and only the
+better-ranked one is shown. Headlines worded differently still both appear; real clustering waits.
+
+## 9. Undated items on a first read are not news (15 Dec 2026)
+
+RBI and SEBI feeds have no dates. On a source's first read, items without a date are recorded but
+not shown, so a new source does not flood the page with its whole back catalogue.
+
+## 10. State in the Actions cache, output in git (15 Dec 2026)
+
+`data/feed.db` (what was seen, ETags, failure counts) is kept in the GitHub Actions cache; the day
+files in `data/site_cache/` are committed, so the history of every day is in git. If the cache is
+lost, the next run is a first read again: watched sites and undated feeds show nothing new once.
+Rejected for now: Cloudflare R2 for state (Pry uses it; not needed at this size).
+
+## 11. Node 22.23.4 or later (15 Dec 2026)
+
+Astro 7.4.5 and later require it. `.nvmrc` pins 22.24.0, used by CI and by `nvm use`.
+
+## 12. fast.ai, Rachel Thomas, Jeremy Howard and Hamel Husain are followed (15 Dec 2026)
+
+The whole fast.ai blog is followed, as are rachel.fast.ai and Hamel Husain's blog. Jeremy Howard's
+own site has an empty feed (`feed.xml`); it is followed so his posts show if he writes there, but
+today his writing appears on fast.ai and Answer.AI. A post that appears on two followed sites with
+the same headline is shown once.

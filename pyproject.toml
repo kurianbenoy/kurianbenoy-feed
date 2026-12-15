@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kfeed"
+version = "0.1.0"
+description = "kurianbenoy-feed: a personal reading page built from a curated list of sources"
+requires-python = ">=3.11"
+dependencies = ["feedparser==6.0.12"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2"]
+
+[project.scripts]
+kfeed = "kfeed.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kfeed*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

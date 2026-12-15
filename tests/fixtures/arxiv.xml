@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel><title>cs.CL updates on arXiv.org</title><link>http://rss.arxiv.org/rss/cs.CL</link>
+<item><title>Malayalam Speech Recognition at Scale</title><link>https://arxiv.org/abs/2612.00001</link>
+<description>arXiv:2612.00001v1 Announce Type: new
+Abstract: We train an ASR model for Malayalam. It works well.</description>
+<arxiv:announce_type>new</arxiv:announce_type><dc:creator>A. Author, B. Author</dc:creator>
+<pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate></item>
+<item><title>Graph Neural Networks for Molecules</title><link>https://arxiv.org/abs/2612.00002</link>
+<description>arXiv:2612.00002v1 Announce Type: new
+Abstract: We study molecules.</description><arxiv:announce_type>new</arxiv:announce_type>
+<pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate></item>
+<item><title>Indic Tokenizers Revisited</title><link>https://arxiv.org/abs/2612.00003v2</link>
+<description>arXiv:2612.00003v2 Announce Type: replace
+Abstract: Indic text.</description><arxiv:announce_type>replace</arxiv:announce_type>
+<pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate></item>
+</channel></rss>

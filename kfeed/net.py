@@ -1,0 +1,78 @@
+"""Fetching over HTTP with conditional GET and a guard against private addresses.
+
+Every request, and every redirect it follows, must go to a public http(s) address. This stops a
+source entry (or a redirect from one) from making the pipeline read a machine on its own network.
+"""
+
+from __future__ import annotations
+
+import ipaddress
+import socket
+import urllib.error
+import urllib.request
+from dataclasses import dataclass
+from urllib.parse import urlparse
+
+USER_AGENT = "Mozilla/5.0 (compatible; kurianbenoy-feed/0.1; personal feed reader)"
+TIMEOUT_S = 20
+MAX_BYTES = 8 * 1024 * 1024
+
+
+class BlockedURL(ValueError):
+    """The URL is not a public http(s) address."""
+
+
+def check_url(url: str) -> None:
+    p = urlparse(url)
+    if p.scheme not in ("http", "https"):
+        raise BlockedURL(f"scheme not allowed: {p.scheme!r}")
+    host = p.hostname
+    if not host:
+        raise BlockedURL("no host")
+    try:
+        infos = socket.getaddrinfo(host, p.port or (443 if p.scheme == "https" else 80))
+    except socket.gaierror as e:
+        raise BlockedURL(f"cannot resolve {host}: {e}") from e
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0])
+        if not ip.is_global or ip.is_multicast:
+            raise BlockedURL(f"{host} resolves to a non-public address {ip}")
+
+
+class _GuardedRedirects(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D401
+        check_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_opener = urllib.request.build_opener(_GuardedRedirects())
+
+
+@dataclass
+class Response:
+    status: int  # 200, or 304 when nothing changed
+    body: bytes
+    url: str
+    etag: str | None
+    last_modified: str | None
+
+
+def fetch(url: str, etag: str | None = None, last_modified: str | None = None) -> Response:
+    """GET a URL. Raises BlockedURL, urllib.error.URLError or TimeoutError on failure."""
+    check_url(url)
+    headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
+    if etag:
+        headers["If-None-Match"] = etag
+    if last_modified:
+        headers["If-Modified-Since"] = last_modified
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with _opener.open(req, timeout=TIMEOUT_S) as r:
+            body = r.read(MAX_BYTES + 1)
+            if len(body) > MAX_BYTES:
+                raise ValueError(f"response larger than {MAX_BYTES} bytes")
+            return Response(r.status, body, r.geturl(), r.headers.get("ETag"), r.headers.get("Last-Modified"))
+    except urllib.error.HTTPError as e:
+        if e.code == 304:
+            return Response(304, b"", url, etag, last_modified)
+        raise

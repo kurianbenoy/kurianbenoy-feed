@@ -1,0 +1,28 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../../layouts/Base.astro";
+import Item from "../../components/Item.astro";
+import { allCards, getSources } from "../../data/load.ts";
+
+export const getStaticPaths = (() =>
+  Object.entries(getSources().topics).map(([slug, name]) => ({ params: { slug }, props: { slug, name } }))) satisfies GetStaticPaths;
+
+const { slug, name } = Astro.props as { slug: string; name: string };
+const cards = allCards().filter((c) => c.topics.includes(slug));
+---
+
+<Base title={name}>
+  <h1>{name}</h1>
+  <p class="note">Everything this page has shown on {name.toLowerCase()}, newest first.</p>
+  {
+    cards.length ? (
+      <ul class="reads">
+        {cards.map((c) => (
+          <Item card={c} />
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">Nothing on this topic yet.</p>
+    )
+  }
+</Base>

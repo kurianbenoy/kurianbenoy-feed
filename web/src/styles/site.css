@@ -1,0 +1,335 @@
+/* kurianbenoy-feed: ink on paper, a serif for reading, the time each section takes in the margin.
+   System fonts only: nothing is loaded from another site. */
+
+:root {
+  --paper: #f7f4ee;
+  --ink: #1d1b18;
+  --quiet: #5f5a52;
+  --rule: #ddd6c9;
+  --tint: #efe9dd;
+  --accent: #b8432f; /* people you follow, links on hover */
+  --accent-tint: #f6e4dc;
+  --bad: #a3261a;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Malayalam", sans-serif;
+  --measure: 40rem;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #171614;
+    --ink: #ece6da;
+    --quiet: #a69f93;
+    --rule: #34312c;
+    --tint: #211f1b;
+    --accent: #ff8a70;
+    --accent-tint: #2b1d18;
+    --bad: #ff8a7a;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-wrap: anywhere;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 var(--serif);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 52rem;
+  padding: 0 1.25rem 4rem;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover,
+a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  background: var(--paper);
+  padding: 0.25rem 0.5rem;
+}
+
+/* masthead */
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1.5rem 0 1rem;
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--sans);
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.logo span {
+  color: var(--accent);
+}
+.masthead ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+.masthead a {
+  text-decoration: none;
+  color: var(--quiet);
+}
+.masthead a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 2rem 0 0.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.dayhead {
+  margin-bottom: 1.5rem;
+}
+
+.note,
+.meta,
+.empty {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--quiet);
+}
+.note {
+  margin: 0.25rem 0 1rem;
+}
+.empty {
+  font-style: italic;
+}
+
+/* sections: the time in the margin, the reading beside it */
+.section {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0 1.25rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+.margin {
+  font-family: var(--sans);
+  font-size: 1.6rem;
+  font-weight: 300;
+  color: var(--quiet);
+  text-align: right;
+  line-height: 1.1;
+  padding-top: 0.15rem;
+}
+.section h2 {
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+.section.lead {
+  border-top: 2px solid var(--accent);
+}
+.section.lead .margin {
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-top: 0.25rem;
+}
+.section.lead h2 {
+  color: var(--accent);
+}
+.section.lead .reads > li {
+  background: var(--accent-tint);
+  padding: 0.9rem 1rem;
+  border-radius: 6px;
+  border-bottom: 0;
+  margin-bottom: 0.6rem;
+}
+
+/* lists */
+ul.lines,
+ul.reads,
+ul.daylist {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+.line {
+  padding: 0.35rem 0;
+  border-bottom: 1px dotted var(--rule);
+  line-height: 1.4;
+}
+.line .meta {
+  margin-left: 0.4rem;
+}
+.reads > li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.reads > li:last-child {
+  border-bottom: 0;
+}
+.read h3 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0;
+  font-weight: 700;
+}
+.read h3 a {
+  text-decoration: none;
+}
+.read blockquote {
+  margin: 0.4rem 0 0.35rem;
+  padding: 0 0 0 0.9rem;
+  border-left: 2px solid var(--rule);
+  font-style: italic;
+}
+.read blockquote p {
+  margin: 0;
+}
+.read .meta {
+  margin: 0.3rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.9rem;
+}
+.tag {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--quiet);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  margin-left: 0.3rem;
+  white-space: nowrap;
+}
+.read .meta .tag {
+  margin-left: 0;
+}
+.tag.bad {
+  color: var(--bad);
+  border-color: currentColor;
+  white-space: normal;
+}
+
+.daylist li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+
+/* sources */
+.srcgroup h2 {
+  font-family: var(--sans);
+  font-size: 1rem;
+  margin: 2rem 0 0.5rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.4rem 0.5rem 0.4rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+th {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--quiet);
+}
+td:nth-child(2),
+td:nth-child(3) {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--quiet);
+}
+tr.failing td:first-child a {
+  color: var(--bad);
+}
+code {
+  font-size: 0.9em;
+}
+
+.prose {
+  max-width: var(--measure);
+}
+.prose h2 {
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  margin-top: 2rem;
+}
+.prose li {
+  margin-bottom: 0.4rem;
+}
+
+.foot {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+.foot p {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--quiet);
+}
+
+@media (max-width: 40rem) {
+  html {
+    font-size: 1rem;
+  }
+  .section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .margin {
+    text-align: left;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+  }
+}

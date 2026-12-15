@@ -1,0 +1,12 @@
+// How Cloudflare serves the site: the built dist/ folder as static files on a Worker.
+// Security headers live in public/_headers. Deploy with `npx wrangler deploy` from web/ after
+// `npm run verify`, or let .github/workflows/daily.yml do it. Set the route once the domain is chosen.
+{
+  "name": "kurianbenoy-feed",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+}
