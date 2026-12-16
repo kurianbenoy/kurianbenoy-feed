@@ -483,6 +483,249 @@
       "author": "S Anand"
     },
     {
+      "id": "filter-coffee",
+      "name": "Filter Coffee",
+      "kind": "feed",
+      "feed_url": "https://filtercoffee.substack.com/feed",
+      "site_url": "https://filtercoffee.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "sneha-still-thinking",
+      "name": "i'm still thinking about this (Sneha)",
+      "kind": "feed",
+      "feed_url": "https://thefilteredfeed.substack.com/feed",
+      "site_url": "https://thefilteredfeed.substack.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Sneha"
+    },
+    {
+      "id": "gtm-files",
+      "name": "The GTM Files (Deeksha Anand)",
+      "kind": "feed",
+      "feed_url": "https://behindthefeature.substack.com/feed",
+      "site_url": "https://behindthefeature.substack.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Deeksha Anand"
+    },
+    {
+      "id": "hamsikaa",
+      "name": "Hamsikaa (Pratyush Kumar)",
+      "kind": "feed",
+      "feed_url": "https://hamsikaa.substack.com/feed",
+      "site_url": "https://hamsikaa.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Pratyush Kumar"
+    },
+    {
+      "id": "code-addict",
+      "name": "Confessions of a Code Addict (Abhinav Upadhyay)",
+      "kind": "feed",
+      "feed_url": "https://blog.codingconfessions.com/feed",
+      "site_url": "https://blog.codingconfessions.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Abhinav Upadhyay"
+    },
+    {
+      "id": "bojan-tunguz",
+      "name": "Bojan's Newsletter (Bojan Tunguz)",
+      "kind": "feed",
+      "feed_url": "https://bojan.substack.com/feed",
+      "site_url": "https://bojan.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Bojan Tunguz"
+    },
+    {
+      "id": "vinod-ganesan",
+      "name": "Essays of the essence (Vinod Ganesan)",
+      "kind": "feed",
+      "feed_url": "https://vinodganesan.substack.com/feed",
+      "site_url": "https://vinodganesan.substack.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Vinod Ganesan"
+    },
+    {
+      "id": "inverted-passion",
+      "name": "Inverted Passion (Paras Chopra)",
+      "kind": "feed",
+      "feed_url": "https://invertedpassion.substack.com/feed",
+      "site_url": "https://invertedpassion.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Paras Chopra"
+    },
+    {
+      "id": "market-bites",
+      "name": "Market Bites (Filter Coffee)",
+      "kind": "feed",
+      "feed_url": "https://marketbites.substack.com/feed",
+      "site_url": "https://marketbites.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "markets-india"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "id": "shaadi-salary-stability",
+      "name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "kind": "feed",
+      "feed_url": "https://shaadisalarystability.substack.com/feed",
+      "site_url": "https://shaadisalarystability.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "personal-finance"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Raj Mehta"
+    },
+    {
+      "id": "pink-report",
+      "name": "The Pink Report (Daniel Pink)",
+      "kind": "feed",
+      "feed_url": "https://danielpink.substack.com/feed",
+      "site_url": "https://danielpink.substack.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Daniel Pink"
+    },
+    {
+      "id": "iit-prof-musings",
+      "name": "Musings of an IIT Prof (Jeevanjyoti Chakraborty)",
+      "kind": "feed",
+      "feed_url": "https://jeevanjyoti4.substack.com/feed",
+      "site_url": "https://jeevanjyoti4.substack.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Jeevanjyoti Chakraborty"
+    },
+    {
+      "id": "memos-sooraj",
+      "name": "Memos by Sooraj (Sooraj Chandran)",
+      "kind": "feed",
+      "feed_url": "https://www.memos.soorajchandran.com/feed",
+      "site_url": "https://www.memos.soorajchandran.com/",
+      "speed": "slow",
+      "topics": [],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Sooraj Chandran"
+    },
+    {
+      "id": "language-models-co",
+      "name": "Language Models & Co. (Jay Alammar)",
+      "kind": "feed",
+      "feed_url": "https://newsletter.languagemodels.co/feed",
+      "site_url": "https://newsletter.languagemodels.co/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Jay Alammar"
+    },
+    {
+      "id": "chasing-curiosity",
+      "name": "Chasing Curiosity (Aman Dalmia)",
+      "kind": "feed",
+      "feed_url": "https://amandalmia.substack.com/feed",
+      "site_url": "https://amandalmia.substack.com/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "Aman Dalmia"
+    },
+    {
       "id": "import-ai",
       "name": "Import AI",
       "kind": "feed",
