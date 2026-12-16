@@ -7,4 +7,6 @@
   "name": "kurianbenoy-feed",
   "compatibility_date": "2026-12-01",
   "pages_build_output_dir": "./dist",
+  // functions/api/done.js keeps crossed-off posts here (DECISIONS.md 14).
+  "kv_namespaces": [{ "binding": "DONE", "id": "64f36eed710c45a9aff65fa9a7b05e34" }],
 }

@@ -83,3 +83,13 @@ This reverses part of decision 6: the site now ships one script of its own, `/do
 adds `script-src 'self'`. There is still no inline script and nothing from another site; the page
 reads the same without it, only without the buttons.
 Rejected for now: syncing across devices (needs a server and a login).
+
+## 14. Crossed-off posts are kept on the server too (16 Dec 2026)
+
+Takes up what decision 13 rejected, with as little as will do: one Cloudflare Pages Function,
+`/api/done`, and one KV value holding `{url: time crossed off}`. No login and no key: the site
+has one reader and is not indexed, and the worst a stranger can do is hide posts, which "Show them"
+brings back; the list is capped at 2,000. Each Done or Undo sends that one change, so two devices
+do not overwrite each other's list; on load the server's list replaces the browser's. The server
+forgets entries after 90 days. If the server cannot be reached, the page works as in decision 13.
+The CSP adds `connect-src 'self'`.

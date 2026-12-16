@@ -44,6 +44,7 @@ test("strict CSP header is shipped", () => {
   assert.match(headers, /default-src 'none'/);
   assert.doesNotMatch(headers, /unsafe-inline|unsafe-eval/);
   assert.match(headers, /script-src 'self';/);
+  assert.match(headers, /connect-src 'self';/);
 });
 
 test("the home page leads with the people you follow", () => {

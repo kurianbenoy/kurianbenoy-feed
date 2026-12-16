@@ -9,7 +9,7 @@ The home page, in order:
 
 | Section | What it holds |
 | --- | --- |
-| From people you follow | Every post in the last 60 days from the people in `data/sources.json` with `"follow": true`, until you cross it off with its **Done** button |
+| From people you follow | Every post in the last 60 days from the people in `data/sources.json` with `"follow": true`, until you cross it off with its **Done** button (synced across browsers, see below) |
 | What's new (1′) | Fast sources, last 72 hours, one line each, at most 3 per source, one headline per story |
 | Long reads (10′) | Slow sources, 3,000+ characters, last 14 days, opened by the writer's own first sentence |
 | Papers (10′) | New arXiv papers in cs.CL, eess.AS, cs.SD, cs.LG that mention speech, audio or Indic languages |
@@ -52,6 +52,12 @@ project `kurianbenoy-feed` when the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOU
 The site is served at <https://feed.kurianbenoy.org>: DNS stays at Namecheap, where `feed` is a
 CNAME to `kurianbenoy-feed.pages.dev`. Pipeline state (`data/feed.db`)
 is kept in the Actions cache.
+
+## Crossed-off posts across browsers
+
+`web/functions/api/done.js` is a Cloudflare Pages Function that keeps what you cross off in one
+value of the KV namespace `DONE` (bound in `web/wrangler.jsonc`), so every browser sees the same
+list. There is no login. If the function cannot be reached, a browser keeps to its own localStorage.
 
 ## Layout
 

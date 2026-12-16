@@ -1,7 +1,21 @@
 // Cross off posts from people you follow. What you cross off is kept in this browser's
-// localStorage, keyed by the post's URL; nothing is sent anywhere.
+// localStorage, keyed by the post's URL, and on the server, /api/done, so it follows you to every
+// browser. If the server cannot be reached, this browser's copy is used.
 (() => {
   const KEY = "kfeed:done";
+  const renders = [];
+  const replaceWith = (urls) => {
+    done.clear();
+    for (const u of urls) done.add(u);
+    save(done);
+    for (const r of renders) r();
+  };
+  const api = (init) =>
+    fetch("/api/done", { ...init, headers: { "content-type": "application/json" } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => j && Array.isArray(j.urls) && replaceWith(j.urls))
+      .catch(() => {});
+  const sync = (url, isDone) => api({ method: "POST", body: JSON.stringify({ url, done: isDone }) });
   const load = () => {
     try {
       return new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
@@ -54,6 +68,7 @@
           undo.onclick = () => {
             done.delete(lastUrl);
             save(done);
+            sync(lastUrl, false);
             lastUrl = null;
             render();
           };
@@ -73,7 +88,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "cross";
-      b.title = "Cross this off: it stays hidden in this browser";
+      b.title = "Cross this off: it stays hidden";
       b.onclick = () => {
         const url = li.dataset.url;
         if (done.has(url)) {
@@ -83,19 +98,25 @@
           lastUrl = url;
         }
         save(done);
+        sync(url, done.has(url));
         render();
       };
       li.prepend(b);
     }
 
-    // forget posts that have left the page, so the list does not grow for ever
+    // forget posts that have left the page, so this browser's copy does not grow for ever
+    // (the server forgets them after 90 days)
     if (list.closest("[data-home]")) {
       const onPage = new Set(items.map((li) => li.dataset.url));
       for (const u of [...done]) if (!onPage.has(u)) done.delete(u);
       save(done);
     }
+    renders.push(render);
     render();
   }
+
+  // what the server holds wins over this browser's copy
+  if (renders.length) api({ method: "GET" });
 
   // another tab crossed something off
   addEventListener("storage", (e) => {
