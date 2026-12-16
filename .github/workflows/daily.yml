@@ -1,5 +1,6 @@
 # Twice a day: read the sources, write the day's JSON, commit it, build the site and deploy it.
-# Needs repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID for the deploy step.
+# Needs repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID for the deploy step
+# (Cloudflare Pages project kurianbenoy-feed, served at https://feed.kurianbenoy.org).
 name: Daily feed
 
 on:
@@ -77,4 +78,8 @@ jobs:
       - name: Deploy to Cloudflare
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         working-directory: web
-        run: npx --yes wrangler@4 deploy
+        run: |
+          # first run only: create the Pages project if it does not exist yet
+          npx --yes wrangler@4 pages project list | grep -q 'kurianbenoy-feed' \
+            || npx --yes wrangler@4 pages project create kurianbenoy-feed --production-branch main
+          npx --yes wrangler@4 pages deploy --branch main --commit-dirty=true
