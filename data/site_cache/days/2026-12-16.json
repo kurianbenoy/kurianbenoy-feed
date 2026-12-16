@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:26:08+00:00",
+  "generated_at": "2026-12-16T05:34:26+00:00",
   "following": [
     {
       "id": "fbc29c32e9ff8cb6",
@@ -192,6 +192,19 @@
       "paywall": "metered"
     },
     {
+      "id": "6ea5cb6e189e0f88",
+      "url": "https://www.livemint.com/market/stock-market-news/after-19-fall-in-a-year-small-cap-realty-stock-embassy-developments-rises-4-despite-fall-in-sensex-nifty-50-11797396466049.html",
+      "title": "After 19% fall in a year, small-cap realty stock rises 4% despite fall in Sensex, Nifty 50 | Check stock returns",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:31:31+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "65e1d2ffc8caeeb7",
       "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
       "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
@@ -218,19 +231,6 @@
       "paywall": "metered"
     },
     {
-      "id": "f9c18741f69f5eba",
-      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-stock-zooms-14-after-signing-10-000-crore-steel-plant-mou-with-maharashtra-government-should-you-buy-11797394959171.html",
-      "title": "This smallcap stock zooms 14% after signing ₹10,000-crore steel plant MoU with Maharashtra government; should you buy?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T05:09:03+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
       "id": "baa1baa5a255fd95",
       "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
       "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
@@ -238,6 +238,19 @@
       "source_name": "Business Standard: markets",
       "author": null,
       "published_at": "2026-12-16T05:06:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "0d27aef16323fca7",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
+      "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:00:56+00:00",
       "topics": [
         "markets-india"
       ],
@@ -257,6 +270,19 @@
       "paywall": "metered"
     },
     {
+      "id": "9c5d60af285e37b9",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:57:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "a11c804fd7fa9850",
       "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
       "title": "Svatantra Microfin, Sillverton Industries IPO LIVE: IPOs open for public subscription",
@@ -270,26 +296,26 @@
       "paywall": "metered"
     },
     {
-      "id": "5902bb012b3a6e00",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
-      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
+      "id": "168232f6999c1b77",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
+      "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-16T04:55:50+00:00",
+      "published_at": "2026-12-16T04:57:03+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "c04704bb0ccf675b",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-      "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
+      "id": "ab6f7ea4be09f632",
+      "url": "https://www.thehindubusinessline.com/markets/incred-holdings-veritas-finance-make-subdued-stock-market-debut/article71821002.ece",
+      "title": "InCred Holdings, Veritas Finance make subdued stock market debut",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-16T04:34:30+00:00",
+      "published_at": "2026-12-16T04:55:16+00:00",
       "topics": [
         "markets-india"
       ],
@@ -316,32 +342,6 @@
       "source_name": "Business Standard: markets",
       "author": null,
       "published_at": "2026-12-16T04:23:55+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "33ebf643597de870",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
-      "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T04:03:57+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "891ad03ad50ce242",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
-      "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T03:58:18+00:00",
       "topics": [
         "markets-india"
       ],
@@ -546,7 +546,158 @@
       "paywall": "metered"
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "id": "f248eb76f6ee51c9",
+      "url": "https://arxiv.org/abs/2612.23471",
+      "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Shanil Puri, Woojeong Jin, Yashish M. Siriwardena, Cindy Tseng, Jayadev Billa, Tanmay Laud, Mufan Sang, Shinji Watanabe, Subhabrata Mukherjee",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not.",
+      "preprint": true
+    },
+    {
+      "id": "4d2d2c304647807e",
+      "url": "https://arxiv.org/abs/2612.23558",
+      "title": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Deok-Hyeon Cho, Hyung-Seok Oh, Jun-Hak Yun, Seung-Bin Kim, Max Morrison, Seong-Whan Lee",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Full-duplex speech-to-speech (S2S) dialogue requires dialogue-level semantic processing to remain coordinated with continuous frame-wise generation as conversational evidence evolves.",
+      "preprint": true
+    },
+    {
+      "id": "5c68d7346671c795",
+      "url": "https://arxiv.org/abs/2612.23664",
+      "title": "InDIM: Compact Encoders for Indian Languages",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Sudalai Rajkumar, Sairaam Varadarajan",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam"
+      ],
+      "opening_line": "Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies.",
+      "preprint": true
+    },
+    {
+      "id": "7406321f0d1fb892",
+      "url": "https://arxiv.org/abs/2612.23682",
+      "title": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Srinivasa Sai Chava",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam"
+      ],
+      "opening_line": "Hundreds of millions of people type their own languages in Latin script, mixing in English as they go.",
+      "preprint": true
+    },
+    {
+      "id": "9b1858bb229b0e1a",
+      "url": "https://arxiv.org/abs/2612.23750",
+      "title": "RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Rutherford A. Patamia, Tianyuan Liu, Ye Zhu, Akan Cosgun, Wei Luo, Ming Liu",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "In multiparty conversations, a voice agent must determine whether to remain silent, acknowledge a speaker, or take the floor based on the audio context.",
+      "preprint": true
+    },
+    {
+      "id": "5e42973e38a4b2bc",
+      "url": "https://arxiv.org/abs/2612.23864",
+      "title": "Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Sagar Giri, Haitz S\\'aez de Oc\\'ariz Borde, Saksham Sapkota, Yash Raj Shrestha, Prashnna K Gyawali, Binod Bhattarai",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Despite their multilingual capabilities, large language models (LLMs) continue to underperform on low-resource languages such as Nepali, which is spoken by over 30 million people.",
+      "preprint": true
+    },
+    {
+      "id": "5f5bff47f314a059",
+      "url": "https://arxiv.org/abs/2612.24604",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Adel Moumen, Eeshan Gunesh Dhekane, Dan Busbridge, Tatiana Likhomanenko, Zakaria Aldeneh, Jie Chi, Maureen de Seyssel",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision.",
+      "preprint": true
+    },
+    {
+      "id": "31bcf7eb82cd973b",
+      "url": "https://arxiv.org/abs/2612.24850",
+      "title": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar, Karthika N J, Pramit Bhattacharyya, Ganesh Ramakrishnan, Shubhangi Agarwal, Ramamurthy S, Chethana K L, Annarao Kulkarni, Srinidhi Balasu",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations.",
+      "preprint": true
+    },
+    {
+      "id": "ce88a4dfa261f9f4",
+      "url": "https://arxiv.org/abs/2612.24974",
+      "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Adib Sakhawat, Tahsin Islam, Takia Farhin",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "When two language models debate, does the side with the better arguments win ground?",
+      "preprint": true
+    },
+    {
+      "id": "2e42f8ba46366a06",
+      "url": "https://arxiv.org/abs/2612.25095",
+      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Petr Shipitsin",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state.",
+      "preprint": true
+    }
+  ],
   "source_count": 59,
   "failing_sources": []
 }
