@@ -47,8 +47,10 @@ Edit `data/sources.json`, then run `kfeed sources validate` and `kfeed sources c
 ## How it runs
 
 `.github/workflows/daily.yml` runs at 06:00 and 18:00 IST: tests, `kfeed run`, commits
-`data/site_cache/`, builds and checks the site, and deploys `web/dist` to Cloudflare when the
-`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets exist. Pipeline state (`data/feed.db`)
+`data/site_cache/`, builds and checks the site, and deploys `web/dist` to the Cloudflare Pages
+project `kurianbenoy-feed` when the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets exist.
+The site is served at <https://feed.kurianbenoy.org>: DNS stays at Namecheap, where `feed` is a
+CNAME to `kurianbenoy-feed.pages.dev`. Pipeline state (`data/feed.db`)
 is kept in the Actions cache.
 
 ## Layout
