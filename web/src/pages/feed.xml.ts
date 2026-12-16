@@ -15,7 +15,7 @@ function list(title: string, cards: Card[]): string {
 
 /** One entry per day: the day's selection as a list of links. */
 export const GET: APIRoute = ({ site }) => {
-  const base = (site ?? new URL("https://feed.kurianbenoy.com")).toString().replace(/\/$/, "");
+  const base = (site ?? new URL("https://feed.kurianbenoy.org")).toString().replace(/\/$/, "");
   const days = getDays().slice(0, 30);
   const entries = days
     .map((d) => {

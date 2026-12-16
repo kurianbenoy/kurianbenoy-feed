@@ -2,7 +2,7 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: process.env["SITE_URL"] ?? "https://feed.kurianbenoy.com",
+  site: process.env["SITE_URL"] ?? "https://feed.kurianbenoy.org",
   output: "static",
   trailingSlash: "always",
   build: {
