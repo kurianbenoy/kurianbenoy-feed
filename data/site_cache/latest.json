@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:41:47+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T21:17:18+00:00",
   "following": [
     {
       "id": "5f28c047648ea626",
@@ -693,6 +693,97 @@
       ]
     },
     {
+      "id": "bae2c982ade1bdd5",
+      "url": "https://abnormalreturns.com/2026/12/16/wednesday-links-arriving-at-insights/",
+      "title": "Wednesday links: arriving at insights",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-16T18:27:04+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "bc1cfc8155c3b1e1",
+      "url": "https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html",
+      "title": "The 2026 Python Developer Survey Results are here!",
+      "source_id": "psf-news",
+      "source_name": "Python Software Foundation News",
+      "author": "Marie Nordin (noreply@blogger.com)",
+      "published_at": "2026-12-16T16:52:32+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "0664531f663ca60f",
+      "url": "https://lwn.net/Articles/1112333/",
+      "title": "[$] Late-bound argument defaults for Python",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jake",
+      "published_at": "2026-12-16T15:53:02+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "895249308a912a52",
+      "url": "https://lwn.net/Articles/1114418/",
+      "title": "A Gentle Introduction to Xenomai (Sigma Star)",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "corbet",
+      "published_at": "2026-12-16T15:07:32+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6fbef340e5560ab4",
+      "url": "https://abnormalreturns.com/2026/12/16/personal-finance-links-money-conversations/",
+      "title": "Personal finance links: money conversations",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-16T15:04:29+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "9ffe27ef094a6aa3",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
       "id": "4ab4a6e8303c98b9",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
       "title": "Conversion/Switch of Government of India Dated Securities",
@@ -731,30 +822,15 @@
       ]
     },
     {
-      "id": "9ffe27ef094a6aa3",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-15T23:54:07+00:00",
+      "id": "b274f631b75044d1",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-16T12:20:44+00:00",
       "topics": [
         "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "4f2db7d58c6615c9",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
         "open-source"
       ]
     },
@@ -799,6 +875,19 @@
       "paywall": "metered"
     },
     {
+      "id": "21f8014500f758da",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
+    },
+    {
       "id": "3942a02498698fae",
       "url": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
       "title": "Questions to Ask Your Financial Advisor",
@@ -812,17 +901,68 @@
       ]
     },
     {
-      "id": "8cf5ea97cea707ab",
-      "url": "https://lwn.net/Articles/1114207/",
-      "title": "Kdenlive 26.12 released",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-15T19:11:27+00:00",
+      "id": "18236e1bbaabaed1",
+      "url": "https://dynomight.net/feed-readers/",
+      "title": "Feed readers have design issues",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "dynomight.net by dynomight",
+      "published_at": "2026-12-16T21:10:20+00:00",
       "topics": [
-        "open-source"
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "367c90b670f01cff",
+      "url": "https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html",
+      "title": "Arabica coffee lower as exchange stocks climb, robusta gains",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T21:03:35+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
+    },
+    {
+      "id": "94d1d30035a78f54",
+      "url": "https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html",
+      "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T20:37:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4e44eb057a9ff7c1",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "title": "Termina: a lightweight Warp-style terminal",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "lyra-website.avrame.workers.dev by avi_e",
+      "published_at": "2026-12-16T20:35:15+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "f2fa605e58ec3ccf",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind blog",
+      "author": null,
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "topics": [
+        "ai-ml"
+      ]
     },
     {
       "id": "ed07d02aacd7cdb5",
@@ -834,6 +974,32 @@
       "published_at": "2026-12-15T18:43:09+00:00",
       "topics": [
         "markets-us"
+      ]
+    },
+    {
+      "id": "776f5e9afff1a453",
+      "url": "https://www.livemint.com/market/us-stocks-jump-powered-by-tech-shares-11797451039924.html",
+      "title": "US stocks jump, powered by tech shares",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T19:57:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "968f3faff706db5a",
+      "url": "https://xkcd.com/3338/",
+      "title": "Internet Friends",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "xkcd.com via gmem",
+      "published_at": "2026-12-16T19:57:12+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -850,217 +1016,52 @@
       ]
     },
     {
-      "id": "b0322f4778df8572",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-15T15:47:52+00:00",
+      "id": "ce029cb48018689e",
+      "url": "https://annas-archive.gl/",
+      "title": "The End of Anna's Archive",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "jarboot",
+      "published_at": "2026-12-16T18:58:40+00:00",
       "topics": [
-        "ai-ml",
-        "open-source"
+        "open-source",
+        "ai-ml"
       ]
     },
     {
-      "id": "9ebae706b7596337",
-      "url": "https://abnormalreturns.com/2026/12/15/research-links-where-base-rates-fail/",
-      "title": "Research links: where base rates fail",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-15T15:41:46+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "a83e276b86e03943",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-15T15:13:08+00:00",
-      "topics": [
-        "ai-ml",
-        "open-source"
-      ]
-    },
-    {
-      "id": "8b3d587d8bb06810",
-      "url": "https://lwn.net/Articles/1114185/",
-      "title": "Local privilege escalation via AccountsService and shadow-utils",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-15T14:56:23+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "86fbb1516f85419c",
-      "url": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html",
-      "title": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T14:31:02+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "57f566ad60ed4a8d",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-advises-regulated-entities-against-associating-with-grey-market-premium-platforms/article71822915.ece",
-      "title": "SEBI advises regulated entities against associating with grey market premium platforms",
+      "id": "1975d6d965c9144c",
+      "url": "https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece",
+      "title": "Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-16T14:28:02+00:00",
+      "published_at": "2026-12-16T17:42:06+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "59648a798cf34be5",
-      "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html",
-      "title": "Sebi bars market entities from associating with IPO grey market platforms",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T14:10:29+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3a46eef03d47ff8d",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms",
-      "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
+      "id": "ae31d12e5d9ca515",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
+      "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-16T14:09:57+00:00",
+      "published_at": "2026-12-16T17:39:11+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "7edab4872c5aaee1",
-      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
-      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-16T14:04:55+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "19a0c74f1ff9250f",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-16T14:04:55+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "79f4272925bcde76",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
-      "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-16T14:04:55+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "8343adbad6fce3ac",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
-      "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T13:52:05+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e80e231e88a74844",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T13:28:42+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e94b272446fa9f08",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
-      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T13:26:58+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a41abd15e1e19e05",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
-      "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T13:20:36+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "9978cca217743e50",
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters",
-      "title": "Nftables, named sets, and counting things (some notes)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "utcc.utoronto.ca via ggpsv",
-      "published_at": "2026-12-16T13:05:39+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "47164680d02b29ef",
-      "url": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
-      "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "sigma-star.at by rw-rw-rw-",
-      "published_at": "2026-12-16T12:55:53+00:00",
+      "id": "8b3ae0f2ad6b9568",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "source_id": "github-blog",
+      "source_name": "The GitHub Blog",
+      "author": "Kay Venkatrajan",
+      "published_at": "2026-12-16T17:31:44+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -1068,6 +1069,21 @@
     }
   ],
   "long_reads": [
+    {
+      "id": "691cda6ef4b472a7",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "title": "Building AI agents with Angie Jones",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published_at": "2026-12-16T17:06:32+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "Listen and watch now on YouTube, Spotify and Apple. See the episode transcript at the top of this page, and timestamps for the episode at the bottom.",
+      "read_minutes": 8,
+      "paywall": "metered"
+    },
     {
       "id": "009755f34b6e4904",
       "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
@@ -1171,21 +1187,6 @@
       ],
       "opening_line": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa.",
       "read_minutes": 4
-    },
-    {
-      "id": "ff4daafcc383bc0f",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "source_id": "interconnects",
-      "source_name": "Interconnects",
-      "author": "Florian Brand",
-      "published_at": "2026-12-14T13:46:03+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we’re seeing the biggest wave of anti-open source AI regulation in the last few years.",
-      "read_minutes": 7,
-      "paywall": "metered"
     }
   ],
   "papers": [
@@ -1342,7 +1343,6 @@
   ],
   "source_count": 75,
   "failing_sources": [
-    "google-deepmind",
     "filter-coffee",
     "sneha-still-thinking",
     "gtm-files",
