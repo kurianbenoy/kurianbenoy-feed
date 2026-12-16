@@ -114,6 +114,34 @@ a:focus-visible {
   font-weight: 600;
 }
 
+/* when the pipeline last ran, on every page */
+.updated {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0.6rem 0.9rem;
+  background: var(--tint);
+  border-left: 3px solid var(--accent);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.updated strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+.updated-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.updated-next {
+  color: var(--quiet);
+  font-size: 0.85rem;
+}
+
 h1 {
   font-size: 1.9rem;
   line-height: 1.2;

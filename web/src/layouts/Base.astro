@@ -1,5 +1,7 @@
 ---
 import "../styles/site.css";
+import { getToday } from "../data/load.ts";
+import { nextUpdate, updatedAt } from "../data/format.ts";
 
 interface Props {
   title?: string;
@@ -8,6 +10,7 @@ interface Props {
 const { title, description = "Kurian's daily reading, sorted by how long you have." } = Astro.props;
 const fullTitle = title ? `${title} · kurianbenoy-feed` : "kurianbenoy-feed";
 const path = Astro.url.pathname;
+const lastRun = getToday().generated_at;
 const nav = [
   { href: "/", label: "Today" },
   { href: "/days/", label: "Past days" },
@@ -48,6 +51,11 @@ const nav = [
         </ul>
       </nav>
     </header>
+    <p class="updated">
+      <span class="updated-dot" aria-hidden="true"></span>
+      <strong>Updated <time datetime={lastRun}>{updatedAt(lastRun)}</time></strong>
+      <span class="updated-next">Next update around {nextUpdate(lastRun)} IST</span>
+    </p>
     <main id="main">
       <slot />
     </main>

@@ -50,6 +50,12 @@ test("the home page leads with the people you follow", () => {
   assert.deepEqual([...order].sort((a, b) => a - b), order);
 });
 
+test("every page says when the site was last updated", () => {
+  for (const f of pages) {
+    assert.match(readFileSync(f, "utf8"), /<p class="updated">[\s\S]*Updated <time datetime="[^"]+">[^<]+ IST<\/time>/, `${f} has no updated line`);
+  }
+});
+
 test("home page stays small", () => {
   const size = statSync(join(dist, "index.html")).size;
   assert.ok(size < 100_000, `index.html is ${size} bytes`);
