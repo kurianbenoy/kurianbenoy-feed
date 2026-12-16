@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T18:03:00+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:26:08+00:00",
   "following": [
     {
       "id": "fbc29c32e9ff8cb6",
@@ -34,6 +34,86 @@
     }
   ],
   "new": [
+    {
+      "id": "9ffe27ef094a6aa3",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "185080442fe29985",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "title": "datasette-secrets 0.3a1",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:27:05+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "3942a02498698fae",
+      "url": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
+      "title": "Questions to Ask Your Financial Advisor",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-15T21:40:23+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
+    {
+      "id": "8cf5ea97cea707ab",
+      "url": "https://lwn.net/Articles/1114207/",
+      "title": "Kdenlive 26.12 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-15T19:11:27+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ed07d02aacd7cdb5",
+      "url": "https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom/",
+      "title": "Tuesday links: equitizing the AI boom",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-15T18:43:09+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
     {
       "id": "470c3da240f30e89",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -112,58 +192,211 @@
       "paywall": "metered"
     },
     {
-      "id": "135edfde087e8f79",
-      "url": "https://lwn.net/Articles/1114183/",
-      "title": "Security updates for Tuesday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-15T14:18:49+00:00",
+      "id": "65e1d2ffc8caeeb7",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
+      "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:23:01+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "3d130829cffe16e6",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-14T23:52:55+00:00",
+      "id": "c1de9b5e699da6f6",
+      "url": "https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html",
+      "title": "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:16:34+00:00",
       "topics": [
-        "ai-ml",
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f9c18741f69f5eba",
+      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-stock-zooms-14-after-signing-10-000-crore-steel-plant-mou-with-maharashtra-government-should-you-buy-11797394959171.html",
+      "title": "This smallcap stock zooms 14% after signing ₹10,000-crore steel plant MoU with Maharashtra government; should you buy?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:09:03+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "baa1baa5a255fd95",
+      "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
+      "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:06:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "d7474c56d96f4749",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
+      "title": "Sensex today | Stock Market Live Updates: Sensex trades below 84,000 as global selloff rattles investor sentiment",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:58:05+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a11c804fd7fa9850",
+      "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
+      "title": "Svatantra Microfin, Sillverton Industries IPO LIVE: IPOs open for public subscription",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:57:20+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5902bb012b3a6e00",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:55:50+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c04704bb0ccf675b",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:34:30+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "681398976e565f31",
+      "url": "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
+      "title": "Bank of Maharashtra shares plunge 10% as state announces farmer relief package",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:34:13+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "aaccd5d615691a03",
+      "url": "https://www.business-standard.com/markets/news/larsen-toubro-gains-2-stock-nears-record-high-after-20-rally-in-2-months-126121600193_1.html",
+      "title": "Larsen & Toubro gains 2%; stock nears record high after 20% rally in 2 mths",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:23:55+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "33ebf643597de870",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
+      "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:03:57+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "891ad03ad50ce242",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
+      "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T03:58:18+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "2bddf447a1e19eb5",
+      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+      "title": "Python 3.16.0 alpha 3 is now available",
+      "source_id": "python-insider",
+      "source_name": "Python Insider",
+      "author": "Savannah Ostrowski",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "topics": [
         "python-devtools",
         "open-source"
       ]
     },
     {
-      "id": "bd333cb29006a72d",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "title": "Quoting Sarah Drasner",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-14T23:01:10+00:00",
+      "id": "016624cfb108e3d6",
+      "url": "https://brandur.org/fragments/db-rankings",
+      "title": "I built an alternative DB ranking",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "brandur.org via pgr0ss",
+      "published_at": "2026-12-16T01:51:07+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "b578db562ab91744",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "title": "sqlite-utils 4.4",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-14T22:41:58+00:00",
+      "id": "cd561b407177b90f",
+      "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
+      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "malwaretech.com via labria",
+      "published_at": "2026-12-16T01:24:12+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "e76a8dd793ac2ea5",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "blueSky1989",
+      "published_at": "2026-12-16T00:36:57+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
       ]
     },
     {
@@ -179,251 +412,50 @@
       ]
     },
     {
-      "id": "6b2e7b3a5c370fec",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind blog",
-      "author": null,
-      "published_at": "2026-12-15T18:01:30+00:00",
-      "topics": [
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "ff5e01a974685e93",
-      "url": "https://luke8086.dev/neonterm/",
-      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "id": "e03b6a6a71eace17",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "title": "Computing an inverse modulo a power of two",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "luke8086.dev by luke8086",
-      "published_at": "2026-12-15T17:59:09+00:00",
+      "author": "jeremykun.com via fanf",
+      "published_at": "2026-12-15T23:36:43+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
-    },
-    {
-      "id": "eae2e5f8a61966bb",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind blog",
-      "author": null,
-      "published_at": "2026-12-15T17:53:30+00:00",
-      "topics": [
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "c2835cc7c8cadf0d",
-      "url": "https://www.livemint.com/market/stock-market-news/dhanlaxmi-bank-shares-in-focus-as-ceo-ajith-kumar-to-step-down-in-june-2027-stock-rebounds-over-110-from-march-lows-11797355297528.html",
-      "title": "Dhanlaxmi Bank shares in focus as CEO Ajith Kumar to step down in June 2027; stock rebounds over 110% from March lows",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-15T17:45:37+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4de6283e70256f24",
-      "url": "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
-      "title": "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-15T17:23:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e652a40a89c4a76d",
-      "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
-      "title": "building a query system",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "bal-e.org via mrnossiom",
-      "published_at": "2026-12-15T17:05:19+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "e70cb7af66978584",
-      "url": "https://www.business-standard.com/markets/news/sebi-proposes-uniform-dormancy-rules-for-demat-and-trading-accounts-126121501554_1.html",
-      "title": "Sebi proposes uniform dormancy rules for demat and trading accounts",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-15T16:41:04+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "65e38774076498c8",
-      "url": "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html",
-      "title": "Oracle shares climb 11% after Q2 earnings beat estimates; cloud revenue jumps 80% to $14.3 billion",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-15T16:37:51+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "90d0c22d6fad0f64",
-      "url": "https://abnormalreturns.com/2026/12/14/adviser-links-building-client-trust/",
-      "title": "Adviser links: building client trust",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-14T14:40:01+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "1b5b71d355bc1231",
-      "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-kotak-neo-sees-yellow-metal-rising-to-4-450-what-its-3-scenarios-mean-for-investors-11797346194616.html",
-      "title": "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 — what its 3 scenarios mean for investors",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-15T16:05:05+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "924706e51d050e78",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "edent",
-      "published_at": "2026-12-15T16:03:32+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "e1430ad15c8a9c93",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "source_id": "github-blog",
-      "source_name": "The GitHub Blog",
-      "author": "Felipe Oviedo",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "0d64b3dc74a9e10f",
-      "url": "https://www.business-standard.com/markets/news/sebi-seeks-10-3-crore-from-avadhut-sathe-academy-over-advisory-violations-126121501362_1.html",
-      "title": "Sebi seeks ₹10.3 crore from Avadhut Sathe, academy over advisory violations",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-15T15:48:28+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3adcc5ce19bbf5ea",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/ncdex-relaunches-cotton-futures-contract-in-candy/article71817895.ece",
-      "title": "NCDEX relaunches cotton futures contract in candy",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-15T15:43:36+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "9af31c7a48cc84ad",
-      "url": "https://www.thehindubusinessline.com/markets/ndr-invit-to-use-450-crore-fresh-issue-for-warehousing-acquisitions/article71818433.ece",
-      "title": "NDR InvIT to use ₹450 crore fresh issue for warehousing acquisitions",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-15T15:40:07+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "343b8b3f8899fa7d",
-      "url": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
-      "title": "Talk Your Book: Investing Beyond the Agg",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-14T13:00:18+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "32055681993d306e",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-appreciates-19-paise-on-us-interim-trade-deal-injects-optimism/article71818660.ece",
-      "title": "Rupee appreciates 19 paise on US interim trade deal injects optimism",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-15T15:17:34+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a900d10fce920b7e",
-      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
-      "title": "Big Dumb Networks",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "ispcol.potaroo.net via fanf",
-      "published_at": "2026-12-15T15:10:21+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "901b713dd10840e1",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
-      "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-15T14:51:50+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
+    {
+      "id": "009755f34b6e4904",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-16T05:10:37+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents.",
+      "read_minutes": 37,
+      "paywall": "metered"
+    },
+    {
+      "id": "33459eceae808101",
+      "url": "https://freefincal.com/the-envelope-in-the-cupboard-why-cash-under-the-mattress-still-makes-sense-in-a-upi-world/",
+      "title": "The Envelope in the Cupboard: Why Cash Under the Mattress Still Makes Sense in a UPI World",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-16T00:30:28+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Open the steel cupboard in your parents’ bedroom. Behind the sarees, under the old photo albums, there is an envelope.",
+      "read_minutes": 5
+    },
     {
       "id": "a07ea9273c66a06c",
       "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
@@ -512,189 +544,9 @@
       "opening_line": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we’re seeing the biggest wave of anti-open source AI regulation in the last few years.",
       "read_minutes": 7,
       "paywall": "metered"
-    },
-    {
-      "id": "9aa7ecb1a1afd25e",
-      "url": "https://eugeneyan.com/speaking/neurips-2026",
-      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-      "source_id": "eugene-yan",
-      "source_name": "Eugene Yan",
-      "author": "Eugene Yan",
-      "published_at": "2026-12-12T00:00:00+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "I was invited to give the keynote at the NeurIPS workshop on evals (JUDGe).",
-      "read_minutes": 19
-    },
-    {
-      "id": "2656b0de98663277",
-      "url": "https://freefincal.com/etf-tracking-error-screener-dec-2026/",
-      "title": "ETF tracking error screener Dec 2026",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-14T00:30:10+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "This ETF screener tracks errors and differences (ETF return minus index return).",
-      "read_minutes": 3
     }
   ],
-  "papers": [
-    {
-      "id": "c3154199999fb6ec",
-      "url": "https://arxiv.org/abs/2612.19049",
-      "title": "HOJO-ASR Technical Report",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "HojoAI Team",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation.",
-      "preprint": true
-    },
-    {
-      "id": "6948fc58b9dda25a",
-      "url": "https://arxiv.org/abs/2612.19185",
-      "title": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Gurpreet Singh Lehal",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Existing Indic benchmarks primarily evaluate language understanding and general knowledge, with limited attention to the literature and culture of individual languages.",
-      "preprint": true
-    },
-    {
-      "id": "ec14f232a03cc1a3",
-      "url": "https://arxiv.org/abs/2612.19824",
-      "title": "Tracking Evolving Needs: Discovering and Naming Dynamic Intents in Customer Service Dialogues",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Tzung-Sheng Lin, Shu-Yun Chen, Yun-Nung Chen",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "Open-world dialogue systems must handle utterances with unseen intents, making new intent discovery (NID) an essential task.",
-      "preprint": true
-    },
-    {
-      "id": "c75539cf0f9dec95",
-      "url": "https://arxiv.org/abs/2612.20019",
-      "title": "Findings of the SIMBig 2026 Shared Task on Automatic Speech Recognition and Language Resources for Indigenous Languages of South America",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Elwin Huaman, Johanna Cordova, Juan Antonio Lossio-Ventura, Hugo Alatrista-Salas, Damien Nouvel, Anna Korhonen",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "This paper presents the findings of the SIMBig 2026 Shared Task.",
-      "preprint": true
-    },
-    {
-      "id": "15b2f74e4cd50ecc",
-      "url": "https://arxiv.org/abs/2612.20097",
-      "title": "Samanvaya: Word-Grouping for Indian Languages",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Karthika Nhayakkat, Shubhangi Agarwal, Chaitali Dangarikar, Pramit Bhattacharya, Hrishikesh Terdalkar, Ganesh Ramakrishnan, Arnab Bhattacharya, Annarao Kulkarni, Ramamurthy S, Chethana K L",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "The same linguistic and semantic content can take very different surface forms across Indian languages, especially between isolating, fusional and agglutinative languages.",
-      "preprint": true
-    },
-    {
-      "id": "5e9c4ee3b882b566",
-      "url": "https://arxiv.org/abs/2612.20173",
-      "title": "Fine-Tuning Orpheus-3B for Tajik Speech Synthesis",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Tohir Saidzoda, Madina Abdusalomzoda, Akhrorkhon Ikromov, Abubakr Abdullozoda",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "We present Orpheus-Tajik-TTS, a Tajik text-to-speech model obtained by fully fine-tuning Orpheus-3B, an open speech model that combines a Llama-3 language model with the SNAC audio codec.",
-      "preprint": true
-    },
-    {
-      "id": "b72b88381541b050",
-      "url": "https://arxiv.org/abs/2612.20240",
-      "title": "BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Arpan Phukan, Gopendra Vikram Singh, Avinash Kumar,  Suruchi, Shibam Pharikal, Samarjit Santra, Asif Ekbal",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Large language models and vision-language models are increasingly deployed across culturally diverse settings, yet their ability to interpret fine-grained regional practices remains limited and uneven.",
-      "preprint": true
-    },
-    {
-      "id": "20c4db0f379df89e",
-      "url": "https://arxiv.org/abs/2612.20329",
-      "title": "CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Xuan Zhang, Guiling Wang",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "Large language models (LLMs) are increasingly explored for language-based cognitive screening from picture-description speech, such as the classic Cookie Theft task, and can provide natural-language rationales alongside their predictions.",
-      "preprint": true
-    },
-    {
-      "id": "ff7ec392038239c7",
-      "url": "https://arxiv.org/abs/2612.20442",
-      "title": "Arc-Length Neural Swipe and Tap Decoding Across Alphabetic and Brahmic Keyboards",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Mike Sun",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Neural swipe decoders trained on time-resampled touch streams perform well when touch callbacks arrive evenly, yet mobile event delivery can stall during host-app UI work, bunching samples together.",
-      "preprint": true
-    },
-    {
-      "id": "087ac7f1c8334779",
-      "url": "https://arxiv.org/abs/2612.20675",
-      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Hanif Rahman",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources.",
-      "preprint": true
-    }
-  ],
+  "papers": [],
   "source_count": 59,
   "failing_sources": []
 }

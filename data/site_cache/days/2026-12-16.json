@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:26:08+00:00",
+  "following": [
+    {
+      "id": "fbc29c32e9ff8cb6",
+      "url": "https://www.mrmoneymustache.com/2026/12/14/rechargeable-life/",
+      "title": "How Four AA Batteries Can Unlock An Entire Lifetime of Power",
+      "source_id": "mr-money-mustache",
+      "source_name": "Mr. Money Mustache",
+      "author": "Mr. Money Mustache",
+      "published_at": "2026-12-14T16:33:01+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "opening_line": "It was the deepest point of winter 1985 in a small town in Canada, and I was a little kid waking up on Christmas Morning.",
+      "read_minutes": 6
+    },
+    {
+      "id": "754df3bcaa8462e3",
+      "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
+      "title": "AI Undermines Decades of Research on Human Happiness",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Rachel Thomas",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "This is part 2 in a series. Read part 1 here, about how the current AI trajectory undermines decades of research on effective problem solving.",
+      "read_minutes": 11
+    }
+  ],
+  "new": [
+    {
+      "id": "9ffe27ef094a6aa3",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "185080442fe29985",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "title": "datasette-secrets 0.3a1",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:27:05+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "3942a02498698fae",
+      "url": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
+      "title": "Questions to Ask Your Financial Advisor",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-15T21:40:23+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
+    {
+      "id": "8cf5ea97cea707ab",
+      "url": "https://lwn.net/Articles/1114207/",
+      "title": "Kdenlive 26.12 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-15T19:11:27+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ed07d02aacd7cdb5",
+      "url": "https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom/",
+      "title": "Tuesday links: equitizing the AI boom",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-15T18:43:09+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "470c3da240f30e89",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
+    },
+    {
+      "id": "b0322f4778df8572",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
+    },
+    {
+      "id": "9ebae706b7596337",
+      "url": "https://abnormalreturns.com/2026/12/15/research-links-where-base-rates-fail/",
+      "title": "Research links: where base rates fail",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-15T15:41:46+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "a83e276b86e03943",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
+    },
+    {
+      "id": "8b3d587d8bb06810",
+      "url": "https://lwn.net/Articles/1114185/",
+      "title": "Local privilege escalation via AccountsService and shadow-utils",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-15T14:56:23+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "180237bdfd27d74c",
+      "url": "https://lwn.net/Articles/1112695/",
+      "title": "[$] Cancellation support in BPF",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "daroc",
+      "published_at": "2026-12-15T14:50:44+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "65e1d2ffc8caeeb7",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
+      "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:23:01+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c1de9b5e699da6f6",
+      "url": "https://www.livemint.com/market/stock-market-news/biggest-fall-since-june-2024-psu-bank-stock-bank-of-maharashtra-share-price-crashes-11-whats-spooking-investors-11797397324134.html",
+      "title": "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:16:34+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f9c18741f69f5eba",
+      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-stock-zooms-14-after-signing-10-000-crore-steel-plant-mou-with-maharashtra-government-should-you-buy-11797394959171.html",
+      "title": "This smallcap stock zooms 14% after signing ₹10,000-crore steel plant MoU with Maharashtra government; should you buy?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:09:03+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "baa1baa5a255fd95",
+      "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
+      "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T05:06:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "d7474c56d96f4749",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
+      "title": "Sensex today | Stock Market Live Updates: Sensex trades below 84,000 as global selloff rattles investor sentiment",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:58:05+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a11c804fd7fa9850",
+      "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
+      "title": "Svatantra Microfin, Sillverton Industries IPO LIVE: IPOs open for public subscription",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:57:20+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5902bb012b3a6e00",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:55:50+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c04704bb0ccf675b",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:34:30+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "681398976e565f31",
+      "url": "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
+      "title": "Bank of Maharashtra shares plunge 10% as state announces farmer relief package",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:34:13+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "aaccd5d615691a03",
+      "url": "https://www.business-standard.com/markets/news/larsen-toubro-gains-2-stock-nears-record-high-after-20-rally-in-2-months-126121600193_1.html",
+      "title": "Larsen & Toubro gains 2%; stock nears record high after 20% rally in 2 mths",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:23:55+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "33ebf643597de870",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
+      "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T04:03:57+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "891ad03ad50ce242",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
+      "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T03:58:18+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "2bddf447a1e19eb5",
+      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+      "title": "Python 3.16.0 alpha 3 is now available",
+      "source_id": "python-insider",
+      "source_name": "Python Insider",
+      "author": "Savannah Ostrowski",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "016624cfb108e3d6",
+      "url": "https://brandur.org/fragments/db-rankings",
+      "title": "I built an alternative DB ranking",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "brandur.org via pgr0ss",
+      "published_at": "2026-12-16T01:51:07+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "cd561b407177b90f",
+      "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
+      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "malwaretech.com via labria",
+      "published_at": "2026-12-16T01:24:12+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "e76a8dd793ac2ea5",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "blueSky1989",
+      "published_at": "2026-12-16T00:36:57+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "03bb302343873913",
+      "url": "https://abnormalreturns.com/2026/12/14/monday-links-agents-talking-to-agents/",
+      "title": "Monday links: agents talking to agents",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-14T18:14:45+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "e03b6a6a71eace17",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "title": "Computing an inverse modulo a power of two",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "jeremykun.com via fanf",
+      "published_at": "2026-12-15T23:36:43+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    }
+  ],
+  "long_reads": [
+    {
+      "id": "009755f34b6e4904",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-16T05:10:37+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents.",
+      "read_minutes": 37,
+      "paywall": "metered"
+    },
+    {
+      "id": "33459eceae808101",
+      "url": "https://freefincal.com/the-envelope-in-the-cupboard-why-cash-under-the-mattress-still-makes-sense-in-a-upi-world/",
+      "title": "The Envelope in the Cupboard: Why Cash Under the Mattress Still Makes Sense in a UPI World",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-16T00:30:28+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Open the steel cupboard in your parents’ bedroom. Behind the sarees, under the old photo albums, there is an envelope.",
+      "read_minutes": 5
+    },
+    {
+      "id": "a07ea9273c66a06c",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "title": "One dev, a new language, three months: the story of Exact",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published_at": "2026-12-15T17:37:25+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "Last year, I had an interesting conversation with Chris Lattner, creator of the Swift programming language, about whether it makes sense to build a new programming language optimized for AI agents.",
+      "read_minutes": 16,
+      "paywall": "metered"
+    },
+    {
+      "id": "93b7b93175665666",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "source_id": "interconnects",
+      "source_name": "Interconnects",
+      "author": "Nathan Lambert",
+      "published_at": "2026-12-15T12:02:51+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety.",
+      "read_minutes": 4,
+      "paywall": "metered"
+    },
+    {
+      "id": "025282bf58f887a4",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-15T07:03:53+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein.",
+      "read_minutes": 44,
+      "paywall": "metered"
+    },
+    {
+      "id": "10c7845c1a895cda",
+      "url": "https://freefincal.com/spiva-india-scorecards-the-data-that-kills-the-dogma-of-active-outperformance/",
+      "title": "SPIVA India Scorecards: The Data That Kills The Dogma Of Active Outperformance",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-15T00:30:34+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "The mutual fund industry in India thrives on two key narratives:",
+      "read_minutes": 14
+    },
+    {
+      "id": "8a15e90209f96000",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "source_id": "sebastian-raschka",
+      "source_name": "Ahead of AI",
+      "author": "Sebastian Raschka, PhD",
+      "published_at": "2026-12-12T12:21:28+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa.",
+      "read_minutes": 4
+    },
+    {
+      "id": "ff4daafcc383bc0f",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source_id": "interconnects",
+      "source_name": "Interconnects",
+      "author": "Florian Brand",
+      "published_at": "2026-12-14T13:46:03+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we’re seeing the biggest wave of anti-open source AI regulation in the last few years.",
+      "read_minutes": 7,
+      "paywall": "metered"
+    }
+  ],
+  "papers": [],
+  "source_count": 59,
+  "failing_sources": []
+}

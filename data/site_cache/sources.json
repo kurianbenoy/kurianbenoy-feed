@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T18:03:00+00:00",
+  "generated_at": "2026-12-16T05:26:08+00:00",
   "topics": {
     "ai-ml": "AI and machine learning",
     "speech-audio": "Speech and audio",
@@ -24,7 +24,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -41,7 +41,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -58,7 +58,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -74,7 +74,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -91,7 +91,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -105,7 +105,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -122,7 +122,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -139,7 +139,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -156,7 +156,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -172,7 +172,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -189,7 +189,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -207,7 +207,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -224,7 +224,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -240,7 +240,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -256,9 +256,9 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": null,
       "failing": false,
-      "last_error": null
+      "last_error": "parse: ValueError: not a feed: <unknown>:2:0: not well-formed (invalid token)"
     },
     {
       "id": "openai-news",
@@ -272,7 +272,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -288,7 +288,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -304,7 +304,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -321,7 +321,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -338,7 +338,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -354,7 +354,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -370,7 +370,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -387,7 +387,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -403,7 +403,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -419,7 +419,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -435,7 +435,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -451,7 +451,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -468,7 +468,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -485,7 +485,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -502,7 +502,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -519,7 +519,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -536,7 +536,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -553,7 +553,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -569,7 +569,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -586,7 +586,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -603,7 +603,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -619,7 +619,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -636,7 +636,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -652,7 +652,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -668,7 +668,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -684,7 +684,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -700,7 +700,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -717,7 +717,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -734,7 +734,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -751,7 +751,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -767,7 +767,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -783,7 +783,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -799,7 +799,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -815,7 +815,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -831,7 +831,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -847,7 +847,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -863,7 +863,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -879,7 +879,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -896,7 +896,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -913,7 +913,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -929,7 +929,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -945,7 +945,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -961,7 +961,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     },
@@ -977,7 +977,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-15T18:02:32+00:00",
+      "last_ok_at": "2026-12-16T05:25:45+00:00",
       "failing": false,
       "last_error": null
     }
