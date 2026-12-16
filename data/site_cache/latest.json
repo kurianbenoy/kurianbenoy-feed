@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:32:29+00:00",
+  "generated_at": "2026-12-16T14:41:47+00:00",
   "following": [
     {
       "id": "5f28c047648ea626",
@@ -901,6 +901,32 @@
       "paywall": "metered"
     },
     {
+      "id": "86fbb1516f85419c",
+      "url": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html",
+      "title": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T14:31:02+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "57f566ad60ed4a8d",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-advises-regulated-entities-against-associating-with-grey-market-premium-platforms/article71822915.ece",
+      "title": "SEBI advises regulated entities against associating with grey market premium platforms",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-16T14:28:02+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "59648a798cf34be5",
       "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html",
       "title": "Sebi bars market entities from associating with IPO grey market platforms",
@@ -1039,32 +1065,6 @@
         "open-source",
         "python-devtools"
       ]
-    },
-    {
-      "id": "7e0cd5d6cf642707",
-      "url": "https://www.business-standard.com/markets/news/hero-motocorp-may-lag-peers-amid-demand-slowdown-regulatory-challenges-126121601115_1.html",
-      "title": "Hero MotoCorp may lag peers amid demand slowdown, regulatory challenges",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T12:55:20+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c669d1a37213a57d",
-      "url": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
-      "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T12:47:44+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
@@ -1342,6 +1342,18 @@
   ],
   "source_count": 75,
   "failing_sources": [
-    "google-deepmind"
+    "google-deepmind",
+    "filter-coffee",
+    "sneha-still-thinking",
+    "gtm-files",
+    "hamsikaa",
+    "bojan-tunguz",
+    "vinod-ganesan",
+    "inverted-passion",
+    "market-bites",
+    "shaadi-salary-stability",
+    "pink-report",
+    "iit-prof-musings",
+    "chasing-curiosity"
   ]
 }
