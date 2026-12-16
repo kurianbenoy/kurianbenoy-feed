@@ -1,24 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:52:48+00:00",
+  "generated_at": "2026-12-16T14:05:05+00:00",
   "following": [
-    {
-      "id": "3b00dda92d5c3241",
-      "url": "https://filtercoffee.substack.com/p/g20-brings-good-news-for-india",
-      "title": "G20 brings good news for India 🥹",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-16T02:30:39+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "Have you ever dreaded attending a conference? We have. But would you say the same if you’re being flown to Miami?",
-      "read_minutes": 6,
-      "paywall": "metered"
-    },
     {
       "id": "5f28c047648ea626",
       "url": "https://invertedpassion.substack.com/p/when-youre-not-needed-youre-powerless",
@@ -32,22 +16,6 @@
       ],
       "opening_line": "Right now, about half of all world’s income goes to labor. Each person is born with a body and a mind which are (for now) scarce inputs to economic goods.",
       "read_minutes": 1,
-      "paywall": "metered"
-    },
-    {
-      "id": "7a862d240a45de6e",
-      "url": "https://filtercoffee.substack.com/p/india-us-trade-talks-exit-the-waiting",
-      "title": "India-US trade talks exit the waiting room! ⏳",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-15T02:30:29+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "After months of saying the India-US trade deal was ‘close’, the two countries have finally wrapped up negotiations on an interim agreement at the G20 summit in Miami.",
-      "read_minutes": 6,
       "paywall": "metered"
     },
     {
@@ -80,22 +48,6 @@
       "read_minutes": 11
     },
     {
-      "id": "fd639dfae24ec9b0",
-      "url": "https://filtercoffee.substack.com/p/india-us-deal-hopes-kick-off-the",
-      "title": "India-US deal hopes kick off the week 🤝",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-14T02:31:19+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "🗓️ Morning, folks and Happy Mondayyyy! ☀️",
-      "read_minutes": 6,
-      "paywall": "metered"
-    },
-    {
       "id": "7e2622541ac89a8d",
       "url": "https://shaadisalarystability.substack.com/p/reflections-from-a-month-of-unemployment",
       "title": "Reflections from a month of unemployment",
@@ -108,21 +60,6 @@
       ],
       "opening_line": "As of writing this, I am in week 5 of unemployment. I had promised to share my journey as I live it - all my thoughts, feelings, experiences, ideas, and plans.",
       "read_minutes": 24,
-      "paywall": "metered"
-    },
-    {
-      "id": "fd877541610ffb17",
-      "url": "https://marketbites.substack.com/p/why-do-indian-airlines-keep-failing",
-      "title": "Why do Indian airlines keep failing?",
-      "source_id": "market-bites",
-      "source_name": "Market Bites (Filter Coffee)",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-13T03:30:39+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "opening_line": "On 30 November, the Directorate General of Civil Aviation (DGCA) released India’s domestic air traffic data for October 2026.",
-      "read_minutes": 10,
       "paywall": "metered"
     },
     {
@@ -152,38 +89,6 @@
       "opening_line": "It cracked the job market everyone ignored, India’s blue and grey-collar workforce.",
       "read_minutes": 9,
       "paywall": "metered"
-    },
-    {
-      "id": "6ef966cfba4f4356",
-      "url": "https://filtercoffee.substack.com/p/spicejet-cant-catch-a-break",
-      "title": "SpiceJet can’t catch a break ✈️",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-11T02:30:30+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "🗓️ Morning, folks and Happy Fridayyy! ☀️",
-      "read_minutes": 5,
-      "paywall": "metered"
-    },
-    {
-      "id": "eca9578f6db1650d",
-      "url": "https://filtercoffee.substack.com/p/end-of-an-era",
-      "title": "End of an era 🫡",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-10T02:39:15+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "Not the best update for nostalgia lovers, especially those who miss the carefree summers of 2016-17.",
-      "read_minutes": 6,
-      "paywall": "metered"
     }
   ],
   "new": [
@@ -202,6 +107,44 @@
       ]
     },
     {
+      "id": "4ab4a6e8303c98b9",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+      "title": "Conversion/Switch of Government of India Dated Securities",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-16T14:04:55+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "17451d759ce141ef",
+      "url": "https://lwn.net/Articles/1114412/",
+      "title": "Security updates for Wednesday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-16T13:59:48+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "293cd7f89f9c1300",
+      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+      "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-16T13:00:24+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
+    {
       "id": "9ffe27ef094a6aa3",
       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -209,6 +152,20 @@
       "source_name": "Simon Willison's Weblog",
       "author": "Simon Willison",
       "published_at": "2026-12-15T23:54:07+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
       "topics": [
         "ai-ml",
         "python-devtools",
@@ -240,18 +197,20 @@
       ]
     },
     {
-      "id": "4f2db7d58c6615c9",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-15T22:58:14+00:00",
+      "id": "3b00dda92d5c3241",
+      "url": "https://filtercoffee.substack.com/p/g20-brings-good-news-for-india",
+      "title": "G20 brings good news for India 🥹",
+      "source_id": "filter-coffee",
+      "source_name": "Filter Coffee",
+      "author": "Filter Coffee ☕️",
+      "published_at": "2026-12-16T02:30:39+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Have you ever dreaded attending a conference? We have. But would you say the same if you’re being flown to Miami?",
+      "read_minutes": 6,
+      "paywall": "metered"
     },
     {
       "id": "3942a02498698fae",
@@ -356,225 +315,170 @@
       "paywall": "metered"
     },
     {
-      "id": "180237bdfd27d74c",
-      "url": "https://lwn.net/Articles/1112695/",
-      "title": "[$] Cancellation support in BPF",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "daroc",
-      "published_at": "2026-12-15T14:50:44+00:00",
+      "id": "7edab4872c5aaee1",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-16T14:04:55+00:00",
       "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
+        "markets-india"
+      ]
     },
     {
-      "id": "14e288ca6be0f438",
-      "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
-      "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
+      "id": "19a0c74f1ff9250f",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-16T14:04:55+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "79f4272925bcde76",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
+      "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-16T14:04:55+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "8343adbad6fce3ac",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
+      "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
       "source_id": "livemint-markets",
       "source_name": "Mint: markets",
       "author": null,
-      "published_at": "2026-12-16T11:47:34+00:00",
+      "published_at": "2026-12-16T13:52:05+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "52b3a72e856434e4",
-      "url": "https://www.livemint.com/market/stock-market-news/vedanta-demerger-how-group-stocks-performed-in-6-months-4-of-5-stocks-fall-which-anil-agarwal-stock-should-you-buy-11797406195780.html",
-      "title": "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
+      "id": "e80e231e88a74844",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
+      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-16T11:33:23+00:00",
+      "published_at": "2026-12-16T13:28:42+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "8c53683879389077",
-      "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-      "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+      "id": "e94b272446fa9f08",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
+      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T13:26:58+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5131c605be08e92b",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
+      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-16T13:24:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a41abd15e1e19e05",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
+      "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-16T13:20:36+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "9978cca217743e50",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters",
+      "title": "Nftables, named sets, and counting things (some notes)",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "blog.robur.coop by dinosaure",
-      "published_at": "2026-12-16T11:27:40+00:00",
+      "author": "utcc.utoronto.ca via ggpsv",
+      "published_at": "2026-12-16T13:05:39+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "11a21f23c0cb49ce",
-      "url": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
-      "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
+      "id": "47164680d02b29ef",
+      "url": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
+      "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "sigma-star.at by rw-rw-rw-",
+      "published_at": "2026-12-16T12:55:53+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "7e0cd5d6cf642707",
+      "url": "https://www.business-standard.com/markets/news/hero-motocorp-may-lag-peers-amid-demand-slowdown-regulatory-challenges-126121601115_1.html",
+      "title": "Hero MotoCorp may lag peers amid demand slowdown, regulatory challenges",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-16T12:55:20+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c669d1a37213a57d",
+      "url": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
+      "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
       "source_id": "livemint-markets",
       "source_name": "Mint: markets",
       "author": null,
-      "published_at": "2026-12-16T11:27:36+00:00",
+      "published_at": "2026-12-16T12:47:44+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "34606cb711c9bf65",
-      "url": "https://quin.fyi/posts/paperback-rust.html",
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "quin.fyi by Quin",
-      "published_at": "2026-12-16T11:11:30+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "50b8ff17d322a5df",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms",
-      "title": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T11:09:39+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e41c69e2eea214d8",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-will-explained-who-gets-what-from-legendary-investors-fortune/slideshow/136788152.cms",
-      "title": "Warren Buffett’s will explained: Who gets what from legendary investor’s fortune?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T10:52:01+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "40b448d09c9eacdf",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece",
-      "title": "Rupee trips to 92.09 against US dollar as Fed rate hike bets lift greenback",
+      "id": "9ef5ba47ee5da7b7",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-crashes-923-points-nifty-below-25700-as-financials-it-stocks-drag/article71822280.ece",
+      "title": "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-16T10:20:35+00:00",
+      "published_at": "2026-12-16T12:43:50+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "bf5e6b428aac293e",
-      "url": "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html",
-      "title": "India should not legalise crypto yet, says parliamentary panel chief",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T10:06:34+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0cd3ec01d07ea4a0",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
-      "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T09:52:53+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3cc7bc9418c7569b",
-      "url": "https://www.thehindubusinessline.com/markets/gold/india-us-bta-keralam-jewellery-sector-seek-export-package-to-tap-us-market-opportunities/article71821935.ece",
-      "title": "India-US BTA: Keralam jewellery sector seeks export package to tap US market opportunities",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-16T09:39:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "d23d990c47516d16",
-      "url": "https://www.business-standard.com/markets/news/jai-balaji-inds-jumps-21-on-10k-cr-mou-with-maha-govt-for-steel-plant-126121600688_1.html",
-      "title": "Jai Balaji Inds jumps 21% on ₹10K-cr MoU with Maha govt for steel plant",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T09:36:22+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "89b3a65cb1e5dc44",
-      "url": "https://www.business-standard.com/markets/news/ongc-jio-platforms-kaynes-jsw-dulux-25-bse-500-stocks-hit-52-week-lows-on-wednesday-126121600631_1.html",
-      "title": "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-16T09:17:23+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "016a7cfe5b46dda9",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/asias-coal-fired-power-output-rises-as-costly-lng-reshapes-energy-choices/article71821775.ece",
-      "title": "Asia’s coal-fired power output rises as costly LNG reshapes energy choices",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-16T09:09:26+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8baf41b445773f9a",
-      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "xpil.eu via nathell",
-      "published_at": "2026-12-16T09:04:45+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "2bddf447a1e19eb5",
-      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
-      "title": "Python 3.16.0 alpha 3 is now available",
-      "source_id": "python-insider",
-      "source_name": "Python Insider",
-      "author": "Savannah Ostrowski",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "topics": [
-        "python-devtools",
-        "open-source"
-      ]
     }
   ],
   "long_reads": [

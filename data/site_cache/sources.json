@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:52:48+00:00",
+  "generated_at": "2026-12-16T14:05:05+00:00",
   "topics": {
     "ai-ml": "AI and machine learning",
     "speech-audio": "Speech and audio",
@@ -24,7 +24,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -41,7 +41,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -58,7 +58,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -74,7 +74,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -91,7 +91,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -105,7 +105,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -122,7 +122,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -139,7 +139,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -156,7 +156,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -172,7 +172,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -189,7 +189,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -207,7 +207,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -224,7 +224,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -240,7 +240,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -272,7 +272,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -288,7 +288,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -304,7 +304,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -321,7 +321,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -338,7 +338,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -354,7 +354,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -370,7 +370,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -387,7 +387,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -404,7 +404,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -413,17 +413,17 @@
       "name": "Filter Coffee",
       "site_url": "https://filtercoffee.substack.com/",
       "kind": "feed",
-      "speed": "slow",
+      "speed": "fast",
       "topics": [
         "markets-india",
         "personal-finance"
       ],
-      "follow": true,
+      "follow": false,
       "paywall": "metered",
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "sneha-still-thinking",
@@ -437,7 +437,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "gtm-files",
@@ -451,7 +451,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "hamsikaa",
@@ -468,7 +468,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "code-addict",
@@ -482,7 +482,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -500,7 +500,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "vinod-ganesan",
@@ -514,7 +514,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "inverted-passion",
@@ -530,23 +530,23 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "market-bites",
       "name": "Market Bites (Filter Coffee)",
       "site_url": "https://marketbites.substack.com/",
       "kind": "feed",
-      "speed": "slow",
+      "speed": "fast",
       "topics": [
         "markets-india"
       ],
-      "follow": true,
+      "follow": false,
       "paywall": "metered",
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "shaadi-salary-stability",
@@ -562,7 +562,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "pink-report",
@@ -576,7 +576,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "iit-prof-musings",
@@ -590,7 +590,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "memos-sooraj",
@@ -602,7 +602,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -618,7 +618,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -636,7 +636,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "import-ai",
@@ -650,7 +650,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -666,7 +666,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -682,7 +682,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -698,7 +698,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -715,7 +715,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -732,7 +732,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -749,7 +749,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -766,7 +766,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -783,7 +783,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -800,7 +800,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -816,7 +816,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -833,7 +833,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -850,7 +850,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -866,7 +866,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -883,7 +883,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -899,7 +899,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -915,7 +915,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -931,7 +931,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -947,7 +947,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -964,7 +964,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -981,7 +981,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -998,7 +998,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1014,7 +1014,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1030,7 +1030,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1046,7 +1046,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1062,7 +1062,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1078,7 +1078,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1094,7 +1094,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1110,7 +1110,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1126,7 +1126,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1143,7 +1143,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1160,7 +1160,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1176,7 +1176,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1192,7 +1192,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1208,7 +1208,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1224,7 +1224,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "last_ok_at": "2026-12-16T14:04:55+00:00",
       "failing": false,
       "last_error": null
     }
