@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:34:26+00:00",
+  "generated_at": "2026-12-16T11:52:48+00:00",
   "topics": {
     "ai-ml": "AI and machine learning",
     "speech-audio": "Speech and audio",
@@ -24,7 +24,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -41,7 +41,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -58,7 +58,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -74,7 +74,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -91,7 +91,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -105,7 +105,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -122,7 +122,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -139,7 +139,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -156,7 +156,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -172,7 +172,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -189,7 +189,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -207,7 +207,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -224,7 +224,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -240,7 +240,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -258,7 +258,7 @@
       "status": "active",
       "last_ok_at": "2026-12-16T05:34:20+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "parse: ValueError: not a feed: <unknown>:2:0: not well-formed (invalid token)"
     },
     {
       "id": "openai-news",
@@ -272,7 +272,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -288,7 +288,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -304,7 +304,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -321,7 +321,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -338,7 +338,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -354,7 +354,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -370,7 +370,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -387,7 +387,254 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "s-anand",
+      "name": "S Anand",
+      "site_url": "https://www.s-anand.net/blog/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "filter-coffee",
+      "name": "Filter Coffee",
+      "site_url": "https://filtercoffee.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "sneha-still-thinking",
+      "name": "i'm still thinking about this (Sneha)",
+      "site_url": "https://thefilteredfeed.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "gtm-files",
+      "name": "The GTM Files (Deeksha Anand)",
+      "site_url": "https://behindthefeature.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "hamsikaa",
+      "name": "Hamsikaa (Pratyush Kumar)",
+      "site_url": "https://hamsikaa.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "code-addict",
+      "name": "Confessions of a Code Addict (Abhinav Upadhyay)",
+      "site_url": "https://blog.codingconfessions.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "python-devtools"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "bojan-tunguz",
+      "name": "Bojan's Newsletter (Bojan Tunguz)",
+      "site_url": "https://bojan.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "vinod-ganesan",
+      "name": "Essays of the essence (Vinod Ganesan)",
+      "site_url": "https://vinodganesan.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "inverted-passion",
+      "name": "Inverted Passion (Paras Chopra)",
+      "site_url": "https://invertedpassion.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "market-bites",
+      "name": "Market Bites (Filter Coffee)",
+      "site_url": "https://marketbites.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "markets-india"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "shaadi-salary-stability",
+      "name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "site_url": "https://shaadisalarystability.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "personal-finance"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "pink-report",
+      "name": "The Pink Report (Daniel Pink)",
+      "site_url": "https://danielpink.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "iit-prof-musings",
+      "name": "Musings of an IIT Prof (Jeevanjyoti Chakraborty)",
+      "site_url": "https://jeevanjyoti4.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "memos-sooraj",
+      "name": "Memos by Sooraj (Sooraj Chandran)",
+      "site_url": "https://www.memos.soorajchandran.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "language-models-co",
+      "name": "Language Models & Co. (Jay Alammar)",
+      "site_url": "https://newsletter.languagemodels.co/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
+      "failing": false,
+      "last_error": null
+    },
+    {
+      "id": "chasing-curiosity",
+      "name": "Chasing Curiosity (Aman Dalmia)",
+      "site_url": "https://amandalmia.substack.com/",
+      "kind": "feed",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "follow": true,
+      "paywall": "metered",
+      "status": "active",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -403,7 +650,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -419,7 +666,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -435,7 +682,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -451,7 +698,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -468,7 +715,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -485,7 +732,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -502,7 +749,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -519,7 +766,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -536,7 +783,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -553,7 +800,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -569,7 +816,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -586,7 +833,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -603,7 +850,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -619,7 +866,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -636,7 +883,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -652,7 +899,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -668,7 +915,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -684,7 +931,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -700,7 +947,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -717,7 +964,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -734,7 +981,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -751,7 +998,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -767,7 +1014,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -783,7 +1030,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -799,7 +1046,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -815,7 +1062,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -831,7 +1078,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -847,7 +1094,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -863,7 +1110,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -879,7 +1126,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -896,7 +1143,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -913,7 +1160,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -929,7 +1176,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -945,7 +1192,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -961,7 +1208,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     },
@@ -977,7 +1224,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-16T05:34:20+00:00",
+      "last_ok_at": "2026-12-16T11:52:40+00:00",
       "failing": false,
       "last_error": null
     }
