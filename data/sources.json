@@ -465,6 +465,24 @@
       "author": "Hamel Husain"
     },
     {
+      "id": "s-anand",
+      "name": "S Anand",
+      "kind": "feed",
+      "feed_url": "https://www.s-anand.net/blog/index.xml",
+      "site_url": "https://www.s-anand.net/blog/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "author": "S Anand"
+    },
+    {
       "id": "import-ai",
       "name": "Import AI",
       "kind": "feed",
