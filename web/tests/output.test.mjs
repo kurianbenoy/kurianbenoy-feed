@@ -22,10 +22,12 @@ test("every planned page is built", () => {
   }
 });
 
-test("no scripts, no inline styles, nothing loaded from another site", () => {
+test("only our own script, no inline styles, nothing loaded from another site", () => {
   for (const f of pages) {
     const html = readFileSync(f, "utf8");
-    assert.doesNotMatch(html, /<script/i, `${f} has a script`);
+    for (const s of html.match(/<script[^>]*>[\s\S]*?<\/script>/gi) || []) {
+      assert.equal(s, '<script src="/done.js" defer></script>', `${f} has another script: ${s}`);
+    }
     assert.doesNotMatch(html, /\sstyle=/i, `${f} has an inline style`);
     assert.doesNotMatch(html, /<style/i, `${f} has a <style> block`);
     assert.doesNotMatch(html, /<(link|img|iframe)[^>]+(href|src)="(https?:)?\/\//i, `${f} loads from another site`);
@@ -41,6 +43,7 @@ test("strict CSP header is shipped", () => {
   const headers = readFileSync(join(dist, "_headers"), "utf8");
   assert.match(headers, /default-src 'none'/);
   assert.doesNotMatch(headers, /unsafe-inline|unsafe-eval/);
+  assert.match(headers, /script-src 'self';/);
 });
 
 test("the home page leads with the people you follow", () => {

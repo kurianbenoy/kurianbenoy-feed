@@ -6,8 +6,10 @@ interface Props {
   card: Card;
   /** "line": one line, for the wire; "read": with the opening line, for long reads, papers and people. */
   variant?: "line" | "read";
+  /** Can be crossed off (people you follow); the button is added by /done.js. */
+  crossable?: boolean;
 }
-const { card, variant = "read" } = Astro.props;
+const { card, variant = "read", crossable = false } = Astro.props;
 const byline = card.author && !card.source_name.includes(card.author) ? `${card.author}, ${card.source_name}` : card.source_name;
 ---
 
@@ -21,7 +23,7 @@ const byline = card.author && !card.source_name.includes(card.author) ? `${card.
       </span>
     </li>
   ) : (
-    <li class="read">
+    <li class="read" data-url={crossable ? card.url : undefined}>
       <h3>
         <a href={card.url}>{card.title}</a>
       </h3>

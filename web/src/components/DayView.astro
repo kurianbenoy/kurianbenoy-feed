@@ -12,15 +12,16 @@ const { day } = Astro.props;
 {
   day.following.length > 0 ? (
     <Section id="following" title="From people you follow" time="new" lead>
-      <ul class="reads">
+      <ul class="reads" data-crossable>
         {day.following.map((c) => (
-          <Item card={c} />
+          <Item card={c} crossable />
         ))}
       </ul>
+      <script is:inline src="/done.js" defer></script>
     </Section>
   ) : (
     <Section id="following" title="From people you follow" time="new" lead>
-      <p class="empty">Nothing new from the people you follow this week.</p>
+      <p class="empty">Nothing from the people you follow in the last two months.</p>
     </Section>
   )
 }

@@ -25,8 +25,9 @@ def test_sections(make_registry, tmp_path):
         source(id="arxiv", speed="papers"),
     )
     store = Store(tmp_path / "t.db")
-    add(store, "friend", 1, 100)  # 4 days old: still leads
-    add(store, "friend", 2, 24 * 9)  # too old
+    add(store, "friend", 1, 100)  # 4 days old: leads
+    add(store, "friend", 2, 24 * 30)  # a month old: waits to be crossed off
+    add(store, "friend", 3, 24 * 61)  # too old
     for n in range(6):
         add(store, "wire", n, n)  # 6 fast items, max 3 per source
     add(store, "essays", 1, 30)
@@ -39,7 +40,7 @@ def test_sections(make_registry, tmp_path):
 
     day = compose(reg, store, tmp_path / "out", now=NOW)
 
-    assert [c["title"] for c in day["following"]] == ["friend 1"]
+    assert [c["title"] for c in day["following"]] == ["friend 1", "friend 2"]
     assert len(day["new"]) == 3 and all(c["source_id"] == "wire" for c in day["new"])
     assert [(c["title"], c["read_minutes"], c["opening_line"]) for c in day["long_reads"]] == [("essays 1", 5, "It began.")]
     assert day["papers"][0]["preprint"] is True

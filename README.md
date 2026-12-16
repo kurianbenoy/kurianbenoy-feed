@@ -9,7 +9,7 @@ The home page, in order:
 
 | Section | What it holds |
 | --- | --- |
-| From people you follow | Every new post in the last 7 days from the people in `data/sources.json` with `"follow": true` |
+| From people you follow | Every post in the last 60 days from the people in `data/sources.json` with `"follow": true`, until you cross it off with its **Done** button |
 | What's new (1′) | Fast sources, last 72 hours, one line each, at most 3 per source, one headline per story |
 | Long reads (10′) | Slow sources, 3,000+ characters, last 14 days, opened by the writer's own first sentence |
 | Papers (10′) | New arXiv papers in cs.CL, eess.AS, cs.SD, cs.LG that mention speech, audio or Indic languages |

@@ -361,3 +361,47 @@ code {
     margin-bottom: 0.25rem;
   }
 }
+
+/* crossing off posts from people you follow (added by /done.js) */
+.reads > li[data-url] {
+  position: relative;
+  padding-right: 4.5rem;
+}
+.section.lead .reads > li[data-url] {
+  padding-right: 5rem;
+}
+button.cross {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.1rem 0.65rem;
+  cursor: pointer;
+}
+button.cross:hover,
+button.cross:focus-visible {
+  background: var(--accent);
+  color: var(--paper);
+}
+li.is-done h3,
+li.is-done blockquote {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+button.linkish {
+  font: inherit;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.crossed:empty {
+  display: none;
+}

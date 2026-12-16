@@ -1,7 +1,8 @@
 """Choose the day's reading and write it as JSON for the site.
 
 Rules only, no model calls:
-- From people you follow: every new post from a followed source in the last 7 days. Leads the page.
+- From people you follow: every post from a followed source in the last 60 days. Leads the page;
+  the site hides a post once Kurian crosses it off (kept in his browser, not here).
 - What's new: fast sources, last 72 hours (7 days if fewer than 10 items), up to 30.
 - Long reads: slow sources, 3,000+ characters, last 14 days, up to 8, each with its opening line.
 - Papers: arXiv papers matching the paper keywords, last 3 days, up to 10.
@@ -23,7 +24,8 @@ from .store import Store
 
 IST = ZoneInfo("Asia/Kolkata")
 
-FOLLOW_DAYS = 7
+FOLLOW_DAYS = 60  # long enough that a post waits to be crossed off on the site
+FOLLOW_MAX = 100
 NEW_HOURS = 72
 NEW_WIDE_DAYS = 7
 NEW_MIN = 10
@@ -100,7 +102,7 @@ def _card(row, registry: Registry) -> dict:
 
 def select(registry: Registry, store: Store, now: datetime) -> dict:
     by_id = registry.by_id()
-    rows = [r for r in store.recent((now - timedelta(days=LONG_DAYS)).isoformat()) if r["source_id"] in by_id]
+    rows = [r for r in store.recent((now - timedelta(days=max(LONG_DAYS, FOLLOW_DAYS))).isoformat()) if r["source_id"] in by_id]
     rows.sort(key=_when, reverse=True)
     used: set[str] = set()
 
@@ -109,8 +111,8 @@ def select(registry: Registry, store: Store, now: datetime) -> dict:
 
     follow = _cap(
         [r for r in rows if by_id[r["source_id"]].follow and fresh(r, FOLLOW_DAYS * 24)],
-        limit=50,
-        per_source=50,
+        limit=FOLLOW_MAX,
+        per_source=FOLLOW_MAX,
     )  # every post, but a post cross-posted on two followed sites shows once
     used.update(r["id"] for r in follow)
 

@@ -72,3 +72,14 @@ The whole fast.ai blog is followed, as are rachel.fast.ai and Hamel Husain's blo
 own site has an empty feed (`feed.xml`); it is followed so his posts show if he writes there, but
 today his writing appears on fast.ai and Answer.AI. A post that appears on two followed sites with
 the same headline is shown once.
+
+## 13. Posts from people you follow stay until crossed off (16 Dec 2026)
+
+Followed posts are kept for 60 days (was 7, decision 3), up to 100, and each has a **Done** button.
+A crossed-off post is hidden; the section says how many and can show them again or undo. What is
+crossed off is kept in the browser's `localStorage`, keyed by the post's URL, so it does not follow
+you to another browser or device. The home page forgets crossed-off URLs once they leave the list.
+This reverses part of decision 6: the site now ships one script of its own, `/done.js`, and the CSP
+adds `script-src 'self'`. There is still no inline script and nothing from another site; the page
+reads the same without it, only without the buttons.
+Rejected for now: syncing across devices (needs a server and a login).
