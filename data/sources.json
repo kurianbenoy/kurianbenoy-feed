@@ -488,13 +488,13 @@
       "kind": "feed",
       "feed_url": "https://filtercoffee.substack.com/feed",
       "site_url": "https://filtercoffee.substack.com/",
-      "speed": "slow",
+      "speed": "fast",
       "topics": [
         "markets-india",
         "personal-finance"
       ],
-      "weight": 3,
-      "follow": true,
+      "weight": 2,
+      "follow": false,
       "paywall": "metered",
       "status": "active",
       "verified_at": "2026-12-16"
@@ -619,12 +619,12 @@
       "kind": "feed",
       "feed_url": "https://marketbites.substack.com/feed",
       "site_url": "https://marketbites.substack.com/",
-      "speed": "slow",
+      "speed": "fast",
       "topics": [
         "markets-india"
       ],
-      "weight": 3,
-      "follow": true,
+      "weight": 2,
+      "follow": false,
       "paywall": "metered",
       "status": "active",
       "verified_at": "2026-12-16"
