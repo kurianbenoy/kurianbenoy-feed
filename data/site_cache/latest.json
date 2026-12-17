@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T21:17:18+00:00",
+  "generated_at": "2026-12-17T01:36:37+00:00",
   "following": [
     {
       "id": "5f28c047648ea626",
@@ -679,18 +679,59 @@
   ],
   "new": [
     {
-      "id": "b84ea4c7f761c909",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "title": "datasette 1.0a49",
+      "id": "3c7778c1c260bd4c",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
       "source_id": "simon-willison",
       "source_name": "Simon Willison's Weblog",
       "author": "Simon Willison",
-      "published_at": "2026-12-16T05:30:37+00:00",
+      "published_at": "2026-12-16T23:54:15+00:00",
       "topics": [
         "ai-ml",
         "python-devtools",
         "open-source"
       ]
+    },
+    {
+      "id": "97b54fc9f57a3373",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "title": "xkcd 3338: Internet Friends",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-16T22:17:40+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "7ba05cd5e5d14979",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "title": "California Brown Pelican",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-16T16:35:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "d4cdb73a69b98581",
+      "url": "https://lwn.net/Articles/1112856/",
+      "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "daroc",
+      "published_at": "2026-12-17T00:15:32+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "bae2c982ade1bdd5",
@@ -756,34 +797,6 @@
       ]
     },
     {
-      "id": "9ffe27ef094a6aa3",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-15T23:54:07+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "4f2db7d58c6615c9",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
       "id": "4ab4a6e8303c98b9",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
       "title": "Conversion/Switch of Government of India Dated Securities",
@@ -794,19 +807,6 @@
       "topics": [
         "markets-india"
       ]
-    },
-    {
-      "id": "17451d759ce141ef",
-      "url": "https://lwn.net/Articles/1114412/",
-      "title": "Security updates for Wednesday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-16T13:59:48+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
     },
     {
       "id": "293cd7f89f9c1300",
@@ -875,6 +875,84 @@
       "paywall": "metered"
     },
     {
+      "id": "d4aa41ccfc14e198",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
+      "title": "Sensex today | Stock Market Live Updates: Stock to buy today: BHEL (₹447.45) – BUY",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-17T01:28:06+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1d8456af8585cfb2",
+      "url": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
+      "title": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T01:27:49+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "338eb728135c8a42",
+      "url": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
+      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "dev.to by mirotalk",
+      "published_at": "2026-12-17T01:22:23+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "5233b4d3939e31d1",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-17-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797468273993.html",
+      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T01:20:49+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "46865418907268b6",
+      "url": "https://www.livemint.com/market/ipo/indias-2027-ipo-queue-five-big-names-investors-will-be-watching-11797421750296.html",
+      "title": "India's 2027 IPO queue: Five big names investors will be watching",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T01:16:07+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "2ca96e9170c316fb",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+      "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-17T00:53:03+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "21f8014500f758da",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -901,67 +979,42 @@
       ]
     },
     {
-      "id": "18236e1bbaabaed1",
-      "url": "https://dynomight.net/feed-readers/",
-      "title": "Feed readers have design issues",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "dynomight.net by dynomight",
-      "published_at": "2026-12-16T21:10:20+00:00",
+      "id": "32376f983eb9989b",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "title": "I don't want your goddamn Claude output",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "pupppet",
+      "published_at": "2026-12-16T23:28:40+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "367c90b670f01cff",
-      "url": "https://www.livemint.com/market/arabica-coffee-lower-as-exchange-stocks-climb-robusta-gains-11797455016180.html",
-      "title": "Arabica coffee lower as exchange stocks climb, robusta gains",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T21:03:35+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "94d1d30035a78f54",
-      "url": "https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html",
-      "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-16T20:37:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4e44eb057a9ff7c1",
-      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
-      "title": "Termina: a lightweight Warp-style terminal",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "lyra-website.avrame.workers.dev by avi_e",
-      "published_at": "2026-12-16T20:35:15+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "f2fa605e58ec3ccf",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind blog",
-      "author": null,
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "topics": [
         "ai-ml"
+      ]
+    },
+    {
+      "id": "c58d072f6d765397",
+      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
+      "title": "MariaDB Post-Auth RCE",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "brosu.dev via Helithumper",
+      "published_at": "2026-12-16T23:22:38+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "0a572194eb253719",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "seclists.org via DeepLogin",
+      "published_at": "2026-12-16T22:54:22+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -977,29 +1030,15 @@
       ]
     },
     {
-      "id": "776f5e9afff1a453",
-      "url": "https://www.livemint.com/market/us-stocks-jump-powered-by-tech-shares-11797451039924.html",
-      "title": "US stocks jump, powered by tech shares",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
+      "id": "266182f0f7259897",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "title": "Building planetary resilience against disease outbreaks",
+      "source_id": "google-research",
+      "source_name": "Google Research blog",
       "author": null,
-      "published_at": "2026-12-16T19:57:19+00:00",
+      "published_at": "2026-12-16T21:50:44+00:00",
       "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "968f3faff706db5a",
-      "url": "https://xkcd.com/3338/",
-      "title": "Internet Friends",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "xkcd.com via gmem",
-      "published_at": "2026-12-16T19:57:12+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
     },
     {
@@ -1016,59 +1055,34 @@
       ]
     },
     {
-      "id": "ce029cb48018689e",
-      "url": "https://annas-archive.gl/",
-      "title": "The End of Anna's Archive",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "jarboot",
-      "published_at": "2026-12-16T18:58:40+00:00",
+      "id": "f2fa605e58ec3ccf",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind blog",
+      "author": null,
+      "published_at": "2026-12-16T20:03:38+00:00",
       "topics": [
-        "open-source",
         "ai-ml"
-      ]
-    },
-    {
-      "id": "1975d6d965c9144c",
-      "url": "https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece",
-      "title": "Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-16T17:42:06+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ae31d12e5d9ca515",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
-      "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-16T17:39:11+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8b3ae0f2ad6b9568",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "source_id": "github-blog",
-      "source_name": "The GitHub Blog",
-      "author": "Kay Venkatrajan",
-      "published_at": "2026-12-16T17:31:44+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
       ]
     }
   ],
   "long_reads": [
+    {
+      "id": "5b4787d7bd3759be",
+      "url": "https://freefincal.com/how-a-diy-investor-can-actually-document-their-risk-profile/",
+      "title": "How a DIY Investor Can Actually Document Their Risk Profile",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-17T00:30:04+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "A few months ago, I was comparing notes with colleagues on how much we each put into SIPs every month.",
+      "read_minutes": 4
+    },
     {
       "id": "691cda6ef4b472a7",
       "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
@@ -1158,21 +1172,6 @@
       "opening_line": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein.",
       "read_minutes": 44,
       "paywall": "metered"
-    },
-    {
-      "id": "10c7845c1a895cda",
-      "url": "https://freefincal.com/spiva-india-scorecards-the-data-that-kills-the-dogma-of-active-outperformance/",
-      "title": "SPIVA India Scorecards: The Data That Kills The Dogma Of Active Outperformance",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-15T00:30:34+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "The mutual fund industry in India thrives on two key narratives:",
-      "read_minutes": 14
     },
     {
       "id": "8a15e90209f96000",
