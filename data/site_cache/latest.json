@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:24:00+00:00",
+  "generated_at": "2026-12-17T17:59:20+00:00",
   "following": [
+    {
+      "id": "cb6f1558c5b14faf",
+      "url": "https://www.s-anand.net/blog/how-do-you-spot-ai-writing/",
+      "title": "How do you spot AI writing",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-17T14:11:20+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Here’s what I shared for a request from Forbes about How To Spot AI Writing And AI Playing Telephone With Company Data?",
+      "read_minutes": 6
+    },
+    {
+      "id": "a42ddbd5edf496d4",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_id": "hamel-husain",
+      "source_name": "Hamel Husain",
+      "author": "Antaripa Saha",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Over the past few months, we’ve been investigating public AI benchmarks.",
+      "read_minutes": 17
+    },
     {
       "id": "22e47762cda44f4c",
       "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
@@ -694,6 +724,130 @@
   ],
   "new": [
     {
+      "id": "87011ba951ef15a2",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+      "title": "Governor’s Interaction with MSMEs and Banks",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "64266cffc67731f8",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
+      "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "afaf573dda012c73",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "ee706ac258555a12",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
+    },
+    {
+      "id": "1908d4b44d849fd5",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source_id": "federal-reserve",
+      "source_name": "Federal Reserve press releases",
+      "author": null,
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "716d09a45ee61345",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source_id": "federal-reserve",
+      "source_name": "Federal Reserve press releases",
+      "author": null,
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "03182f4b78210105",
+      "url": "https://lwn.net/Articles/1114741/",
+      "title": "Systemd v263 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-17T15:53:34+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "cf8823ed7bd3d644",
+      "url": "https://lwn.net/Articles/1112005/",
+      "title": "[$] The trouble with FUSE mounts in user namespaces",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "corbet",
+      "published_at": "2026-12-17T15:27:30+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f6b2bb0731799adb",
+      "url": "https://lwn.net/Articles/1114733/",
+      "title": "X.Org Xservers 26.1.0 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-17T14:57:55+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "84aa69600952016a",
+      "url": "https://abnormalreturns.com/2026/12/17/longform-links-agentic-power/",
+      "title": "Longform links: agentic power",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-17T14:11:28+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
       "id": "3c7778c1c260bd4c",
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -722,42 +876,6 @@
       ]
     },
     {
-      "id": "46679c6ed7c5826c",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
-      "title": "Underwriting Auction for sale of Government Securities for &#8377;33,000 crore on December 18, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-17T06:23:46+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "de1f10ea9c58e759",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-17T06:23:46+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "a13c9b5fc031729a",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
-      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-17T06:23:46+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
       "id": "7ba05cd5e5d14979",
       "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "title": "California Brown Pelican",
@@ -772,17 +890,30 @@
       ]
     },
     {
-      "id": "d4cdb73a69b98581",
-      "url": "https://lwn.net/Articles/1112856/",
-      "title": "[$] LWN.net Weekly Edition for December 17, 2026",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "daroc",
-      "published_at": "2026-12-17T00:15:32+00:00",
+      "id": "995fb32450b59999",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-17T00:00:00+00:00",
       "topics": [
+        "ai-ml",
         "open-source"
-      ],
-      "paywall": "metered"
+      ]
+    },
+    {
+      "id": "41ca1e71c1d1023b",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source_id": "hugging-face",
+      "source_name": "Hugging Face blog",
+      "author": null,
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "open-source"
+      ]
     },
     {
       "id": "bae2c982ade1bdd5",
@@ -794,6 +925,81 @@
       "published_at": "2026-12-16T18:27:04+00:00",
       "topics": [
         "markets-us"
+      ]
+    },
+    {
+      "id": "078030b125e01f9c",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
+      "title": "Appeal No. 7189 of 2026 filed by Ajay Singh",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "5a202992916be02e",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "aaf6f8d504ac2e94",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi_106346.html",
+      "title": "Appeal No. 7187 of 2026 filed by Akshay Naresh Sikchi",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "89b89f0abaa22bc0",
+      "url": "https://www.livemint.com/market/stock-market-news/moderna-shares-surge-28-to-5-year-high-after-cancer-vaccine-trial-update-with-merck-stock-rallies-over-800-in-2026-11797529681404.html",
+      "title": "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T17:54:42+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "0357b99a2c591d64",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipo-sagar-defence-engineering-set-for-public-issue-launch-date-price-band-listing-date-and-other-details-11797525060750.html",
+      "title": "Upcoming IPO: Sagar Defence Engineering set for public issue - launch date, price band, listing date, and other details",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T17:38:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1368821cdd5d7606",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "title": "Technical analysis of the November 2026 security incident",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "1password.com via whymarrh",
+      "published_at": "2026-12-17T17:29:52+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -810,30 +1016,42 @@
       ]
     },
     {
-      "id": "0664531f663ca60f",
-      "url": "https://lwn.net/Articles/1112333/",
-      "title": "[$] Late-bound argument defaults for Python",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jake",
-      "published_at": "2026-12-16T15:53:02+00:00",
+      "id": "d07baec1aae5407e",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "phoronix.com via alemi",
+      "published_at": "2026-12-17T17:19:20+00:00",
       "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
+        "open-source",
+        "python-devtools"
+      ]
     },
     {
-      "id": "895249308a912a52",
-      "url": "https://lwn.net/Articles/1114418/",
-      "title": "A Gentle Introduction to Xenomai (Sigma Star)",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-16T15:07:32+00:00",
+      "id": "87588e29dd0215bb",
+      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "author": null,
+      "published_at": "2026-12-17T17:00:00+00:00",
       "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "69d4ea9856229cf5",
+      "url": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
+      "title": "Universal Pairing of Machines",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "blog.cofree.coffee by solomon",
+      "published_at": "2026-12-17T16:52:53+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
     },
     {
       "id": "6fbef340e5560ab4",
@@ -848,244 +1066,106 @@
       ]
     },
     {
-      "id": "293cd7f89f9c1300",
-      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
-      "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-16T13:00:24+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "b274f631b75044d1",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "title": "Hugging Face Memo Series",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-16T12:20:44+00:00",
-      "topics": [
-        "ai-ml",
-        "open-source"
-      ]
-    },
-    {
-      "id": "2a5a8c58accdeb71",
-      "url": "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
-      "title": "Patanjali shares tumble 9% to 52-week low despite ₹965-crore buyback plan",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-17T06:18:37+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ff7e8864806832d0",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-fixes-price-band-at-134-142-share-valuation-pegged-at-1400-cr/article71825858.ece",
-      "title": "Supreet Chemicals fixes price band at ₹134-142/ share; valuation pegged at ₹1,400 cr",
+      "id": "12914097c12aee1f",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-asks-industry-to-import-as-much-sugar-as-possible-to-check-price-surge/article71827504.ece",
+      "title": "Indian govt asks industry to import as much sugar as possible to check price surge",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-17T06:12:20+00:00",
+      "published_at": "2026-12-17T16:28:45+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "418ddd22f742b84f",
-      "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
-      "title": "Carlsberg India IPO Day 1 Live Updates: Issue subscribed 0.15 times so far",
+      "id": "cf00ee1147f0f046",
+      "url": "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html",
+      "title": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T16:25:58+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "452bba2a89d993bb",
+      "url": "https://www.thehindubusinessline.com/markets/india-etf-ranks-third-globally-in-november-as-taiwan-chip-funds-slide/article71826812.ece",
+      "title": "MSCI India ETF gave third best return, behind UAE, Qatar in November",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-17T06:08:53+00:00",
+      "published_at": "2026-12-17T16:25:12+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
-    },
+    }
+  ],
+  "long_reads": [
     {
-      "id": "86e72b5fafbd88e1",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/atlanta-electricals-bags-305-crore-getco-transformer-order/article71825882.ece",
-      "title": "Atlanta Electricals bags ₹305 crore GETCO transformer order",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-17T06:08:06+00:00",
+      "id": "ceb36cdd6742e1e7",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "Richard MacManus",
+      "published_at": "2026-12-17T15:00:00+00:00",
       "topics": [
-        "markets-india"
+        "ai-ml"
       ],
+      "opening_line": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation.",
+      "read_minutes": 8,
       "paywall": "metered"
     },
     {
-      "id": "3376b8b6b891ec53",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
-      "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T06:06:22+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "5c56b9c6b6ffa216",
-      "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-crash-9-despite-buyback-at-21-premium-should-shareholders-hold-or-exit-key-levels-to-watch-11797485737953.html",
-      "title": "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T06:02:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a77ecb672a5ab6f0",
-      "url": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
-      "title": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-17T05:57:33+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e5a8380a03157f15",
-      "url": "https://www.business-standard.com/markets/news/carlsberg-india-ipo-vs-listed-alco-bev-stocks-which-is-a-better-play-126121700284_1.html",
-      "title": "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-17T05:56:04+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2362c653bd92d283",
-      "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
-      "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T05:55:50+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "87dbf3794ce05904",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-17T05:47:44+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4adb958b4b21815d",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-17T05:45:17+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "7b9463bef00ae5ff",
-      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-      "title": "Exploring CPU Caches",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "david.alvarezrosa.com via vbernat",
-      "published_at": "2026-12-17T05:25:04+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "92aef45d914c8b0e",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
-      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-17T04:54:55+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3b00dda92d5c3241",
-      "url": "https://filtercoffee.substack.com/p/g20-brings-good-news-for-india",
-      "title": "G20 brings good news for India 🥹",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-16T02:30:39+00:00",
+      "id": "c144ee9937df2457",
+      "url": "https://zerodha.com/z-connect/rainmatter/why-we-backed-vyomic",
+      "title": "Why we backed VyomIC: Building India’s sovereign navigation infrastructure",
+      "source_id": "zerodha-z-connect",
+      "source_name": "Z-Connect by Zerodha",
+      "author": "Dinesh Pai",
+      "published_at": "2026-12-17T12:25:22+00:00",
       "topics": [
         "markets-india",
         "personal-finance"
       ],
-      "opening_line": "Have you ever dreaded attending a conference? We have. But would you say the same if you’re being flown to Miami?",
-      "read_minutes": 6,
+      "opening_line": "Every few years, we come across an opportunity that forces us to pause and think about the long-term impact a single company can have on a country.",
+      "read_minutes": 3
+    },
+    {
+      "id": "33fc79bcfaded0d3",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-17T08:45:17+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance.",
+      "read_minutes": 54,
       "paywall": "metered"
     },
     {
-      "id": "21f8014500f758da",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-16T00:00:00+00:00",
+      "id": "0792b93494eeac2b",
+      "url": "https://zerodha.com/z-connect/business-updates/mtf-updates-no-ddpi-requirement-better-pl-reporting-and-more",
+      "title": "MTF updates: No DDPI requirement, better P&L reporting, and more",
+      "source_id": "zerodha-z-connect",
+      "source_name": "Z-Connect by Zerodha",
+      "author": "Team Zerodha",
+      "published_at": "2026-12-17T07:06:18+00:00",
       "topics": [
-        "ai-ml",
-        "open-source"
-      ]
-    },
-    {
-      "id": "3942a02498698fae",
-      "url": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
-      "title": "Questions to Ask Your Financial Advisor",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-15T21:40:23+00:00",
-      "topics": [
-        "markets-us",
+        "markets-india",
         "personal-finance"
-      ]
-    }
-  ],
-  "long_reads": [
+      ],
+      "opening_line": "We’ve made several improvements to the Margin Trading Facility (MTF) over the last few months.",
+      "read_minutes": 3
+    },
     {
       "id": "5b4787d7bd3759be",
       "url": "https://freefincal.com/how-a-diy-investor-can-actually-document-their-risk-profile/",
@@ -1145,68 +1225,23 @@
       ],
       "opening_line": "Open the steel cupboard in your parents’ bedroom. Behind the sarees, under the old photo albums, there is an envelope.",
       "read_minutes": 5
-    },
-    {
-      "id": "a07ea9273c66a06c",
-      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-      "title": "One dev, a new language, three months: the story of Exact",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published_at": "2026-12-15T17:37:25+00:00",
-      "topics": [
-        "python-devtools"
-      ],
-      "opening_line": "Last year, I had an interesting conversation with Chris Lattner, creator of the Swift programming language, about whether it makes sense to build a new programming language optimized for AI agents.",
-      "read_minutes": 16,
-      "paywall": "metered"
-    },
-    {
-      "id": "93b7b93175665666",
-      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "source_id": "interconnects",
-      "source_name": "Interconnects",
-      "author": "Nathan Lambert",
-      "published_at": "2026-12-15T12:02:51+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety.",
-      "read_minutes": 4,
-      "paywall": "metered"
-    },
-    {
-      "id": "025282bf58f887a4",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "swyx .ai",
-      "published_at": "2026-12-15T07:03:53+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein.",
-      "read_minutes": 44,
-      "paywall": "metered"
-    },
-    {
-      "id": "8a15e90209f96000",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "source_id": "sebastian-raschka",
-      "source_name": "Ahead of AI",
-      "author": "Sebastian Raschka, PhD",
-      "published_at": "2026-12-12T12:21:28+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa.",
-      "read_minutes": 4
     }
   ],
   "books": [
+    {
+      "id": "fd5ea0ebcbcd2882",
+      "url": "https://jankipul.com/excerpt-from-shahadats-novel.html",
+      "title": "शहादत के उपन्यास ‘मुहल्ले का आख़िरी हिंदू घर’ का एक अंश",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-17T07:54:54+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "युवा लेखक शहादत की कहानियाँ हम सब पढ़ते रहे हैं। उनका पहला उपन्यास प्रकाशित हुआ है- मुहल्ले का आख़िरी हिंदू घर। लोकभारती प्रकाशन से प्रकाशित इस उपन्यास का एक रोचक अंश पढ़ते हैं- मॉडरेटर",
+      "read_minutes": 7
+    },
     {
       "id": "0fe5c677f78c1b6e",
       "url": "https://samalochan.com/kavita-kuch-qatra-byont/",
@@ -1220,6 +1255,34 @@
       ],
       "opening_line": "Home » कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
       "read_minutes": 21
+    },
+    {
+      "id": "c1e57deb3989922f",
+      "url": "https://scroll.in/article/1097369/a-new-biography-examines-former-nagaland-cm-sc-jamirs-role-in-ending-insurgency-in-the-state",
+      "title": "A new biography examines former Nagaland CM SC Jamir’s role in ending insurgency in the state",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Of the prime ministers from outside the Congress family, none occupies a more interesting place in SC Jamir’s political memory than Atal Bihari Vajpayee.",
+      "read_minutes": 6
+    },
+    {
+      "id": "4cd42490ad7cc84d",
+      "url": "https://scroll.in/article/1097563/whole-body-mri-scans-for-healthy-people-will-do-more-harm-than-good",
+      "title": "Whole body MRI scans for healthy people will do more harm than good",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-17T17:58:56+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "What do Kim Kardashian, Chris Hemsworth and Gwyneth Paltrow have in common?",
+      "read_minutes": 4
     },
     {
       "id": "beac62b951748d12",
@@ -1278,18 +1341,18 @@
       "read_minutes": 9
     },
     {
-      "id": "a7200aa8de12241d",
-      "url": "https://jankipul.com/mohammad-sajjad-on-rahi-masoom-raza.html",
-      "title": "हिंदुस्तानियत, बंटवारे और भारतीय धर्मनिरपेक्षता पर राही मासूम रज़ा के विचार",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-11T03:09:42+00:00",
+      "id": "05d5ea39ae8e6579",
+      "url": "https://www.hindustantimes.com/books/on-watching-this-is-endometriosis-101797500526094.html",
+      "title": "On watching This Is Endometriosis",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-17T09:42:05+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "प्रसिद्ध इतिहासकार मोहम्मद सज्जाद का या लेख राही मासूम रज़ा के साहित्य, उनके लेखन और वक्तव्यों के माध्यम से उनके विचारों को समझने-समझाने की बेहतरीन कोशिश है। मूल रूप से सज्जाद साहब ने यह पर्चा अंजुमन तरक़्क़ी उर्दू में राही साहब की जन्मशताब्दी के मौक़े पर आयोजित कार्यक्रम में…",
-      "read_minutes": 21
+      "opening_line": "This Is Endometriosis (available for free on YouTube) by Georgie Wileman and Matt Houghton won the BAFTA for British short non-fiction film this year.",
+      "read_minutes": 6
     },
     {
       "id": "73d10707aacd4176",
@@ -1304,34 +1367,6 @@
       ],
       "opening_line": "In the introduction to The Forest of Snow by Swami Ramananda Bharati, translator Somdatta Mandal writes that it is an important work for being one of only two travel narrative of wandering ascetics in the late nineteenth century.",
       "read_minutes": 4
-    },
-    {
-      "id": "893f8d241af6b99b",
-      "url": "https://www.hindustantimes.com/books/rachel-clarke-medicine-is-a-marriage-of-science-and-humanity-101797402948089.html",
-      "title": "Rachel Clarke: “Medicine is a marriage of science and humanity”",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-16T06:35:47+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Reading The Story of a Heart, which won the Women’s Prize for Non-Fiction last year, I felt like it was a pushback against the conventional notion of what technology can achieve.",
-      "read_minutes": 7
-    },
-    {
-      "id": "9dc60f5dbd675565",
-      "url": "https://thehooghlyreview.com/sadie-kaye-vs-sam-powney/",
-      "title": "In A World Forced to Speak Corporatese, One Man Set Out to Deliver Us from Deliverables…",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-10T14:02:11+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "SK: If a detective looked at your browser tabs right now, would they arrest you, call an exorcist, or buy you a weighted blanket?",
-      "read_minutes": 8
     }
   ],
   "papers": [
