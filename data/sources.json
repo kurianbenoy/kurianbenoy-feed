@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "topics": [
     {
       "slug": "ai-ml",
@@ -33,6 +33,10 @@
     {
       "slug": "python-devtools",
       "name": "Python and developer tools"
+    },
+    {
+      "slug": "books-publishing",
+      "name": "Books and publishing"
     }
   ],
   "paper_keywords": {
@@ -1327,6 +1331,200 @@
       "paywall": "open",
       "status": "active",
       "verified_at": "2026-12-15"
+    },
+    {
+      "id": "publishing-perspectives-india",
+      "name": "Publishing Perspectives (India)",
+      "kind": "feed",
+      "feed_url": "https://publishingperspectives.com/tag/india/feed/",
+      "site_url": "https://publishingperspectives.com/tag/india/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "printweek-publishing",
+      "name": "PrintWeek India: Publishing",
+      "kind": "page_links",
+      "feed_url": "https://www.printweek.in/topic/publishing",
+      "site_url": "https://www.printweek.in/topic/publishing",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "include": "^https://www\\.printweek\\.in/article/"
+    },
+    {
+      "id": "scroll-books",
+      "name": "Scroll: Books",
+      "kind": "page_links",
+      "feed_url": "https://scroll.in/tag/books",
+      "site_url": "https://scroll.in/tag/books",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "include": "^https://scroll\\.in/article/"
+    },
+    {
+      "id": "hindu-book-reviews",
+      "name": "The Hindu: Book reviews",
+      "kind": "feed",
+      "feed_url": "https://www.thehindu.com/books/books-reviews/feeder/default.rss",
+      "site_url": "https://www.thehindu.com/books/books-reviews/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "metered",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "jankipul",
+      "name": "Jankipul (Hindi)",
+      "kind": "feed",
+      "feed_url": "https://www.jankipul.com/feed",
+      "site_url": "https://www.jankipul.com/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "samalochan",
+      "name": "Samalochan (Hindi)",
+      "kind": "feed",
+      "feed_url": "https://samalochan.com/feed/",
+      "site_url": "https://samalochan.com/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 3,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "kitaab",
+      "name": "Kitaab",
+      "kind": "feed",
+      "feed_url": "https://kitaab.org/feed/",
+      "site_url": "https://kitaab.org/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "indian-express-books",
+      "name": "Indian Express: Books and literature",
+      "kind": "feed",
+      "feed_url": "https://indianexpress.com/section/books-and-literature/feed/",
+      "site_url": "https://indianexpress.com/section/books-and-literature/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "hooghly-review",
+      "name": "The Hooghly Review",
+      "kind": "feed",
+      "feed_url": "https://thehooghlyreview.com/feed/",
+      "site_url": "https://thehooghlyreview.com/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "indian-book-club",
+      "name": "The Indian Book Club (Leaflets)",
+      "kind": "feed",
+      "feed_url": "https://indianbookclub.substack.com/feed",
+      "site_url": "https://indianbookclub.substack.com/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 2,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "svara",
+      "name": "Svara",
+      "kind": "feed",
+      "feed_url": "https://svara.substack.com/feed",
+      "site_url": "https://svara.substack.com/",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "hindustan-times-books",
+      "name": "Hindustan Times: Books",
+      "kind": "feed",
+      "feed_url": "https://www.hindustantimes.com/feeds/rss/books/rssfeed.xml",
+      "site_url": "https://www.hindustantimes.com/books",
+      "speed": "books",
+      "topics": [
+        "books-publishing"
+      ],
+      "weight": 1,
+      "follow": false,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-17"
     }
   ]
 }

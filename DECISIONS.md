@@ -93,3 +93,16 @@ brings back; the list is capped at 2,000. Each Done or Undo sends that one chang
 do not overwrite each other's list; on load the server's list replaces the browser's. The server
 forgets entries after 90 days. If the server cannot be reached, the page works as in decision 13.
 The CSP adds `connect-src 'self'`.
+
+## 15. Books and publishing get their own section (17 Dec 2026)
+
+Twelve sources on Indian books, under the topic `books-publishing` and a new speed, `books`. Kurian
+is most interested in publishing in Indian languages, then in English books. Put in What's new, they
+would have filled most of its 30 places (Indian Express alone posts about 44 a month), so they have
+their own section after Long reads: last 7 days, up to 12, at most 2 per source, each with its
+opening line when there is one. Ranking is by weight, so the Hindi literary sites (Jankipul,
+Samalochan) and the trade press (Publishing Perspectives' India coverage, PrintWeek) come before
+English reviews. PrintWeek and Scroll have no usable feed and are read as `page_links`.
+Not added: Sadaneera, Jeyamohan (Tamil, about 20 posts a month), Pratham Books, Bound, Words Without
+Borders. No working Malayalam books feed was found. The Book People, the closest fit, stopped in
+August 2024.

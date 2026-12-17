@@ -20,7 +20,7 @@ export const GET: APIRoute = ({ site }) => {
   const entries = days
     .map((d) => {
       const html =
-        list("From people you follow", d.following) + list("Long reads", d.long_reads) + list("Papers", d.papers) + list("What's new", d.new);
+        list("From people you follow", d.following) + list("Long reads", d.long_reads) + list("Books and publishing", d.books) + list("Papers", d.papers) + list("What's new", d.new);
       return `<entry><title>${esc(longDate(d.date))}</title><id>${base}/days/${d.date}/</id><link href="${base}/days/${d.date}/"/><updated>${d.generated_at}</updated><content type="html">${esc(html)}</content></entry>`;
     })
     .join("\n");

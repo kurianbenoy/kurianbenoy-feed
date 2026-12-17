@@ -12,6 +12,7 @@ The home page, in order:
 | From people you follow | Every post in the last 60 days from the people in `data/sources.json` with `"follow": true`, until you cross it off with its **Done** button (synced across browsers, see below) |
 | What's new (1′) | Fast sources, last 72 hours, one line each, at most 3 per source, one headline per story |
 | Long reads (10′) | Slow sources, 3,000+ characters, last 14 days, opened by the writer's own first sentence |
+| Books and publishing (5′) | Book sources, last 7 days, at most 12 and 2 per source; Indian-language publishing, translation and the book trade rank first |
 | Papers (10′) | New arXiv papers in cs.CL, eess.AS, cs.SD, cs.LG that mention speech, audio or Indic languages |
 
 No language model is called anywhere. Nothing is summarised.
@@ -39,7 +40,7 @@ Edit `data/sources.json`, then run `kfeed sources validate` and `kfeed sources c
 - `kind`: `feed` (RSS/Atom), `sitemap` (new URLs matching `include` are new posts), or `page_links`
   (new links on a page, filtered by `include`/`exclude`). Use the last two for sites with no feed.
   Their first read only records what is there; later reads show what is new.
-- `speed`: `fast` (What's new), `slow` (Long reads), `papers` (arXiv, filtered by `paper_keywords`).
+- `speed`: `fast` (What's new), `slow` (Long reads), `books` (Books and publishing), `papers` (arXiv, filtered by `paper_keywords`).
 - `follow: true` puts every new post at the top of the page.
 - `paywall`: `open`, `metered` or `paid`. Pages of non-open sources are never fetched.
 - `weight`: 1 to 3, how much a source counts in ranking.

@@ -5,6 +5,8 @@ Rules only, no model calls:
   the site hides a post once Kurian crosses it off (kept in his browser, not here).
 - What's new: fast sources, last 72 hours (7 days if fewer than 10 items), up to 30.
 - Long reads: slow sources, 3,000+ characters, last 14 days, up to 8, each with its opening line.
+- Books and publishing: book sources, last 7 days, up to 12, at most 2 a source, with the opening
+  line when there is one. Weight leads, so Indian-language and trade sources come before reviews.
 - Papers: arXiv papers matching the paper keywords, last 3 days, up to 10.
 No source fills more than 3 places in a section, an item appears in one section only, and
 two headlines sharing most of their words count as one story (the first, best-ranked, is kept).
@@ -33,6 +35,9 @@ NEW_MAX = 30
 LONG_DAYS = 14
 LONG_MIN_CHARS = 3000
 LONG_MAX = 8
+BOOKS_DAYS = 7
+BOOKS_MAX = 12
+BOOKS_PER_SOURCE = 2
 PAPER_DAYS = 3
 PAPER_MAX = 10
 PER_SOURCE = 3
@@ -136,6 +141,11 @@ def select(registry: Registry, store: Store, now: datetime) -> dict:
     long_reads = _cap(long_pool, LONG_MAX)
     used.update(r["id"] for r in long_reads)
 
+    books_pool = [r for r in rows if by_id[r["source_id"]].speed == "books" and fresh(r, BOOKS_DAYS * 24)]
+    books_pool.sort(key=lambda r: by_id[r["source_id"]].weight / (1 + _age_hours(r, now) / 48), reverse=True)
+    books = _cap(books_pool, BOOKS_MAX, BOOKS_PER_SOURCE)
+    used.update(r["id"] for r in books)
+
     paper_pool = [r for r in rows if r["is_paper"] and fresh(r, PAPER_DAYS * 24)]
     # papers matching more of the subjects first, then the newest
     paper_pool.sort(key=lambda r: (len(json.loads(r["topics"])), _when(r)), reverse=True)
@@ -145,6 +155,7 @@ def select(registry: Registry, store: Store, now: datetime) -> dict:
         "following": [_card(r, registry) for r in follow],
         "new": [_card(r, registry) for r in new],
         "long_reads": [_card(r, registry) for r in long_reads],
+        "books": [_card(r, registry) for r in books],
         "papers": [_card(r, registry) for r in papers],
     }
 

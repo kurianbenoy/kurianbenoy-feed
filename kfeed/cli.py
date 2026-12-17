@@ -82,7 +82,7 @@ def cmd_compose(args) -> int:
     e = compose_mod.compose(reg, store, args.out)
     print(
         f"compose {e['date']}: {len(e['following'])} following, {len(e['new'])} new, "
-        f"{len(e['long_reads'])} long reads, {len(e['papers'])} papers"
+        f"{len(e['long_reads'])} long reads, {len(e['books'])} books, {len(e['papers'])} papers"
     )
     store.close()
     return 0

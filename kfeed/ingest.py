@@ -263,13 +263,13 @@ def ingest(registry: Registry, store: Store, only: set[str] | None = None, log=p
 # enrich ----------------------------------------------------------------------------------------
 
 def enrich(registry: Registry, store: Store, limit: int = 80, days: int = 14, log=print) -> int:
-    """Measure new posts from slow and followed sources: title, length, verbatim opening line.
+    """Measure new posts from slow, book and followed sources: title, length, verbatim opening line.
 
     The feed's own content is used when it holds the full post; otherwise the page is fetched,
     except for paywalled sources, whose pages are never read.
     """
     by_id = registry.by_id()
-    wanted = [s.id for s in registry.active() if s.speed == "slow" or s.follow]
+    wanted = [s.id for s in registry.active() if s.speed in ("slow", "books") or s.follow]
     since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
     rows = store.to_enrich(wanted, since, limit)
 

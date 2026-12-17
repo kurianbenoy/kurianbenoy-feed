@@ -36,6 +36,8 @@ export const day = z.object({
   following: z.array(card),
   new: z.array(card),
   long_reads: z.array(card),
+  /** Added 17 Dec 2026; earlier days have none. */
+  books: z.array(card).default([]),
   papers: z.array(card),
   source_count: z.number().int(),
   failing_sources: z.array(z.string()),
@@ -47,7 +49,7 @@ export const sourceInfo = z.object({
   name: z.string(),
   site_url: webUrl,
   kind: z.enum(["feed", "sitemap", "page_links"]),
-  speed: z.enum(["fast", "slow", "papers"]),
+  speed: z.enum(["fast", "slow", "papers", "books"]),
   topics: z.array(z.string()),
   follow: z.boolean(),
   paywall: z.enum(["open", "metered", "paid"]),

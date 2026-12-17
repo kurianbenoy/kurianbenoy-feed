@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 KINDS = {"feed", "sitemap", "page_links"}
-SPEEDS = {"fast", "slow", "papers"}
+SPEEDS = {"fast", "slow", "papers", "books"}
 PAYWALLS = {"open", "metered", "paid"}
 STATUSES = {"active", "paused"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,62}$")

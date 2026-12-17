@@ -67,3 +67,20 @@ def test_same_story_headlines():
                       "Sebi proposes uniform dormancy rules for demat, trading accounts")
     assert not same_story("Sebi proposes uniform dormancy rules for demat accounts",
                           "Sebi seeks Rs 10.3 crore from Avadhut Sathe")
+
+
+def test_books_section(make_registry, tmp_path):
+    reg = make_registry(
+        source(id="hindi", speed="books", weight=3),
+        source(id="reviews", speed="books", weight=1),
+        source(id="wire", speed="fast"),
+    )
+    store = Store(tmp_path / "t.db")
+    for n in range(4):
+        add(store, "hindi", n, 30 + n)  # at most 2 a source
+        add(store, "reviews", n, 2 + n)  # newer, but weighs less
+    add(store, "hindi", 9, 24 * 8)  # older than a week
+    add(store, "wire", 1, 1)
+    day = compose(reg, store, tmp_path / "out", now=NOW)
+    assert [c["title"] for c in day["books"]] == ["hindi 0", "hindi 1", "reviews 0", "reviews 1"]
+    assert [c["source_id"] for c in day["new"]] == ["wire"]

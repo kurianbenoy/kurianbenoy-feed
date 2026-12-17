@@ -50,7 +50,7 @@ export function topicName(slug: string): string {
 export function allCards(): Card[] {
   const seen = new Map<string, Card>();
   for (const d of getDays()) {
-    for (const c of [...d.following, ...d.long_reads, ...d.papers, ...d.new]) {
+    for (const c of [...d.following, ...d.long_reads, ...d.books, ...d.papers, ...d.new]) {
       if (!seen.has(c.id)) seen.set(c.id, c);
     }
   }

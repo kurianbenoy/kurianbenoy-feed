@@ -8,6 +8,7 @@ const groups = [
   { title: "People you follow", list: sources.filter((s) => s.follow) },
   { title: "Fast sources", list: sources.filter((s) => !s.follow && s.speed === "fast") },
   { title: "Slow sources", list: sources.filter((s) => !s.follow && s.speed === "slow") },
+  { title: "Books and publishing", list: sources.filter((s) => !s.follow && s.speed === "books") },
   { title: "Papers", list: sources.filter((s) => !s.follow && s.speed === "papers") },
 ];
 const failing = sources.filter((s) => s.failing);

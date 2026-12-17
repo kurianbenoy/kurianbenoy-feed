@@ -54,6 +54,20 @@ const { day } = Astro.props;
   }
 </Section>
 
+<Section id="books" title="Books and publishing" time="5′" note="Indian books in every language, and the business of publishing them.">
+  {
+    day.books.length ? (
+      <ul class="reads">
+        {day.books.map((c) => (
+          <Item card={c} />
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">Nothing from the book sources this week.</p>
+    )
+  }
+</Section>
+
 <Section id="papers" title="Papers" time="10′" note="New on arXiv in speech, audio and Indic languages. Opening line from the abstract.">
   {
     day.papers.length ? (

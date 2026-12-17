@@ -49,7 +49,7 @@ test("strict CSP header is shipped", () => {
 
 test("the home page leads with the people you follow", () => {
   const html = readFileSync(join(dist, "index.html"), "utf8");
-  const order = ["From people you follow", "What&#39;s new", "Long reads", "Papers"].map((h) => html.indexOf(h));
+  const order = ["From people you follow", "What&#39;s new", "Long reads", "Books and publishing", "Papers"].map((h) => html.indexOf(h));
   assert.ok(order.every((i) => i > 0), `section missing: ${order}`);
   assert.deepEqual([...order].sort((a, b) => a - b), order);
 });
