@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T01:36:37+00:00",
+  "generated_at": "2026-12-17T06:24:00+00:00",
   "following": [
+    {
+      "id": "22e47762cda44f4c",
+      "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
+      "title": "A Few Highlights from NeurIPS 2026",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Rachel Thomas",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Neural Information Processing Systems (NeurIPS) has been running for 40 years and is the world’s largest research AI conference.",
+      "read_minutes": 8
+    },
     {
       "id": "5f28c047648ea626",
       "url": "https://invertedpassion.substack.com/p/when-youre-not-needed-youre-powerless",
@@ -707,6 +722,42 @@
       ]
     },
     {
+      "id": "46679c6ed7c5826c",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+      "title": "Underwriting Auction for sale of Government Securities for &#8377;33,000 crore on December 18, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T06:23:46+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "de1f10ea9c58e759",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T06:23:46+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "a13c9b5fc031729a",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-17T06:23:46+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
       "id": "7ba05cd5e5d14979",
       "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "title": "California Brown Pelican",
@@ -797,18 +848,6 @@
       ]
     },
     {
-      "id": "4ab4a6e8303c98b9",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-      "title": "Conversion/Switch of Government of India Dated Securities",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-16T14:04:55+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
       "id": "293cd7f89f9c1300",
       "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
       "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -835,28 +874,173 @@
       ]
     },
     {
-      "id": "17091b518dc3ee76",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
-      "title": "Treasury Bills: Full Auction Result",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
+      "id": "2a5a8c58accdeb71",
+      "url": "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
+      "title": "Patanjali shares tumble 9% to 52-week low despite ₹965-crore buyback plan",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
       "author": null,
-      "published_at": "2026-12-16T11:52:40+00:00",
+      "published_at": "2026-12-17T06:18:37+00:00",
       "topics": [
         "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ff7e8864806832d0",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-fixes-price-band-at-134-142-share-valuation-pegged-at-1400-cr/article71825858.ece",
+      "title": "Supreet Chemicals fixes price band at ₹134-142/ share; valuation pegged at ₹1,400 cr",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-17T06:12:20+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "418ddd22f742b84f",
+      "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
+      "title": "Carlsberg India IPO Day 1 Live Updates: Issue subscribed 0.15 times so far",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-17T06:08:53+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "86e72b5fafbd88e1",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/atlanta-electricals-bags-305-crore-getco-transformer-order/article71825882.ece",
+      "title": "Atlanta Electricals bags ₹305 crore GETCO transformer order",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-17T06:08:06+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3376b8b6b891ec53",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
+      "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T06:06:22+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5c56b9c6b6ffa216",
+      "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-crash-9-despite-buyback-at-21-premium-should-shareholders-hold-or-exit-key-levels-to-watch-11797485737953.html",
+      "title": "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T06:02:18+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a77ecb672a5ab6f0",
+      "url": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
+      "title": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-17T05:57:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e5a8380a03157f15",
+      "url": "https://www.business-standard.com/markets/news/carlsberg-india-ipo-vs-listed-alco-bev-stocks-which-is-a-better-play-126121700284_1.html",
+      "title": "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play?",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-17T05:56:04+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "2362c653bd92d283",
+      "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
+      "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-17T05:55:50+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "87dbf3794ce05904",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-17T05:47:44+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4adb958b4b21815d",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-17T05:45:17+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "7b9463bef00ae5ff",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "title": "Exploring CPU Caches",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "david.alvarezrosa.com via vbernat",
+      "published_at": "2026-12-17T05:25:04+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "2c6b94bbca4bed63",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
+      "id": "92aef45d914c8b0e",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+      "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-16T11:52:40+00:00",
+      "published_at": "2026-12-17T04:54:55+00:00",
       "topics": [
         "markets-india"
-      ]
+      ],
+      "paywall": "metered"
     },
     {
       "id": "3b00dda92d5c3241",
@@ -872,84 +1056,6 @@
       ],
       "opening_line": "Have you ever dreaded attending a conference? We have. But would you say the same if you’re being flown to Miami?",
       "read_minutes": 6,
-      "paywall": "metered"
-    },
-    {
-      "id": "d4aa41ccfc14e198",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
-      "title": "Sensex today | Stock Market Live Updates: Stock to buy today: BHEL (₹447.45) – BUY",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-17T01:28:06+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "1d8456af8585cfb2",
-      "url": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
-      "title": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T01:27:49+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "338eb728135c8a42",
-      "url": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
-      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "dev.to by mirotalk",
-      "published_at": "2026-12-17T01:22:23+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "5233b4d3939e31d1",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-17-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797468273993.html",
-      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T01:20:49+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "46865418907268b6",
-      "url": "https://www.livemint.com/market/ipo/indias-2027-ipo-queue-five-big-names-investors-will-be-watching-11797421750296.html",
-      "title": "India's 2027 IPO queue: Five big names investors will be watching",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-17T01:16:07+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2ca96e9170c316fb",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
-      "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-17T00:53:03+00:00",
-      "topics": [
-        "markets-india"
-      ],
       "paywall": "metered"
     },
     {
@@ -976,94 +1082,6 @@
       "topics": [
         "markets-us",
         "personal-finance"
-      ]
-    },
-    {
-      "id": "32376f983eb9989b",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "title": "I don't want your goddamn Claude output",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "pupppet",
-      "published_at": "2026-12-16T23:28:40+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "c58d072f6d765397",
-      "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
-      "title": "MariaDB Post-Auth RCE",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "brosu.dev via Helithumper",
-      "published_at": "2026-12-16T23:22:38+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "0a572194eb253719",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "seclists.org via DeepLogin",
-      "published_at": "2026-12-16T22:54:22+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "ed07d02aacd7cdb5",
-      "url": "https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom/",
-      "title": "Tuesday links: equitizing the AI boom",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-15T18:43:09+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "266182f0f7259897",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "title": "Building planetary resilience against disease outbreaks",
-      "source_id": "google-research",
-      "source_name": "Google Research blog",
-      "author": null,
-      "published_at": "2026-12-16T21:50:44+00:00",
-      "topics": [
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "470c3da240f30e89",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "topics": [
-        "ai-ml",
-        "open-source"
-      ]
-    },
-    {
-      "id": "f2fa605e58ec3ccf",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind blog",
-      "author": null,
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "topics": [
-        "ai-ml"
       ]
     }
   ],
@@ -1188,159 +1206,288 @@
       "read_minutes": 4
     }
   ],
+  "books": [
+    {
+      "id": "0fe5c677f78c1b6e",
+      "url": "https://samalochan.com/kavita-kuch-qatra-byont/",
+      "title": "कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2026-12-17T02:34:29+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Home » कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
+      "read_minutes": 21
+    },
+    {
+      "id": "beac62b951748d12",
+      "url": "https://samalochan.com/ujla-andhera/",
+      "title": "उजला अंधेरा : जितेन्द्र विसारिया",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2026-12-16T02:31:18+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "कैलाश वानखेड़े हिंदी के प्रतिष्ठित कथाकार हैं. एक कहानीकार के रूप में इस बीच उन्होंने पर्याप्त ख्याति पाई है.",
+      "read_minutes": 23
+    },
+    {
+      "id": "a09ba67234a5cd86",
+      "url": "https://kitaab.org/2026/12/17/book-review-silent-walls-speaking-stones/",
+      "title": "Book Review: Silent Walls, Speaking Stones",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-16T21:01:00+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Wani Nazir reviews Silent Walls, Speaking Stones by Nishi Chawla (Pierian Springs Press, Fall 2025), observing how the book is a testament to the spirit of civilization in India.",
+      "read_minutes": 10
+    },
+    {
+      "id": "16599cd4b94f5b88",
+      "url": "https://kitaab.org/2026/12/16/book-review-60-something-and-wild-journeys-to-the-wildest-places-on-earth-by-nilanjana-mukherjee/",
+      "title": "Book Review: 60-Something and Wild- Journeys to the Wildest Places on Earth by Nilanjana Mukherjee",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-16T06:41:39+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Team Kitaab reviews Nilanjana Mukherjee’s 60-Something and Wild- Journeys to the Wildest Places on Earth (Sristi Publishers, 2026), observing how the book recognises that adventure is not always found in the successful completion of an expedition.",
+      "read_minutes": 10
+    },
+    {
+      "id": "425192b44e39ef8b",
+      "url": "https://jankipul.com/book-review-of-un-pedon-ki-yaad.html",
+      "title": "स्मृतियों की छाँव में वनस्पति विज्ञान का साहित्यिक संसार: उन पेड़ों की याद",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-13T18:03:11+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "हाल ही में विनीता परमार की पुस्तक ‘उन पेड़ों की याद’ प्रकाशित हुई है। इस किताब की समीक्षा कर रहे हैं संदीप नाईक। प्रस्तुत है – अनुरंजनी",
+      "read_minutes": 9
+    },
+    {
+      "id": "a7200aa8de12241d",
+      "url": "https://jankipul.com/mohammad-sajjad-on-rahi-masoom-raza.html",
+      "title": "हिंदुस्तानियत, बंटवारे और भारतीय धर्मनिरपेक्षता पर राही मासूम रज़ा के विचार",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-11T03:09:42+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "प्रसिद्ध इतिहासकार मोहम्मद सज्जाद का या लेख राही मासूम रज़ा के साहित्य, उनके लेखन और वक्तव्यों के माध्यम से उनके विचारों को समझने-समझाने की बेहतरीन कोशिश है। मूल रूप से सज्जाद साहब ने यह पर्चा अंजुमन तरक़्क़ी उर्दू में राही साहब की जन्मशताब्दी के मौक़े पर आयोजित कार्यक्रम में…",
+      "read_minutes": 21
+    },
+    {
+      "id": "73d10707aacd4176",
+      "url": "https://www.hindustantimes.com/books/review-the-forest-of-snow-by-swami-ramananda-bharati-101797410748769.html",
+      "title": "Review: The Forest of Snow by Swami Ramananda Bharati",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-16T08:45:48+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In the introduction to The Forest of Snow by Swami Ramananda Bharati, translator Somdatta Mandal writes that it is an important work for being one of only two travel narrative of wandering ascetics in the late nineteenth century.",
+      "read_minutes": 4
+    },
+    {
+      "id": "893f8d241af6b99b",
+      "url": "https://www.hindustantimes.com/books/rachel-clarke-medicine-is-a-marriage-of-science-and-humanity-101797402948089.html",
+      "title": "Rachel Clarke: “Medicine is a marriage of science and humanity”",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-16T06:35:47+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Reading The Story of a Heart, which won the Women’s Prize for Non-Fiction last year, I felt like it was a pushback against the conventional notion of what technology can achieve.",
+      "read_minutes": 7
+    },
+    {
+      "id": "9dc60f5dbd675565",
+      "url": "https://thehooghlyreview.com/sadie-kaye-vs-sam-powney/",
+      "title": "In A World Forced to Speak Corporatese, One Man Set Out to Deliver Us from Deliverables…",
+      "source_id": "hooghly-review",
+      "source_name": "The Hooghly Review",
+      "author": "The Hooghly Review",
+      "published_at": "2026-12-10T14:02:11+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "SK: If a detective looked at your browser tabs right now, would they arrest you, call an exorcist, or buy you a weighted blanket?",
+      "read_minutes": 8
+    }
+  ],
   "papers": [
     {
-      "id": "f248eb76f6ee51c9",
-      "url": "https://arxiv.org/abs/2612.23471",
-      "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+      "id": "be770e46854df93b",
+      "url": "https://arxiv.org/abs/2612.26525",
+      "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Shanil Puri, Woojeong Jin, Yashish M. Siriwardena, Cindy Tseng, Jayadev Billa, Tanmay Laud, Mufan Sang, Shinji Watanabe, Subhabrata Mukherjee",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Bhaveenthan Kajanikanth, Uthayasanker Thayasivam",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech.",
+      "preprint": true
+    },
+    {
+      "id": "b09a5834e3b19c3f",
+      "url": "https://arxiv.org/abs/2612.25566",
+      "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Arturo Oncevay, Aaron Arana, Flavio Corvetto, Jafeth Cuyo, Daniel Malca, Pool Pocco, Eliezer Villarreal, Juan Zavala",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not.",
+      "opening_line": "We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026.",
       "preprint": true
     },
     {
-      "id": "4d2d2c304647807e",
-      "url": "https://arxiv.org/abs/2612.23558",
-      "title": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+      "id": "b41df51fae8487b2",
+      "url": "https://arxiv.org/abs/2612.25673",
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Deok-Hyeon Cho, Hyung-Seok Oh, Jun-Hak Yun, Seung-Bin Kim, Max Morrison, Seong-Whan Lee",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Ali Rahbar",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Full-duplex speech-to-speech (S2S) dialogue requires dialogue-level semantic processing to remain coordinated with continuous frame-wise generation as conversational evidence evolves.",
+      "opening_line": "Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women.",
       "preprint": true
     },
     {
-      "id": "5c68d7346671c795",
-      "url": "https://arxiv.org/abs/2612.23664",
-      "title": "InDIM: Compact Encoders for Indian Languages",
+      "id": "8205b590c6743a06",
+      "url": "https://arxiv.org/abs/2612.25816",
+      "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Sudalai Rajkumar, Sairaam Varadarajan",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies.",
-      "preprint": true
-    },
-    {
-      "id": "7406321f0d1fb892",
-      "url": "https://arxiv.org/abs/2612.23682",
-      "title": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Srinivasa Sai Chava",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Hundreds of millions of people type their own languages in Latin script, mixing in English as they go.",
-      "preprint": true
-    },
-    {
-      "id": "9b1858bb229b0e1a",
-      "url": "https://arxiv.org/abs/2612.23750",
-      "title": "RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Rutherford A. Patamia, Tianyuan Liu, Ye Zhu, Akan Cosgun, Wei Luo, Ming Liu",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Yuxiang Wang, Kunyu Feng, Haoning Xu, Shengbo Cai, Yingda Shen, Liqiang Zhang, Zhizheng Wu",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "In multiparty conversations, a voice agent must determine whether to remain silent, acknowledge a speaker, or take the floor based on the audio context.",
+      "opening_line": "In a long spoken conversation, the right reply often depends on a state the user never restates.",
       "preprint": true
     },
     {
-      "id": "5e42973e38a4b2bc",
-      "url": "https://arxiv.org/abs/2612.23864",
-      "title": "Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning",
+      "id": "0eab08262b8ac217",
+      "url": "https://arxiv.org/abs/2612.25820",
+      "title": "People selectively humanize AI speakers during speech comprehension",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Sagar Giri, Haitz S\\'aez de Oc\\'ariz Borde, Saksham Sapkota, Yash Raj Shrestha, Prashnna K Gyawali, Binod Bhattarai",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Xiaohui Rao, Hanlin Wu, Max S. Dunn, Clara D. Martin, Benjamin R. Cowan, Zhenguang G. Cai",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Despite their multilingual capabilities, large language models (LLMs) continue to underperform on low-resource languages such as Nepali, which is spoken by over 30 million people.",
+      "opening_line": "Listeners often use vocal cues to infer a speaker's identity (e.g., age, gender) and interpret what the speaker says in light of those inferences.",
       "preprint": true
     },
     {
-      "id": "5f5bff47f314a059",
-      "url": "https://arxiv.org/abs/2612.24604",
-      "title": "Scaling Laws for Speech-Only Language Models",
+      "id": "ceb3e6a0ca54c692",
+      "url": "https://arxiv.org/abs/2612.25822",
+      "title": "On Tradies and Durries: Modelling Semantic Shift in New Zealand English Hypocoristics",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Adel Moumen, Eeshan Gunesh Dhekane, Dan Busbridge, Tatiana Likhomanenko, Zakaria Aldeneh, Jie Chi, Maureen de Seyssel",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Sidney Wong",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision.",
+      "opening_line": "Speaker perception plays a major role in understanding language ideologies and the development of speech communities.",
       "preprint": true
     },
     {
-      "id": "31bcf7eb82cd973b",
-      "url": "https://arxiv.org/abs/2612.24850",
-      "title": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
+      "id": "febb3a946964fb5b",
+      "url": "https://arxiv.org/abs/2612.25920",
+      "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar, Karthika N J, Pramit Bhattacharyya, Ganesh Ramakrishnan, Shubhangi Agarwal, Ramamurthy S, Chethana K L, Annarao Kulkarni, Srinidhi Balasu",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Prajwal Vijay Kajare, Vivek Sapkal, Priyanshu Priya, Bikash Santra, Asif Ekbal",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations.",
+      "opening_line": "Emotion recognition in conversation (ERC) requires inferring affect that is often implicit, context-dependent, and unevenly distributed across classes.",
       "preprint": true
     },
     {
-      "id": "ce88a4dfa261f9f4",
-      "url": "https://arxiv.org/abs/2612.24974",
-      "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+      "id": "be9496bca7736966",
+      "url": "https://arxiv.org/abs/2612.26159",
+      "title": "LIVoice-Simul Technical Report",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Adib Sakhawat, Tahsin Islam, Takia Farhin",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Hao Guo, Wenqiang Liu, Zeyang Song, Haoming Li, Yangjing Zhou, Zihan Li, Zezhong Jin, Zaitian Wang, Jin Li, Aokai Hao, Junyao Yang, Zhaoyu Wang, Boyu Di, Zegao Yu, Xinyu Yang, Songqing Yang, Xiaoping ",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "When two language models debate, does the side with the better arguments win ground?",
+      "opening_line": "We introduce LIVoice-Simul, an open-weight family of end-to-end streaming models for simultaneous speech-to-speech translation.",
       "preprint": true
     },
     {
-      "id": "2e42f8ba46366a06",
-      "url": "https://arxiv.org/abs/2612.25095",
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "id": "ea2e24116b1faeff",
+      "url": "https://arxiv.org/abs/2612.26491",
+      "title": "Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Petr Shipitsin",
-      "published_at": "2026-12-16T05:00:00+00:00",
+      "author": "Ashraya Singh",
+      "published_at": "2026-12-17T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state.",
+      "opening_line": "Standard chunk-based legal RAG indexes court judgments without separating who is speaking from what legal role each sentence performs.",
+      "preprint": true
+    },
+    {
+      "id": "e98c67b06dfa8907",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang, Duyu Chen, Jiarui Lu, Yan Qin, Wenxuan Song, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaof",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.",
       "preprint": true
     }
   ],
-  "source_count": 75,
+  "source_count": 87,
   "failing_sources": [
     "filter-coffee",
     "sneha-still-thinking",
