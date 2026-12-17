@@ -1,14 +1,18 @@
-/* kurianbenoy-feed: ink on paper, a serif for reading, the time each section takes in the margin.
-   System fonts only: nothing is loaded from another site. */
+/* kurianbenoy-feed: ink on warm paper, orange from the K logo (kurianbenoy.com), a serif for
+   reading, the time each section takes in the margin. After Sarvam's brand story: grounded and
+   familiar, orange at one end of a blue-to-orange spectrum, the gradient only where something
+   changes (the update line). System fonts only: nothing is loaded from another site. */
 
 :root {
-  --paper: #f7f4ee;
-  --ink: #1d1b18;
-  --quiet: #5f5a52;
-  --rule: #ddd6c9;
-  --tint: #efe9dd;
-  --accent: #b8432f; /* people you follow, links on hover */
-  --accent-tint: #f6e4dc;
+  --paper: #fffaf3;
+  --ink: #1a1410;
+  --quiet: #6b5c4e;
+  --rule: #efdcc6;
+  --tint: #fff0de;
+  --brand: #ffaa55; /* the K logo */
+  --accent: #a8440a; /* deep orange: people you follow, links on hover (4.9:1 or more) */
+  --accent-tint: #ffe3c4;
+  --spectrum: linear-gradient(180deg, #3d63d9, #ffaa55);
   --bad: #a3261a;
   --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Malayalam", sans-serif;
@@ -18,13 +22,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #171614;
-    --ink: #ece6da;
-    --quiet: #a69f93;
-    --rule: #34312c;
-    --tint: #211f1b;
-    --accent: #ff8a70;
-    --accent-tint: #2b1d18;
+    --paper: #15110d;
+    --ink: #f4ebe1;
+    --quiet: #b4a391;
+    --rule: #3b3026;
+    --tint: #211a13;
+    --accent: #ffaa55;
+    --accent-tint: #35230f;
+    --spectrum: linear-gradient(180deg, #7b9bff, #ffaa55);
     --bad: #ff8a7a;
   }
 }
@@ -80,7 +85,7 @@ a:focus-visible {
 .masthead {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
   padding: 1.5rem 0 1rem;
@@ -88,10 +93,19 @@ a:focus-visible {
   font-family: var(--sans);
 }
 .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-weight: 700;
   font-size: 1.15rem;
   text-decoration: none;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.01em;
+  font-stretch: 112%;
+}
+.logo img {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.3rem;
 }
 .logo span {
   color: var(--accent);
@@ -123,7 +137,8 @@ a:focus-visible {
   margin: 1rem 0 0;
   padding: 0.6rem 0.9rem;
   background: var(--tint);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid transparent;
+  border-image: var(--spectrum) 1;
   font-family: var(--sans);
   font-size: 0.95rem;
 }
@@ -135,7 +150,7 @@ a:focus-visible {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--brand);
 }
 .updated-next {
   color: var(--quiet);
