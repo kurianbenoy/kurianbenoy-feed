@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T17:47:32+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:36:50+00:00",
   "following": [
     {
       "id": "cb6f1558c5b14faf",
@@ -712,13 +712,13 @@
   ],
   "new": [
     {
-      "id": "e80cb4a54bf6eb10",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "title": "Quoting Hang Xu",
+      "id": "33c5e0af4795b598",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "source_id": "simon-willison",
       "source_name": "Simon Willison's Weblog",
       "author": "Simon Willison",
-      "published_at": "2026-12-18T08:03:51+00:00",
+      "published_at": "2026-12-18T21:31:00+00:00",
       "topics": [
         "ai-ml",
         "python-devtools",
@@ -726,18 +726,70 @@
       ]
     },
     {
-      "id": "b08a8c21b977119f",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "title": "llm-openai-via-codex 0.1a1",
+      "id": "d4285496f8e413a4",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "title": "datasette-import-from-url 0.1a1",
       "source_id": "simon-willison",
       "source_name": "Simon Willison's Weblog",
       "author": "Simon Willison",
-      "published_at": "2026-12-18T07:10:13+00:00",
+      "published_at": "2026-12-18T19:58:31+00:00",
       "topics": [
         "ai-ml",
         "python-devtools",
         "open-source"
       ]
+    },
+    {
+      "id": "dfed14ff9fe8d32f",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "title": "datasette-open-data-search 0.1a0",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-18T19:54:46+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "6297123bd0e06991",
+      "url": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
+      "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-18T21:30:18+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
+    {
+      "id": "ae6700a544f4182c",
+      "url": "https://abnormalreturns.com/2026/12/18/friday-links-our-human-attention/",
+      "title": "Friday links: our human attention",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-18T20:41:52+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "2f107c49a381e999",
+      "url": "https://lwn.net/Articles/1115151/",
+      "title": "Nocera: BlueZ news 2026",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-18T19:36:24+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "36ddd6f8783dfbb6",
@@ -802,33 +854,6 @@
       "paywall": "metered"
     },
     {
-      "id": "021d59c9cacd048b",
-      "url": "https://lwn.net/Articles/1115133/",
-      "title": "Security updates for Friday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-18T14:20:01+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ac56995a57c51b97",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "title": "Quoting Gilad Edelman",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-18T00:27:27+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
       "id": "bfb1dfb3f52ab1a9",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -842,6 +867,123 @@
       ]
     },
     {
+      "id": "1d45f28f9aa59faf",
+      "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+      "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T05:03:28+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "397d4ee5683e8bfe",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+      "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-19T04:57:13+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e3a11db42cf5bf35",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+      "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-19T04:37:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "df44c242deda071d",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-19T04:19:31+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "33da1b0cf6eae900",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+      "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T04:03:15+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e93bc7d3fc660176",
+      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T03:49:09+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "16e53ee313bf9a16",
+      "url": "https://www.thehindubusinessline.com/markets/gold/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry/article71832354.ece",
+      "title": "Lower gold prices set to unlock a volume revival for India’s jewellery industry",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-19T03:47:15+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "8a3f8484ee19466a",
+      "url": "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
+      "title": "Foreign investors shift focus to 'new India' in search of growth beyond AI",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-19T03:36:54+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c339f89b3d6b5f0c",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
+      "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-19T03:19:17+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "69748ed582278ac1",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -852,6 +994,45 @@
       "topics": [
         "ai-ml",
         "open-source"
+      ]
+    },
+    {
+      "id": "8a2a1cb2b01818ca",
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "title": "What Was AlphaFold?",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "blog.cappnc.org via FedericoSchonborn",
+      "published_at": "2026-12-19T02:15:37+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "d6aa18c5f02ff355",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "anthropic.com via martinald",
+      "published_at": "2026-12-19T02:07:26+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "dc31d02c978283dc",
+      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "forum.openwrt.org via ahobson",
+      "published_at": "2026-12-19T02:05:49+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -905,93 +1086,6 @@
       ]
     },
     {
-      "id": "fc23e817254818b4",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
-      "title": "Settlement order in the matter of Suumaya Industries Limited",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "b9bf33d17be7a061",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "7acfc33f46e4899f",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html",
-      "title": "Appeal No. 7200 & 7201 of 2026 filed by Haribhajan Meena",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "06f1c9a60249a04a",
-      "url": "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html",
-      "title": "This small-cap cable stock falls 29% in six months; Motilal Oswal sees 41% upside — Do you own it? Check target price",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-18T17:12:58+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2536455f2eb3e8cc",
-      "url": "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html",
-      "title": "Sebi mandates regulatory nods for financial ads with celebrities",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-18T17:04:19+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "94899208a6c53c0b",
-      "url": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
-      "title": "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-18T16:55:55+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8581291c60b6bb20",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "source_id": "google-research",
-      "source_name": "Google Research blog",
-      "author": null,
-      "published_at": "2026-12-18T16:53:57+00:00",
-      "topics": [
-        "ai-ml"
-      ]
-    },
-    {
       "id": "1908d4b44d849fd5",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -1002,98 +1096,39 @@
       "topics": [
         "markets-us"
       ]
-    },
-    {
-      "id": "716d09a45ee61345",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "source_id": "federal-reserve",
-      "source_name": "Federal Reserve press releases",
-      "author": null,
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "906e88fe694180f8",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-december-21-experts-see-pullback-towards-26-000-lupin-l-t-top-stocks-to-buy-11797610327893.html",
-      "title": "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-18T16:20:25+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "59d53a1b5ad8b41f",
-      "url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece",
-      "title": "BSE shares jump 9.2% as brokerages give thumbs up to price hike",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-18T16:03:27+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "335585030f1da7f4",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "source_id": "github-blog",
-      "source_name": "The GitHub Blog",
-      "author": "Sylwia Budzynska",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "84aa69600952016a",
-      "url": "https://abnormalreturns.com/2026/12/17/longform-links-agentic-power/",
-      "title": "Longform links: agentic power",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-17T14:11:28+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "02d12c89f14dffea",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/captive-commercial-mines-to-drive-indias-coal-output-growth-through-2031/article71830335.ece",
-      "title": "Captive, commercial mines to drive India’s coal output growth through 2031",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-18T15:56:29+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "b00e13c6da610cfd",
-      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
-      "title": "Svatantra Microfin IPO subscribed 2.31 times as QIBs lead investor demand",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-18T15:47:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
+    {
+      "id": "464a81869c218336",
+      "url": "https://freefincal.com/which-mutual-fund-will-work-all-the-time/",
+      "title": "Which Mutual Fund Will Work All the Time?",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-19T00:30:22+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Suppose you have five mutual funds in your portfolio. One weekend you sit down to see how they have performed.",
+      "read_minutes": 3
+    },
+    {
+      "id": "6f199a3390449043",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "Richard MacManus",
+      "published_at": "2026-12-18T17:59:00+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology.",
+      "read_minutes": 6,
+      "paywall": "metered"
+    },
     {
       "id": "93a2f522ecf6d4e9",
       "url": "https://latent.space/p/ainews-claude-conjectures/",
@@ -1155,21 +1190,6 @@
       "read_minutes": 3
     },
     {
-      "id": "33fc79bcfaded0d3",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "swyx .ai",
-      "published_at": "2026-12-17T08:45:17+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance.",
-      "read_minutes": 54,
-      "paywall": "metered"
-    },
-    {
       "id": "0792b93494eeac2b",
       "url": "https://zerodha.com/z-connect/business-updates/mtf-updates-no-ddpi-requirement-better-pl-reporting-and-more",
       "title": "MTF updates: No DDPI requirement, better P&L reporting, and more",
@@ -1198,50 +1218,50 @@
       ],
       "opening_line": "A few months ago, I was comparing notes with colleagues on how much we each put into SIPs every month.",
       "read_minutes": 4
-    },
-    {
-      "id": "691cda6ef4b472a7",
-      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
-      "title": "Building AI agents with Angie Jones",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published_at": "2026-12-16T17:06:32+00:00",
-      "topics": [
-        "python-devtools"
-      ],
-      "opening_line": "Listen and watch now on YouTube, Spotify and Apple. See the episode transcript at the top of this page, and timestamps for the episode at the bottom.",
-      "read_minutes": 8,
-      "paywall": "metered"
     }
   ],
   "books": [
     {
-      "id": "33f0c49aab36d985",
-      "url": "https://scroll.in/article/1092819/we-learn-flight-from-you-from-you-we-learn-to-dream-poems-honouring-the-spirit-of-shaheen-bagh",
-      "title": "‘We learn flight from you, from you, we learn to dream’: Poems honouring the spirit of Shaheen Bagh",
+      "id": "3178f35d4011b4ed",
+      "url": "https://samalochan.com/holocaust/",
+      "title": "होलोकास्ट : नीलोत्पल की कविताएँ",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2026-12-19T02:23:17+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "म्यूज़ियम में रखे जूतों से आप पहचान नहीं पाएँगे कि इनमें से मैं कौन था",
+      "read_minutes": 6
+    },
+    {
+      "id": "57661e7ec51859cb",
+      "url": "https://scroll.in/article/1097792/outsiders-in-our-own-land-a-bill-to-strip-four-tribes-of-indigenous-status-has-nagaland-divided",
+      "title": "‘Outsiders in our own land’: A bill to strip four tribes of ‘indigenous’ status has Nagaland divided",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
+      "published_at": "2026-12-19T05:36:41+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "The historic Shaheen Bagh protest, where women-led sit-ins became a fortress of resistance against the Citizenship Amendment Act (CAA) in Delhi, began on December 15, 2019.",
-      "read_minutes": 4
+      "opening_line": "A bill brought in by the Nagaland government to deprive four tribal groups of their status as “indigenous inhabitants” threatens to open up fault lines in the state.",
+      "read_minutes": 8
     },
     {
-      "id": "b89d9d97239f826a",
-      "url": "https://www.thehindu.com/books/books-reviews/wandered-the-traveller-author-nisar-aziz-butt-translator-daisy-rockwell/article71814733.ece",
-      "title": "Review | Nisar Aziz Butt’s ‘Wandered the Traveller’, translated by Daisy Rockwell",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
+      "id": "e7e2a0c373da3f05",
+      "url": "https://scroll.in/article/1097849/behind-indias-green-energy-shine-deadly-coal-mines-and-the-bodies-of-poor-workers",
+      "title": "Behind India’s green energy shine, deadly coal mines and the bodies of poor workers",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-18T12:59:34+00:00",
+      "published_at": "2026-12-19T05:36:41+00:00",
       "topics": [
         "books-publishing"
       ],
-      "paywall": "metered"
+      "opening_line": "Fifty-eight names have circulated since an explosion at a coal mine near Asansol in West Bengal on December 13.",
+      "read_minutes": 8
     },
     {
       "id": "fd5ea0ebcbcd2882",
@@ -1258,6 +1278,19 @@
       "read_minutes": 7
     },
     {
+      "id": "b89d9d97239f826a",
+      "url": "https://www.thehindu.com/books/books-reviews/wandered-the-traveller-author-nisar-aziz-butt-translator-daisy-rockwell/article71814733.ece",
+      "title": "Review | Nisar Aziz Butt’s ‘Wandered the Traveller’, translated by Daisy Rockwell",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-18T12:59:34+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "0fe5c677f78c1b6e",
       "url": "https://samalochan.com/kavita-kuch-qatra-byont/",
       "title": "कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
@@ -1270,34 +1303,6 @@
       ],
       "opening_line": "Home » कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
       "read_minutes": 21
-    },
-    {
-      "id": "617924e5c48b5d2b",
-      "url": "https://scroll.in/article/1097643/migrant-workers-to-south-indian-states-are-falling-through-the-cracks-in-welfare-protection",
-      "title": "Migrant workers to South Indian states are falling through the cracks in welfare protection",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-18T05:45:47+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Ask a migrant worker in Kochi, Tiruppur or Bengaluru whether their living standards have improved since they moved, and most will say yes.",
-      "read_minutes": 6
-    },
-    {
-      "id": "beac62b951748d12",
-      "url": "https://samalochan.com/ujla-andhera/",
-      "title": "उजला अंधेरा : जितेन्द्र विसारिया",
-      "source_id": "samalochan",
-      "source_name": "Samalochan (Hindi)",
-      "author": "arun dev",
-      "published_at": "2026-12-16T02:31:18+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "कैलाश वानखेड़े हिंदी के प्रतिष्ठित कथाकार हैं. एक कहानीकार के रूप में इस बीच उन्होंने पर्याप्त ख्याति पाई है.",
-      "read_minutes": 23
     },
     {
       "id": "a09ba67234a5cd86",
@@ -1314,18 +1319,32 @@
       "read_minutes": 10
     },
     {
-      "id": "c3512fb67aba28ea",
-      "url": "https://www.hindustantimes.com/books/from-doubt-to-faith-a-journey-of-spiritualism-101797601109102.html",
-      "title": "From doubt to faith: A journey of spiritualism",
+      "id": "29b87b6613462cfd",
+      "url": "https://www.hindustantimes.com/books/ht-picks-new-reads-101797627935131.html",
+      "title": "HT Picks; New Reads",
       "source_id": "hindustan-times-books",
       "source_name": "Hindustan Times: Books",
       "author": null,
-      "published_at": "2026-12-18T13:38:28+00:00",
+      "published_at": "2026-12-18T21:42:18+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Anang Uday Singh Deo, who served as member of the Rajya Sabha, and as a cabinet minister in the Odisha government, has written an engrossing book that has nothing to do with politics or public service.",
-      "read_minutes": 5
+      "opening_line": "It is 1992 and the Babri Masjid has just been demolished. In Bombay, riots break out and Yuri Fonseca, journalist and aspiring poet, finds his beloved neighbourhood of Mahim is a divided place, with mobs on the hunt.",
+      "read_minutes": 2
+    },
+    {
+      "id": "2f9c158b555d322f",
+      "url": "https://www.hindustantimes.com/books/anjum-hasan-shillong-is-much-more-than-a-scenic-hill-town-101797627873212.html",
+      "title": "Anjum Hasan: “Shillong is much more than a scenic hill town”",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-18T21:40:18+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "This is your first work of nonfiction in many years. What prompted you to write about Shillong in this way?",
+      "read_minutes": 7
     },
     {
       "id": "16599cd4b94f5b88",
@@ -1354,20 +1373,6 @@
       ],
       "opening_line": "हाल ही में विनीता परमार की पुस्तक ‘उन पेड़ों की याद’ प्रकाशित हुई है। इस किताब की समीक्षा कर रहे हैं संदीप नाईक। प्रस्तुत है – अनुरंजनी",
       "read_minutes": 9
-    },
-    {
-      "id": "ca5283e524855c7f",
-      "url": "https://www.hindustantimes.com/books/excerpt-yuri-and-the-city-by-jerry-pinto-101797575309832.html",
-      "title": "Excerpt: Yuri and the City by Jerry Pinto",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-18T06:28:29+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Tara and Yuri settled into a routine of telephone conversations that seemed to provide, for him at least, a ballast for the day.",
-      "read_minutes": 7
     }
   ],
   "papers": [
