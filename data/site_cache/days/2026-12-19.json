@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T05:36:50+00:00",
+  "generated_at": "2026-12-19T17:13:41+00:00",
   "following": [
     {
       "id": "cb6f1558c5b14faf",
@@ -695,22 +695,33 @@
       "published_at": "2026-10-23T08:02:32+00:00",
       "topics": [],
       "paywall": "metered"
-    },
-    {
-      "id": "358430a3a36de1a6",
-      "url": "https://hamel.dev/blog/posts/decision-model-evals/",
-      "title": "How To Use Decision Models for Evals",
-      "source_id": "hamel-husain",
-      "source_name": "Hamel Husain",
-      "author": "Antaripa Saha",
-      "published_at": "2026-10-20T07:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools"
-      ]
     }
   ],
   "new": [
+    {
+      "id": "0a0160d8b6c7f28e",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "title": "171<sup>st</sup> Special SLBC Meeting for the State of Rajasthan",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-19T17:13:30+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "c3f69f332ce72794",
+      "url": "https://abnormalreturns.com/2026/12/19/saturday-links-being-understood/",
+      "title": "Saturday links: being understood",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-19T14:06:23+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
     {
       "id": "33c5e0af4795b598",
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -816,18 +827,6 @@
       ]
     },
     {
-      "id": "4a377c3961261a73",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
       "id": "e33f525cac5d711c",
       "url": "https://lwn.net/Articles/1113183/",
       "title": "[$] Git prepares for its 3.0 release",
@@ -837,6 +836,32 @@
       "published_at": "2026-12-18T14:53:37+00:00",
       "topics": [
         "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "d94dee246e04ed17",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "title": "Semantic Versioning is Dead",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "mike.daless.io via andreynering",
+      "published_at": "2026-12-19T15:55:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "c45ad558439185e0",
+      "url": "https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html",
+      "title": "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T15:54:36+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
     },
@@ -854,6 +879,110 @@
       "paywall": "metered"
     },
     {
+      "id": "23923ffd9a26bcd7",
+      "url": "https://www.thehindubusinessline.com/markets/nse-investor-base-crosses-14-crore-as-one-crore-join-in-eight-months/article71835539.ece",
+      "title": "NSE investor base crosses 14 crore as one crore join in eight months",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-19T15:25:30+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3f2fc216f659a486",
+      "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T14:41:42+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "8a0b54b8b427cdde",
+      "url": "https://arxiv.org/abs/2612.22869",
+      "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "arxiv.org via ndr",
+      "published_at": "2026-12-19T14:36:44+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "5e63ddd64ea6a6dd",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "fauigerzigerk",
+      "published_at": "2026-12-19T14:06:24+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "fbfa2b21665ff87a",
+      "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+      "title": "Progress on Fearless SIMD since v1.0",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "linebender.org via itamarst",
+      "published_at": "2026-12-19T13:32:48+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "b91a7d784e433e36",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html",
+      "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-19T13:32:15+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "753a7368c41c0d03",
+      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-downtrend-takes-a-pause/article71834711.ece",
+      "title": "Bullion Cues: Downtrend takes a pause",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-19T13:10:21+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "343baa1892fb51d0",
+      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbulls-attempt-a-comeback/article71834709.ece",
+      "title": "Crude Check: Bulls attempt a comeback",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-19T13:09:46+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "bfb1dfb3f52ab1a9",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -867,117 +996,39 @@
       ]
     },
     {
-      "id": "1d45f28f9aa59faf",
-      "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
-      "title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-19T05:03:28+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "397d4ee5683e8bfe",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
-      "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+      "id": "de141459fa4db930",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
+      "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-19T04:57:13+00:00",
+      "published_at": "2026-12-19T09:47:47+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "e3a11db42cf5bf35",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
-      "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+      "id": "fd4779360dc1d074",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
+      "title": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-19T04:37:26+00:00",
+      "published_at": "2026-12-19T09:42:07+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "df44c242deda071d",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
-      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "id": "3ac17416cffdc24d",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
+      "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-19T04:19:31+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "33da1b0cf6eae900",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
-      "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-19T04:03:15+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e93bc7d3fc660176",
-      "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
-      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-19T03:49:09+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "16e53ee313bf9a16",
-      "url": "https://www.thehindubusinessline.com/markets/gold/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry/article71832354.ece",
-      "title": "Lower gold prices set to unlock a volume revival for India’s jewellery industry",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-19T03:47:15+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8a3f8484ee19466a",
-      "url": "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
-      "title": "Foreign investors shift focus to 'new India' in search of growth beyond AI",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-19T03:36:54+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c339f89b3d6b5f0c",
-      "url": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-      "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-19T03:19:17+00:00",
+      "published_at": "2026-12-19T09:32:09+00:00",
       "topics": [
         "markets-india"
       ],
@@ -997,43 +1048,30 @@
       ]
     },
     {
-      "id": "8a2a1cb2b01818ca",
-      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
-      "title": "What Was AlphaFold?",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "blog.cappnc.org via FedericoSchonborn",
-      "published_at": "2026-12-19T02:15:37+00:00",
+      "id": "6a0ffece644964cf",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "0-day",
+      "published_at": "2026-12-19T08:04:59+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
     },
     {
-      "id": "d6aa18c5f02ff355",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "anthropic.com via martinald",
-      "published_at": "2026-12-19T02:07:26+00:00",
+      "id": "a7151fd58d844659",
+      "url": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html",
+      "title": "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-19T07:39:08+00:00",
       "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "dc31d02c978283dc",
-      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "forum.openwrt.org via ahobson",
-      "published_at": "2026-12-19T02:05:49+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "8180dba282188de8",
@@ -1046,59 +1084,53 @@
       "topics": [
         "markets-us"
       ]
-    },
-    {
-      "id": "26040c66e29ca444",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "source_id": "hugging-face",
-      "source_name": "Hugging Face blog",
-      "author": null,
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "topics": [
-        "ai-ml",
-        "open-source"
-      ]
-    },
-    {
-      "id": "d40e6f8bf5f5ff6e",
-      "url": "https://awealthofcommonsense.com/2026/12/my-sp-500-price-target-for-2027/",
-      "title": "My S&P 500 Price Target For 2027",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-17T18:56:18+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "101d5c7540722758",
-      "url": "https://abnormalreturns.com/2026/12/17/thursday-links-doing-the-work/",
-      "title": "Thursday links: doing the work",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-17T18:06:57+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "1908d4b44d849fd5",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "source_id": "federal-reserve",
-      "source_name": "Federal Reserve press releases",
-      "author": null,
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "topics": [
-        "markets-us"
-      ]
     }
   ],
   "long_reads": [
+    {
+      "id": "3fbbf264c926e472",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source_id": "sebastian-raschka",
+      "source_name": "Ahead of AI",
+      "author": "Sebastian Raschka, PhD",
+      "published_at": "2026-12-19T12:51:30+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments.",
+      "read_minutes": 27
+    },
+    {
+      "id": "6cca9118be0c4ecd",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source_id": "interconnects",
+      "source_name": "Interconnects",
+      "author": "Nathan Lambert",
+      "published_at": "2026-12-19T14:24:43+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+      "read_minutes": 13,
+      "paywall": "metered"
+    },
+    {
+      "id": "34e35f141d9f4f95",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-19T06:17:33+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use.",
+      "read_minutes": 47,
+      "paywall": "metered"
+    },
     {
       "id": "464a81869c218336",
       "url": "https://freefincal.com/which-mutual-fund-will-work-all-the-time/",
@@ -1160,21 +1192,6 @@
       "read_minutes": 3
     },
     {
-      "id": "ceb36cdd6742e1e7",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "Richard MacManus",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation.",
-      "read_minutes": 8,
-      "paywall": "metered"
-    },
-    {
       "id": "c144ee9937df2457",
       "url": "https://zerodha.com/z-connect/rainmatter/why-we-backed-vyomic",
       "title": "Why we backed VyomIC: Building India’s sovereign navigation infrastructure",
@@ -1188,36 +1205,6 @@
       ],
       "opening_line": "Every few years, we come across an opportunity that forces us to pause and think about the long-term impact a single company can have on a country.",
       "read_minutes": 3
-    },
-    {
-      "id": "0792b93494eeac2b",
-      "url": "https://zerodha.com/z-connect/business-updates/mtf-updates-no-ddpi-requirement-better-pl-reporting-and-more",
-      "title": "MTF updates: No DDPI requirement, better P&L reporting, and more",
-      "source_id": "zerodha-z-connect",
-      "source_name": "Z-Connect by Zerodha",
-      "author": "Team Zerodha",
-      "published_at": "2026-12-17T07:06:18+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "We’ve made several improvements to the Margin Trading Facility (MTF) over the last few months.",
-      "read_minutes": 3
-    },
-    {
-      "id": "5b4787d7bd3759be",
-      "url": "https://freefincal.com/how-a-diy-investor-can-actually-document-their-risk-profile/",
-      "title": "How a DIY Investor Can Actually Document Their Risk Profile",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-17T00:30:04+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "A few months ago, I was comparing notes with colleagues on how much we each put into SIPs every month.",
-      "read_minutes": 4
     }
   ],
   "books": [
@@ -1236,32 +1223,59 @@
       "read_minutes": 6
     },
     {
-      "id": "57661e7ec51859cb",
-      "url": "https://scroll.in/article/1097792/outsiders-in-our-own-land-a-bill-to-strip-four-tribes-of-indigenous-status-has-nagaland-divided",
-      "title": "‘Outsiders in our own land’: A bill to strip four tribes of ‘indigenous’ status has Nagaland divided",
+      "id": "8f16257eb3d8cc42",
+      "url": "https://scroll.in/article/1097777/behenji-bua-bhabhi-ups-female-politicians-campaign-on-social-media-as-kin-not-as-women",
+      "title": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-19T05:36:41+00:00",
+      "published_at": "2026-12-19T17:13:30+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "A bill brought in by the Nagaland government to deprive four tribal groups of their status as “indigenous inhabitants” threatens to open up fault lines in the state.",
-      "read_minutes": 8
+      "opening_line": "On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, announced on Instagram that the state government had made bus travel free lifelong for “mothers” above the age of 60.",
+      "read_minutes": 12
     },
     {
-      "id": "e7e2a0c373da3f05",
-      "url": "https://scroll.in/article/1097849/behind-indias-green-energy-shine-deadly-coal-mines-and-the-bodies-of-poor-workers",
-      "title": "Behind India’s green energy shine, deadly coal mines and the bodies of poor workers",
+      "id": "5ab37516d3290b12",
+      "url": "https://scroll.in/article/1097786/what-is-it-we-do-when-we-write-we-commit-to-the-act-of-communication-we-commit-to-each-other",
+      "title": "‘What is it we do when we write? We commit to the act of communication. We commit to each other’",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-19T05:36:41+00:00",
+      "published_at": "2026-12-19T17:13:30+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Fifty-eight names have circulated since an explosion at a coal mine near Asansol in West Bengal on December 13.",
-      "read_minutes": 8
+      "opening_line": "To begin with, writing is an act of reification. Of the thousands of thoughts, images and sense impressions to which “the poor bare forked animal” is prey, we must choose what we would preserve for ourselves or for others.",
+      "read_minutes": 20
+    },
+    {
+      "id": "d9c0b656ec33fcea",
+      "url": "https://www.thehindu.com/books/books-reviews/redtooth-author-satyajit-sarna-himalayan-thriller-novel/article71815333.ece",
+      "title": "Review | Satyajit Sarna’s novel ‘Redtooth’ taps into nature’s hostile and vengeful side",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-19T08:53:32+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6d7af56cf7c9f672",
+      "url": "https://kitaab.org/2026/12/19/short-story-on-this-side-of-the-border/",
+      "title": "Short Story: On This Side of the Border",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-19T08:19:58+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In this short story, Sadiqa Beg shows a tender and innocent part of life where hope thrives and joy multiplies even in the darkest hours.",
+      "read_minutes": 7
     },
     {
       "id": "fd5ea0ebcbcd2882",
@@ -1278,19 +1292,6 @@
       "read_minutes": 7
     },
     {
-      "id": "b89d9d97239f826a",
-      "url": "https://www.thehindu.com/books/books-reviews/wandered-the-traveller-author-nisar-aziz-butt-translator-daisy-rockwell/article71814733.ece",
-      "title": "Review | Nisar Aziz Butt’s ‘Wandered the Traveller’, translated by Daisy Rockwell",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
-      "author": null,
-      "published_at": "2026-12-18T12:59:34+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "paywall": "metered"
-    },
-    {
       "id": "0fe5c677f78c1b6e",
       "url": "https://samalochan.com/kavita-kuch-qatra-byont/",
       "title": "कविता : कुछ कतर-ब्योंत : तेजी ग्रोवर",
@@ -1305,6 +1306,19 @@
       "read_minutes": 21
     },
     {
+      "id": "b89d9d97239f826a",
+      "url": "https://www.thehindu.com/books/books-reviews/wandered-the-traveller-author-nisar-aziz-butt-translator-daisy-rockwell/article71814733.ece",
+      "title": "Review | Nisar Aziz Butt’s ‘Wandered the Traveller’, translated by Daisy Rockwell",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-18T12:59:34+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "a09ba67234a5cd86",
       "url": "https://kitaab.org/2026/12/17/book-review-silent-walls-speaking-stones/",
       "title": "Book Review: Silent Walls, Speaking Stones",
@@ -1317,6 +1331,20 @@
       ],
       "opening_line": "Wani Nazir reviews Silent Walls, Speaking Stones by Nishi Chawla (Pierian Springs Press, Fall 2025), observing how the book is a testament to the spirit of civilization in India.",
       "read_minutes": 10
+    },
+    {
+      "id": "425192b44e39ef8b",
+      "url": "https://jankipul.com/book-review-of-un-pedon-ki-yaad.html",
+      "title": "स्मृतियों की छाँव में वनस्पति विज्ञान का साहित्यिक संसार: उन पेड़ों की याद",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-13T18:03:11+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "हाल ही में विनीता परमार की पुस्तक ‘उन पेड़ों की याद’ प्रकाशित हुई है। इस किताब की समीक्षा कर रहे हैं संदीप नाईक। प्रस्तुत है – अनुरंजनी",
+      "read_minutes": 9
     },
     {
       "id": "29b87b6613462cfd",
@@ -1345,34 +1373,6 @@
       ],
       "opening_line": "This is your first work of nonfiction in many years. What prompted you to write about Shillong in this way?",
       "read_minutes": 7
-    },
-    {
-      "id": "16599cd4b94f5b88",
-      "url": "https://kitaab.org/2026/12/16/book-review-60-something-and-wild-journeys-to-the-wildest-places-on-earth-by-nilanjana-mukherjee/",
-      "title": "Book Review: 60-Something and Wild- Journeys to the Wildest Places on Earth by Nilanjana Mukherjee",
-      "source_id": "kitaab",
-      "source_name": "Kitaab",
-      "author": "Editor_Kitaab",
-      "published_at": "2026-12-16T06:41:39+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Team Kitaab reviews Nilanjana Mukherjee’s 60-Something and Wild- Journeys to the Wildest Places on Earth (Sristi Publishers, 2026), observing how the book recognises that adventure is not always found in the successful completion of an expedition.",
-      "read_minutes": 10
-    },
-    {
-      "id": "425192b44e39ef8b",
-      "url": "https://jankipul.com/book-review-of-un-pedon-ki-yaad.html",
-      "title": "स्मृतियों की छाँव में वनस्पति विज्ञान का साहित्यिक संसार: उन पेड़ों की याद",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-13T18:03:11+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "हाल ही में विनीता परमार की पुस्तक ‘उन पेड़ों की याद’ प्रकाशित हुई है। इस किताब की समीक्षा कर रहे हैं संदीप नाईक। प्रस्तुत है – अनुरंजनी",
-      "read_minutes": 9
     }
   ],
   "papers": [
