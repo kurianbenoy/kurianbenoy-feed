@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:55:04+00:00",
+  "generated_at": "2026-12-21T02:03:46+00:00",
   "following": [
     {
       "id": "aa16b6a63c3028c5",
@@ -873,6 +873,19 @@
       "paywall": "metered"
     },
     {
+      "id": "b387314fee1592b9",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "words.filippo.io via winter",
+      "published_at": "2026-12-21T01:56:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
       "id": "9b74b0655502d2ac",
       "url": "https://www.business-standard.com/markets/news/fds-offer-7-8-equities-promise-8-17-where-should-you-put-money-in-2027-126122000627_1.html",
       "title": "FDs offer 7-8%, equities promise 8-17%: Where should you put money in 2027?",
@@ -1076,19 +1089,6 @@
       "topics": [
         "open-source",
         "ai-ml"
-      ]
-    },
-    {
-      "id": "99b4fe875c25f203",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "title": "A 17 year old macOS bug",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "blog.yossarian.net by yossarian",
-      "published_at": "2026-12-20T17:59:44+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
       ]
     },
     {
@@ -1600,7 +1600,6 @@
   "failing_sources": [
     "shaadi-salary-stability",
     "iit-prof-musings",
-    "chasing-curiosity",
     "svara"
   ]
 }
