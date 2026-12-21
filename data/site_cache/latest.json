@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T17:26:45+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:49:40+00:00",
   "following": [
     {
       "id": "40e632e714cb8a0b",
@@ -729,16 +729,44 @@
   ],
   "new": [
     {
-      "id": "16b2cb508a2bb47b",
-      "url": "https://abnormalreturns.com/2026/12/20/sunday-links-human-centric-investing/",
-      "title": "Sunday links: human-centric investing",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-20T16:17:43+00:00",
+      "id": "e006ff0f05c8082c",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-20T22:50:17+00:00",
       "topics": [
-        "markets-us"
+        "ai-ml",
+        "python-devtools",
+        "open-source"
       ]
+    },
+    {
+      "id": "86986449cb8482c1",
+      "url": "https://lwn.net/Articles/1115143/",
+      "title": "The 7.4 kernel has been released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "corbet",
+      "published_at": "2026-12-20T21:16:49+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1e1781950e88d81a",
+      "url": "https://lwn.net/Articles/1115194/",
+      "title": "Stable kernel for Sunday with one fix",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-20T17:40:20+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "09f4f39bbaa4d32c",
@@ -755,13 +783,13 @@
       ]
     },
     {
-      "id": "78ce0b1ea27173e4",
-      "url": "https://abnormalreturns.com/2026/12/20/top-clicks-this-week-on-abnormal-returns-883/",
-      "title": "Top clicks this week on Abnormal Returns",
+      "id": "16b2cb508a2bb47b",
+      "url": "https://abnormalreturns.com/2026/12/20/sunday-links-human-centric-investing/",
+      "title": "Sunday links: human-centric investing",
       "source_id": "abnormal-returns",
       "source_name": "Abnormal Returns",
       "author": "abnormalreturns",
-      "published_at": "2026-12-20T12:55:25+00:00",
+      "published_at": "2026-12-20T16:17:43+00:00",
       "topics": [
         "markets-us"
       ]
@@ -781,17 +809,145 @@
       ]
     },
     {
-      "id": "33c5e0af4795b598",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-18T21:31:00+00:00",
+      "id": "78ce0b1ea27173e4",
+      "url": "https://abnormalreturns.com/2026/12/20/top-clicks-this-week-on-abnormal-returns-883/",
+      "title": "Top clicks this week on Abnormal Returns",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-20T12:55:25+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "markets-us"
+      ]
+    },
+    {
+      "id": "d68aba570d602153",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
+      "title": "Sensex today | Stock Market Live: Bank of Maharashtra, Kotak Bank, Aurobindo Phama, Dr Reddy’s, Tech Mahindra, Bondada, Zen Tech, Refex Ind, Lupin stocks to be in focus today",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:43:29+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4dd1aaef70685bf8",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece",
+      "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:38:34+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ae54da16918278e7",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-above-90-on-supply-worries-stoked-by-middle-east-attacks/article71839950.ece",
+      "title": "Crude oil prices rise above $90 on supply worries stoked by Middle East attacks",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:29:04+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4a5553fe8741d114",
+      "url": "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html",
+      "title": "Soybeans rise for 4th session on Brazilian weather, demand",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:27:25+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "9c7ffa6750c7336c",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html",
+      "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:26:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3a9881818df52239",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
+      "title": "Inflation cools, but Fed’s rate hikes on track",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:23:52+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6de0c171daa2b77f",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:05:27+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b515b6646b00583e",
+      "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html",
+      "title": "Gold rush has cooled, and lenders have a growth problem coming up",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:00:56+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "970bd62e9e1759df",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
+      "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-21T00:49:54+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ff9b4e92a1ffd2fd",
+      "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+      "title": "How I made a custom game engine and released my first indie game",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "youtube.com by migue",
+      "published_at": "2026-12-20T23:53:22+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -820,13 +976,13 @@
       ]
     },
     {
-      "id": "f129cd12387aa08f",
-      "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "id": "fc3df5d2283338d0",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "title": "We have protobuf at home",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "phoronix.com via mrunix",
-      "published_at": "2026-12-20T17:10:14+00:00",
+      "author": "linkdd.github.io by linkdd",
+      "published_at": "2026-12-20T21:15:44+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -845,108 +1001,43 @@
       ]
     },
     {
-      "id": "9b3b524f8c1aa7d2",
-      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "id": "cfe41e9e26c3a777",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "sdko",
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "99b4fe875c25f203",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "title": "A 17 year old macOS bug",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "patreon.com via scanner_brightly",
-      "published_at": "2026-12-20T15:41:11+00:00",
+      "author": "blog.yossarian.net by yossarian",
+      "published_at": "2026-12-20T17:59:44+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "1fc6b64d8d38ce66",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
-      "title": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-20T15:20:57+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f52b5219dc71e89c",
-      "url": "https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html",
-      "title": "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-20T15:09:21+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "39895fa341e3a78d",
-      "url": "https://asciipr0n.com/bonnie/art.html",
-      "title": "You can tell",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "asciipr0n.com via dustyweb",
-      "published_at": "2026-12-20T14:37:38+00:00",
+      "id": "fdee3fd67833330c",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "csomar",
+      "published_at": "2026-12-20T15:06:01+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
-    },
-    {
-      "id": "7e5532c529fc6a04",
-      "url": "https://www.thehindubusinessline.com/markets/high-frequency-traders-drive-trading-surge-in-new-10-year-benchmark-bond/article71830334.ece",
-      "title": "High-frequency traders drive trading surge in new 10-year benchmark bond",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-20T14:30:15+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8db556d770a07cdd",
-      "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recommends-poly-medicure-aci-and-union-bank-shares-targets-11797774921706.html",
-      "title": "Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and Union Bank shares - Targets",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-20T14:26:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "d7a002527a5c0b45",
-      "url": "https://www.livemint.com/market/stock-market-news/best-hotel-stock-to-buy-yes-securities-sees-42-upside-on-ventive-hospitality-stock-despite-29-fall-in-2026-11797771159989.html",
-      "title": "Best hotel stock to buy: Yes Securities sees 42% upside on this stock despite 29% fall in 2026 | Check target, rationale",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-20T13:36:30+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c4c5f4f4b8d7204a",
-      "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece",
-      "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-20T12:51:13+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     },
     {
       "id": "787ab3382b38a703",
@@ -975,58 +1066,6 @@
       ]
     },
     {
-      "id": "881f2e4eec902c03",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "ferfumarma",
-      "published_at": "2026-12-20T11:13:15+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "b536ceec496cecd9",
-      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
-      "title": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-20T10:08:51+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3127e8fb409f0244",
-      "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html",
-      "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-20T09:06:30+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "49611ffbc6911667",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "colinmcd",
-      "published_at": "2026-12-20T07:48:49+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
       "id": "6297123bd0e06991",
       "url": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
       "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
@@ -1040,26 +1079,13 @@
       ]
     },
     {
-      "id": "2f107c49a381e999",
-      "url": "https://lwn.net/Articles/1115151/",
-      "title": "Nocera: BlueZ news 2026",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-18T19:36:24+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "94bd02fd606e831a",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
-      "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
+      "id": "b536ceec496cecd9",
+      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
+      "title": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
       "author": null,
-      "published_at": "2026-12-20T05:58:53+00:00",
+      "published_at": "2026-12-20T10:08:51+00:00",
       "topics": [
         "markets-india"
       ],
@@ -1088,32 +1114,6 @@
       "topics": [
         "markets-india"
       ]
-    },
-    {
-      "id": "8e601201167f9c36",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
-      "title": "5 penny stocks plunge up to 66% in the last 1 year",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-20T04:45:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e33f525cac5d711c",
-      "url": "https://lwn.net/Articles/1113183/",
-      "title": "[$] Git prepares for its 3.0 release",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "daroc",
-      "published_at": "2026-12-18T14:53:37+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
@@ -1239,32 +1239,46 @@
   ],
   "books": [
     {
-      "id": "0fbc47d69c0f3e43",
-      "url": "https://scroll.in/article/1097816/in-fractious-times-un-cant-agree-on-a-new-secretary-general",
-      "title": "In fractious times, UN can’t agree on a new secretary-general",
+      "id": "26d040bfc6a0d71f",
+      "url": "https://scroll.in/article/1097873/bengals-disaster-struck-mine-was-awarded-to-firm-with-no-mining-experience-overriding-debarment",
+      "title": "Bengal’s disaster-struck mine was awarded to firm with no mining experience, overriding debarment",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-20T17:26:34+00:00",
+      "published_at": "2026-12-21T01:49:13+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "After 11 rounds of informal voting over many months, the United Nations Security Council remains deadlocked on the next secretary-general.",
-      "read_minutes": 5
+      "opening_line": "When Eastern Coalfields Limited solicited bids from private companies in 2022 to operate the Chinakuri underground coal mines in West Bengal’s Paschim Bardhaman district, it had flagged the risks involved in the project.",
+      "read_minutes": 9
     },
     {
-      "id": "e5ea19ae21c34c94",
-      "url": "https://scroll.in/article/1097717/ramachandra-guha-if-a-regime-is-deeply-unpopular-gerrymandering-cant-help",
-      "title": "Ramachandra Guha: If a regime is deeply unpopular, gerrymandering can’t help",
+      "id": "0167d8e50463a44e",
+      "url": "https://scroll.in/article/1097668/travel-memories-marketing-expert-harish-bhat-recalls-the-cannes-lions-festival-of-advertising",
+      "title": "Travel memories: Marketing expert Harish Bhat recalls the Cannes Lions Festival of advertising",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-20T17:26:34+00:00",
+      "published_at": "2026-12-21T01:49:13+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Until the first day of December, this had not been a particularly good year for the party and government run by Narendra Modi and Amit Shah.",
-      "read_minutes": 7
+      "opening_line": "I attended many interesting sessions at the Cannes Lions Festival of Creativity and Advertising.",
+      "read_minutes": 6
+    },
+    {
+      "id": "5c81c4afd16404d0",
+      "url": "https://thehooghlyreview.com/love-all-by-aditi-chikhale/",
+      "title": "“Love-All” by Aditi Chikhale",
+      "source_id": "hooghly-review",
+      "source_name": "The Hooghly Review",
+      "author": "The Hooghly Review",
+      "published_at": "2026-12-20T17:35:20+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "They say you find love in the most unexpected of places. For me, it was a badminton court.",
+      "read_minutes": 4
     },
     {
       "id": "3952ba8d0ab6349c",
@@ -1307,20 +1321,6 @@
       ],
       "opening_line": "In this adventurous short story, Saranyan BV captures the evolution of Indian women in a rural context full with twists and turns on the way.",
       "read_minutes": 12
-    },
-    {
-      "id": "60096e5aa20c8969",
-      "url": "https://thehooghlyreview.com/rachel-turney-in-conversation-with-cierra-gabrielle-sydnor/",
-      "title": "Rachel Turney in conversation with Cierra Gabrielle Sydnor: In the Metaphorical Kitchen with the Author of The Devil Bakes a Cake for His Wife",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-19T17:36:19+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Turney: Congratulations on your debut poetry collection! I want to address a sort of elephant in the room: why is this collection so long (see what I did there)?",
-      "read_minutes": 6
     },
     {
       "id": "d9c0b656ec33fcea",
@@ -1391,18 +1391,18 @@
       "paywall": "metered"
     },
     {
-      "id": "425192b44e39ef8b",
-      "url": "https://jankipul.com/book-review-of-un-pedon-ki-yaad.html",
-      "title": "स्मृतियों की छाँव में वनस्पति विज्ञान का साहित्यिक संसार: उन पेड़ों की याद",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-13T18:03:11+00:00",
+      "id": "29b87b6613462cfd",
+      "url": "https://www.hindustantimes.com/books/ht-picks-new-reads-101797627935131.html",
+      "title": "HT Picks; New Reads",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-18T21:42:18+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "हाल ही में विनीता परमार की पुस्तक ‘उन पेड़ों की याद’ प्रकाशित हुई है। इस किताब की समीक्षा कर रहे हैं संदीप नाईक। प्रस्तुत है – अनुरंजनी",
-      "read_minutes": 9
+      "opening_line": "It is 1992 and the Babri Masjid has just been demolished. In Bombay, riots break out and Yuri Fonseca, journalist and aspiring poet, finds his beloved neighbourhood of Mahim is a divided place, with mobs on the hunt.",
+      "read_minutes": 2
     }
   ],
   "papers": [
