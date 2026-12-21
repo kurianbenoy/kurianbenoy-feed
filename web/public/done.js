@@ -118,8 +118,12 @@
   // what the server holds wins over this browser's copy
   if (renders.length) api({ method: "GET" });
 
-  // another tab crossed something off
+  // another tab crossed something off: redraw from its copy. Never reload or write back here:
+  // every page load writes this key, so two open tabs would keep reloading each other.
   addEventListener("storage", (e) => {
-    if (e.key === KEY) location.reload();
+    if (e.key !== KEY) return;
+    done.clear();
+    for (const u of load()) done.add(u);
+    for (const r of renders) r();
   });
 })();
