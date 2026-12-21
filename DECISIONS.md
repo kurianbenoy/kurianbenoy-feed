@@ -106,3 +106,16 @@ English reviews. PrintWeek and Scroll have no usable feed and are read as `page_
 Not added: Sadaneera, Jeyamohan (Tamil, about 20 posts a month), Pratham Books, Bound, Words Without
 Borders. No working Malayalam books feed was found. The Book People, the closest fit, stopped in
 August 2024.
+
+## 16. Feeds that refuse GitHub's runners are read through the site (21 Dec 2026)
+
+Four Substack feeds (Filter Coffee, Market Bites, The Indian Book Club, Svara) and Indian Express's
+books feed answer 403 to the daily run on GitHub Actions but 200 to the same request from a home
+connection, whatever the User-Agent: they block cloud IP ranges. Sources marked `"via": "relay"`
+are fetched through `/api/relay`, a Pages Function on the site that fetches only the exact URLs in
+its allowlist and passes conditional GET headers both ways. No key, as in 14: the worst a stranger
+can do is make it fetch those five feeds. Only feeds are relayed: article pages of these sources
+are still fetched directly, and Substack feeds carry the whole post anyway.
+The first run after this change reads them before the deploy step publishes the function, so they
+fail once more. Rejected: a self-hosted runner (the feed would depend on one machine being on);
+pausing the sources.

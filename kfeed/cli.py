@@ -44,7 +44,7 @@ def cmd_check(args) -> int:
 
     def probe(s):
         try:
-            r = net.fetch(s.feed_url)
+            r = net.fetch(s.feed_url, via=s.via)
             if s.kind == "feed":
                 n = len(feedparser.parse(r.body).entries)
             elif s.kind == "sitemap":

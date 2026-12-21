@@ -50,7 +50,7 @@ class Fetched:
 
 def _fetch(source: Source, etag: str | None, last_modified: str | None) -> Fetched:
     try:
-        return Fetched(source, net.fetch(source.feed_url, etag, last_modified))
+        return Fetched(source, net.fetch(source.feed_url, etag, last_modified, via=source.via))
     except Exception as e:  # one failing source never stops a run
         return Fetched(source, error=f"{type(e).__name__}: {e}")
 

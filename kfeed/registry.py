@@ -8,6 +8,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
 
+from kfeed.net import VIAS
+
 KINDS = {"feed", "sitemap", "page_links"}
 SPEEDS = {"fast", "slow", "papers", "books"}
 PAYWALLS = {"open", "metered", "paid"}
@@ -32,6 +34,7 @@ class Source:
     author: str | None = None
     include: str | None = None
     exclude: str | None = None
+    via: str | None = None
 
     @property
     def active(self) -> bool:
@@ -109,6 +112,8 @@ def validate(raw: dict) -> list[str]:
                     re.compile(s[key])
                 except re.error as e:
                     problems.append(f"{where}: {key} is not a valid regex ({e})")
+        if s.get("via") is not None and s.get("via") not in VIAS:
+            problems.append(f"{where}: via must be one of {sorted(VIAS)}")
         if s.get("kind") in ("sitemap",) and not s.get("include"):
             problems.append(f"{where}: a sitemap source needs an include pattern")
     if not seen:
@@ -138,6 +143,7 @@ def load(path: Path) -> Registry:
             author=s.get("author"),
             include=s.get("include"),
             exclude=s.get("exclude"),
+            via=s.get("via"),
         )
         for s in raw["sources"]
     ]

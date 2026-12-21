@@ -50,7 +50,7 @@ def test_ingest_records_failures_and_new_items(make_registry, fixture_bytes, tmp
 
     reg = make_registry(source(), source(id="down", feed_url="https://down.example.com/feed"))
 
-    def fake_fetch(url, etag=None, last_modified=None):
+    def fake_fetch(url, etag=None, last_modified=None, via=None):
         if "down" in url:
             raise TimeoutError("timed out")
         return net.Response(200, fixture_bytes("blog.xml"), url, '"v1"', None)

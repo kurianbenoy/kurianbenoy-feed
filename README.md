@@ -44,6 +44,7 @@ Edit `data/sources.json`, then run `kfeed sources validate` and `kfeed sources c
 - `follow: true` puts every new post at the top of the page.
 - `paywall`: `open`, `metered` or `paid`. Pages of non-open sources are never fetched.
 - `weight`: 1 to 3, how much a source counts in ranking.
+- `via: "relay"` fetches the feed through `/api/relay` on the site, for sites that refuse GitHub's runners. Add its `feed_url` to `ALLOW` in `web/functions/api/relay.js` too; a test checks the two agree.
 
 ## How it runs
 

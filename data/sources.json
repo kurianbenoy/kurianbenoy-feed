@@ -491,6 +491,7 @@
       "name": "Filter Coffee",
       "kind": "feed",
       "feed_url": "https://filtercoffee.substack.com/feed",
+      "via": "relay",
       "site_url": "https://filtercoffee.substack.com/",
       "speed": "fast",
       "topics": [
@@ -622,6 +623,7 @@
       "name": "Market Bites (Filter Coffee)",
       "kind": "feed",
       "feed_url": "https://marketbites.substack.com/feed",
+      "via": "relay",
       "site_url": "https://marketbites.substack.com/",
       "speed": "fast",
       "topics": [
@@ -1451,6 +1453,7 @@
       "name": "Indian Express: Books and literature",
       "kind": "feed",
       "feed_url": "https://indianexpress.com/section/books-and-literature/feed/",
+      "via": "relay",
       "site_url": "https://indianexpress.com/section/books-and-literature/",
       "speed": "books",
       "topics": [
@@ -1483,6 +1486,7 @@
       "name": "The Indian Book Club (Leaflets)",
       "kind": "feed",
       "feed_url": "https://indianbookclub.substack.com/feed",
+      "via": "relay",
       "site_url": "https://indianbookclub.substack.com/",
       "speed": "books",
       "topics": [
@@ -1499,6 +1503,7 @@
       "name": "Svara",
       "kind": "feed",
       "feed_url": "https://svara.substack.com/feed",
+      "via": "relay",
       "site_url": "https://svara.substack.com/",
       "speed": "books",
       "topics": [
