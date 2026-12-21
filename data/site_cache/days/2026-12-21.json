@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T02:03:46+00:00",
+  "generated_at": "2026-12-21T02:10:38+00:00",
   "following": [
     {
       "id": "aa16b6a63c3028c5",
@@ -873,6 +873,32 @@
       "paywall": "metered"
     },
     {
+      "id": "3bb5a7e53d8709ac",
+      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-patanjali-foods-nse-kotak-mahindra-shares-in-focus-on-monday-dec-21-full-list-here-11797817022807.html",
+      "title": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-21T02:08:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "030d35e9ee656556",
+      "url": "https://www.business-standard.com/companies/news/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo-with-sebi-126122100043_1.html",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO with Sebi",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-21T02:01:35+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "b387314fee1592b9",
       "url": "https://words.filippo.io/yubikey-agent-pqc/",
       "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
@@ -971,32 +997,6 @@
       "source_name": "Economic Times: markets",
       "author": null,
       "published_at": "2026-12-21T01:23:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6de0c171daa2b77f",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
-      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-21T01:05:27+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "b515b6646b00583e",
-      "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html",
-      "title": "Gold rush has cooled, and lenders have a growth problem coming up",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-21T01:00:56+00:00",
       "topics": [
         "markets-india"
       ],
@@ -1144,17 +1144,16 @@
       ]
     },
     {
-      "id": "b536ceec496cecd9",
-      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
-      "title": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
+      "id": "36ddd6f8783dfbb6",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-20T10:08:51+00:00",
+      "published_at": "2026-12-18T17:46:57+00:00",
       "topics": [
         "markets-india"
-      ],
-      "paywall": "metered"
+      ]
     }
   ],
   "long_reads": [
@@ -1598,7 +1597,6 @@
   ],
   "source_count": 87,
   "failing_sources": [
-    "shaadi-salary-stability",
     "iit-prof-musings",
     "svara"
   ]
