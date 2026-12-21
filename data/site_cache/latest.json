@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:49:40+00:00",
+  "generated_at": "2026-12-21T01:51:24+00:00",
   "following": [
     {
       "id": "40e632e714cb8a0b",
@@ -821,6 +821,19 @@
       ]
     },
     {
+      "id": "93d4f95823eb4ea0",
+      "url": "https://marketbites.substack.com/p/how-coach-became-cool-again",
+      "title": "How did Coach become cool again?",
+      "source_id": "market-bites",
+      "source_name": "Market Bites (Filter Coffee)",
+      "author": "Filter Coffee ☕️",
+      "published_at": "2026-12-20T03:30:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "d68aba570d602153",
       "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
       "title": "Sensex today | Stock Market Live: Bank of Maharashtra, Kotak Bank, Aurobindo Phama, Dr Reddy’s, Tech Mahindra, Bondada, Zen Tech, Refex Ind, Lupin stocks to be in focus today",
@@ -1095,18 +1108,6 @@
       "id": "36ddd6f8783dfbb6",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
       "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "a935031cf8c50873",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
-      "title": "Auction of State Government Securities",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
@@ -1391,18 +1392,16 @@
       "paywall": "metered"
     },
     {
-      "id": "29b87b6613462cfd",
-      "url": "https://www.hindustantimes.com/books/ht-picks-new-reads-101797627935131.html",
-      "title": "HT Picks; New Reads",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-18T21:42:18+00:00",
+      "id": "5583e1f5b2190ed6",
+      "url": "https://indianexpress.com/article/books-and-literature/best-books-indian-politics-2026-11013599/",
+      "title": "Best books on Indian politics in 2026: 5 picks, from Sonia Gandhi’s memoir to Tinderbox",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Vikas Pathak",
+      "published_at": "2026-12-20T09:45:01+00:00",
       "topics": [
         "books-publishing"
-      ],
-      "opening_line": "It is 1992 and the Babri Masjid has just been demolished. In Bombay, riots break out and Yuri Fonseca, journalist and aspiring poet, finds his beloved neighbourhood of Mahim is a divided place, with mobs on the hunt.",
-      "read_minutes": 2
+      ]
     }
   ],
   "papers": [
@@ -1559,20 +1558,16 @@
   ],
   "source_count": 87,
   "failing_sources": [
-    "filter-coffee",
     "sneha-still-thinking",
     "gtm-files",
     "hamsikaa",
     "bojan-tunguz",
     "vinod-ganesan",
     "inverted-passion",
-    "market-bites",
     "shaadi-salary-stability",
     "pink-report",
     "iit-prof-musings",
     "chasing-curiosity",
-    "indian-express-books",
-    "indian-book-club",
     "svara"
   ]
 }
