@@ -219,8 +219,13 @@ def ingest(registry: Registry, store: Store, only: set[str] | None = None, log=p
         use_cache = s.kind == "feed"
         return _fetch(s, st["etag"] if st and use_cache else None, st["last_modified"] if st and use_cache else None)
 
-    with cf.ThreadPoolExecutor(PARALLEL) as pool:
-        results = list(pool.map(job, sources))
+    # relayed feeds go one at a time (net.fetch spaces them out), on a thread of their own, so
+    # their waits do not hold up the other sources
+    relayed = [s for s in sources if s.via]
+    direct = [s for s in sources if not s.via]
+    with cf.ThreadPoolExecutor(1) as slow, cf.ThreadPoolExecutor(PARALLEL) as pool:
+        relayed_results = slow.map(job, relayed)
+        results = list(pool.map(job, direct)) + list(relayed_results)
 
     for f in results:
         s = f.source

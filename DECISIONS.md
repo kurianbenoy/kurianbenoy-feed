@@ -127,3 +127,13 @@ Sneha (The Filtered Feed), GTM Files, Hamsikaa, Bojan Tunguz, Vinod Ganesan, Inv
 Shaadi Salary Stability, Daniel Pink, IIT Prof Musings and Chasing Curiosity. They are now read
 through `/api/relay` like the five in 16. Watch for 429s: Svara answered one through the relay
 after repeated test fetches, and fifteen Substack feeds now share Cloudflare's addresses.
+
+## 18. Relayed feeds are fetched one at a time and retried on 429 (21 Dec 2026)
+
+With fifteen Substack feeds going through the relay at once, Substack answered some with 429
+(Shaadi Salary Stability, IIT Prof Musings, Svara), and one still got 429 when fetched alone.
+`kfeed` now sends relayed requests one at a time, at least 2 seconds apart, and tries a 429 again
+after 5 and then 15 seconds; a retry often leaves Cloudflare from another address. Any other error
+is not retried. Worst case, every relayed feed refused every time, adds about 7 minutes to a run,
+inside its 20-minute limit; the usual cost is about 30 seconds.
+Not done: a cache or retry inside the relay itself, which would hold a Worker open for the waits.

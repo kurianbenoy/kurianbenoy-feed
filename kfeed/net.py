@@ -12,6 +12,8 @@ from __future__ import annotations
 import ipaddress
 import os
 import socket
+import threading
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -22,6 +24,12 @@ TIMEOUT_S = 20
 MAX_BYTES = 8 * 1024 * 1024
 RELAY_URL = os.environ.get("KFEED_RELAY_URL", "https://feed.kurianbenoy.org/api/relay")
 VIAS = {"relay"}
+# Substack answers 429 when the relay asks too often, so relayed fetches go one at a time, a little
+# apart, and a 429 is tried again after a wait. See DECISIONS.md 18.
+RELAY_GAP_S = 2.0
+RELAY_RETRY_WAITS_S = (5.0, 15.0)
+_relay_lock = threading.Lock()
+_relay_last = 0.0
 
 
 class BlockedURL(ValueError):
@@ -77,6 +85,24 @@ def fetch(url: str, etag: str | None = None, last_modified: str | None = None, v
     check_url(url)
     target = request_url(url, via)
     check_url(target)
+    if via is None:
+        return _get(url, target, etag, last_modified, via)
+    global _relay_last
+    with _relay_lock:
+        for wait in (*RELAY_RETRY_WAITS_S, None):
+            time.sleep(max(0.0, _relay_last + RELAY_GAP_S - time.monotonic()))
+            try:
+                return _get(url, target, etag, last_modified, via)
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or wait is None:
+                    raise
+                time.sleep(wait)
+            finally:
+                _relay_last = time.monotonic()
+    raise AssertionError("unreachable")
+
+
+def _get(url: str, target: str, etag: str | None, last_modified: str | None, via: str | None) -> Response:
     headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
     if etag:
         headers["If-None-Match"] = etag
