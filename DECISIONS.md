@@ -119,3 +119,11 @@ are still fetched directly, and Substack feeds carry the whole post anyway.
 The first run after this change reads them before the deploy step publishes the function, so they
 fail once more. Rejected: a self-hosted runner (the feed would depend on one machine being on);
 pausing the sources.
+
+## 17. Ten more Substack feeds go through the relay (21 Dec 2026)
+
+The first run with the relay showed ten more Substack sources answering 403 to GitHub's runners:
+Sneha (The Filtered Feed), GTM Files, Hamsikaa, Bojan Tunguz, Vinod Ganesan, Inverted Passion,
+Shaadi Salary Stability, Daniel Pink, IIT Prof Musings and Chasing Curiosity. They are now read
+through `/api/relay` like the five in 16. Watch for 429s: Svara answered one through the relay
+after repeated test fetches, and fifteen Substack feeds now share Cloudflare's addresses.

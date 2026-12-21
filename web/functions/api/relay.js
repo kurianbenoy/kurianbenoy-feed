@@ -13,6 +13,16 @@ const ALLOW = new Set([
   "https://indianexpress.com/section/books-and-literature/feed/",
   "https://indianbookclub.substack.com/feed",
   "https://svara.substack.com/feed",
+  "https://thefilteredfeed.substack.com/feed",
+  "https://behindthefeature.substack.com/feed",
+  "https://hamsikaa.substack.com/feed",
+  "https://bojan.substack.com/feed",
+  "https://vinodganesan.substack.com/feed",
+  "https://invertedpassion.substack.com/feed",
+  "https://shaadisalarystability.substack.com/feed",
+  "https://danielpink.substack.com/feed",
+  "https://jeevanjyoti4.substack.com/feed",
+  "https://amandalmia.substack.com/feed",
 ]);
 
 const MAX_BYTES = 8 * 1024 * 1024;
