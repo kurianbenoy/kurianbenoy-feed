@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:54:01+00:00",
+  "generated_at": "2026-12-21T01:55:04+00:00",
   "following": [
+    {
+      "id": "aa16b6a63c3028c5",
+      "url": "https://thefilteredfeed.substack.com/p/why-i-was-okay-quitting-without-a",
+      "title": "why i was okay quitting without a job offer",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-12-20T15:36:09+00:00",
+      "topics": [],
+      "opening_line": "it's been two months since i left my job, without another offer lined up. after my last post, a lot of you messaged asking why i did it that way, and what i'm doing now.",
+      "read_minutes": 3,
+      "paywall": "metered"
+    },
     {
       "id": "40e632e714cb8a0b",
       "url": "https://www.s-anand.net/blog/the-excitement-of-antigravity/",
@@ -34,6 +47,19 @@
       "read_minutes": 1
     },
     {
+      "id": "3c2e0fd00e655ef9",
+      "url": "https://behindthefeature.substack.com/p/1000-employees-to-30-how-1k-kirana",
+      "title": "1,000 employees to 30: how 1K Kirana collapsed.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-19T03:31:27+00:00",
+      "topics": [],
+      "opening_line": "1K Kirana raised millions to modernise the neighbourhood kirana.",
+      "read_minutes": 11,
+      "paywall": "metered"
+    },
+    {
       "id": "cb6f1558c5b14faf",
       "url": "https://www.s-anand.net/blog/how-do-you-spot-ai-writing/",
       "title": "How do you spot AI writing",
@@ -62,6 +88,19 @@
       ],
       "opening_line": "Over the past few months, we’ve been investigating public AI benchmarks.",
       "read_minutes": 17
+    },
+    {
+      "id": "6a579922a2909346",
+      "url": "https://danielpink.substack.com/p/16-foolproof-ways-to-be-unhappy",
+      "title": "🔍 How to tell if you're making yourself miserable",
+      "source_id": "pink-report",
+      "source_name": "The Pink Report (Daniel Pink)",
+      "author": "Daniel Pink",
+      "published_at": "2026-12-16T17:02:25+00:00",
+      "topics": [],
+      "opening_line": "‘Tis the season to be jolly . . . so I made a video on how to be miserable.",
+      "read_minutes": 2,
+      "paywall": "metered"
     },
     {
       "id": "22e47762cda44f4c",
@@ -834,6 +873,19 @@
       "paywall": "metered"
     },
     {
+      "id": "9b74b0655502d2ac",
+      "url": "https://www.business-standard.com/markets/news/fds-offer-7-8-equities-promise-8-17-where-should-you-put-money-in-2027-126122000627_1.html",
+      "title": "FDs offer 7-8%, equities promise 8-17%: Where should you put money in 2027?",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-21T01:48:57+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "d68aba570d602153",
       "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
       "title": "Sensex today | Stock Market Live: Bank of Maharashtra, Kotak Bank, Aurobindo Phama, Dr Reddy’s, Tech Mahindra, Bondada, Zen Tech, Refex Ind, Lupin stocks to be in focus today",
@@ -1103,18 +1155,6 @@
         "markets-india"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "36ddd6f8783dfbb6",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
-      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-18T17:46:57+00:00",
-      "topics": [
-        "markets-india"
-      ]
     }
   ],
   "long_reads": [
@@ -1558,14 +1598,7 @@
   ],
   "source_count": 87,
   "failing_sources": [
-    "sneha-still-thinking",
-    "gtm-files",
-    "hamsikaa",
-    "bojan-tunguz",
-    "vinod-ganesan",
-    "inverted-passion",
     "shaadi-salary-stability",
-    "pink-report",
     "iit-prof-musings",
     "chasing-curiosity",
     "svara"
