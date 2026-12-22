@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T06:58:18+00:00",
+  "generated_at": "2026-12-22T19:32:41+00:00",
   "topics": {
     "ai-ml": "AI and machine learning",
     "speech-audio": "Speech and audio",
@@ -25,7 +25,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -42,7 +42,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -59,7 +59,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -75,7 +75,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -92,7 +92,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -106,7 +106,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -123,7 +123,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -140,7 +140,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -157,7 +157,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -173,7 +173,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -190,7 +190,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -208,7 +208,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -225,7 +225,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -241,7 +241,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -257,7 +257,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -273,7 +273,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -289,7 +289,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -305,7 +305,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -322,7 +322,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -339,7 +339,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -355,7 +355,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -371,7 +371,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -388,7 +388,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -405,7 +405,7 @@
       "follow": true,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -422,7 +422,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -436,7 +436,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -450,7 +450,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -467,7 +467,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -483,7 +483,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -499,7 +499,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -515,7 +515,7 @@
       "status": "active",
       "last_ok_at": "2026-12-22T06:56:14+00:00",
       "failing": false,
-      "last_error": null
+      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "inverted-passion",
@@ -529,7 +529,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -545,7 +545,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -561,9 +561,9 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-21T02:08:19+00:00",
-      "failing": true,
-      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
+      "failing": false,
+      "last_error": null
     },
     {
       "id": "pink-report",
@@ -575,7 +575,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -589,9 +589,9 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-16T11:52:40+00:00",
-      "failing": true,
-      "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
+      "failing": false,
+      "last_error": null
     },
     {
       "id": "memos-sooraj",
@@ -603,7 +603,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -619,7 +619,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -635,7 +635,7 @@
       "follow": true,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -651,7 +651,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -667,7 +667,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -683,7 +683,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -699,7 +699,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -716,7 +716,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -733,7 +733,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -750,7 +750,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -767,7 +767,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -784,7 +784,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -801,7 +801,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -817,7 +817,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -834,7 +834,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -851,7 +851,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -867,7 +867,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -884,7 +884,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -900,7 +900,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -916,7 +916,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -932,7 +932,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -948,7 +948,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -965,7 +965,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -982,7 +982,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -999,7 +999,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1015,7 +1015,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1031,7 +1031,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1047,7 +1047,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1063,7 +1063,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1079,7 +1079,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1095,7 +1095,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1111,7 +1111,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1127,7 +1127,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1144,7 +1144,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1161,7 +1161,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1177,7 +1177,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1193,7 +1193,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1209,7 +1209,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1225,7 +1225,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1241,7 +1241,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1257,7 +1257,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1273,7 +1273,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1289,7 +1289,7 @@
       "follow": false,
       "paywall": "metered",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1305,7 +1305,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1321,7 +1321,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1337,7 +1337,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1353,7 +1353,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1369,7 +1369,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1385,7 +1385,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     },
@@ -1417,7 +1417,7 @@
       "follow": false,
       "paywall": "open",
       "status": "active",
-      "last_ok_at": "2026-12-22T06:56:14+00:00",
+      "last_ok_at": "2026-12-22T19:30:27+00:00",
       "failing": false,
       "last_error": null
     }
