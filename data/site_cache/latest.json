@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:36:18+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T19:03:17+00:00",
   "following": [
+    {
+      "id": "e53df5013d0bf508",
+      "url": "https://kavyamanohar.com/post/personal-bests/",
+      "title": "Towards Personal Bests",
+      "source_id": "kavya-manohar",
+      "source_name": "Kavya Manohar",
+      "author": "sakhi.kavya@gmail.com (Kavya Manohar)",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "topics": [
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "Those who have known me for years know that I have never been a sports person.",
+      "read_minutes": 4
+    },
     {
       "id": "0a756f218ec76546",
       "url": "https://www.s-anand.net/blog/agentic-robotic-arm/",
@@ -765,6 +780,106 @@
   ],
   "new": [
     {
+      "id": "ba2d3bff828431ff",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "title": "Auction of State Government Securities",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "2a721514744c27e0",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "title": "RBI Bulletin – December 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "09ceaa9a9dd7e124",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "acb43da75e900c48",
+      "url": "https://lwn.net/Articles/1116414/",
+      "title": "Rust version 1.101.0 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "daroc",
+      "published_at": "2026-12-24T16:03:22+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "cb3d03960d119943",
+      "url": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
+      "title": "Longform links: meaningful social interaction",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-24T14:58:54+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "29673932c8370e3a",
+      "url": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
+      "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-24T14:30:40+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
+    {
+      "id": "abdd39a0994bf172",
+      "url": "https://lwn.net/Articles/1115624/",
+      "title": "[$] The beginning of the 7.5 merge window",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "corbet",
+      "published_at": "2026-12-24T14:26:02+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6cdf3e5590d3f60f",
+      "url": "https://lwn.net/Articles/1116407/",
+      "title": "GNU coreutils 9.13 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-24T14:25:36+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "1fd3e9e09515d2a0",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -779,27 +894,17 @@
       ]
     },
     {
-      "id": "4985089d30eef483",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-      "title": "Result of Underwriting Auction conducted on December 24, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-24T06:34:54+00:00",
+      "id": "772401b2d9abb155",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Quoting Boris Cherny",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-23T10:29:47+00:00",
       "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "b56a73d24f9ef122",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
-      "title": "Money Market Operations as on December 23, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-24T06:34:54+00:00",
-      "topics": [
-        "markets-india"
+        "ai-ml",
+        "python-devtools",
+        "open-source"
       ]
     },
     {
@@ -817,45 +922,6 @@
       "paywall": "metered"
     },
     {
-      "id": "4171dd3e2d874cae",
-      "url": "https://lwn.net/Articles/1114481/",
-      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-24T02:04:13+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "772401b2d9abb155",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "title": "Quoting Boris Cherny",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-23T10:29:47+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "c53f5dcd1c5d6614",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-      "title": "Treasury Bills: Full Auction Result",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-23T19:12:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
       "id": "92c366383e30cea8",
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -870,6 +936,68 @@
       ]
     },
     {
+      "id": "61c71312cca3dcc5",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "abbb79f993739eaf",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "767af731729ed810",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+      "title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-24T19:01:44+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "8286e7e8af76bd95",
+      "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-24T18:56:49+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "bfe3f9cfc4128772",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-24T18:44:27+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "0669a8d7b397b179",
       "url": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
       "title": "Wednesday links: limits and expectations",
@@ -882,15 +1010,54 @@
       ]
     },
     {
-      "id": "2e05e65bbee2549f",
-      "url": "https://lwn.net/Articles/1113188/",
-      "title": "[$] LWN's 2026 retrospective",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-23T17:30:02+00:00",
+      "id": "c14854b42d99b382",
+      "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-24T18:23:13+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "67e4a061862d328f",
+      "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
+      "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-24T18:17:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "016ea6a6b4b15b6d",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-24T18:10:53+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1d89c65297e400df",
+      "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+      "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-24T17:52:05+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
     },
@@ -907,15 +1074,54 @@
       ]
     },
     {
-      "id": "b3dc06d02e29870e",
-      "url": "https://lwn.net/Articles/1115141/",
-      "title": "[$] 25 years of iterables and iterators in Python",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jake",
-      "published_at": "2026-12-23T14:38:37+00:00",
+      "id": "5622f7aba27ec444",
+      "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-24T16:41:52+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e758951e796af47c",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece",
+      "title": "RBI sells $23.8 billion net in spot forex market in October",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-24T16:35:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3a6bdfd9bcf8266d",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
+      "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-24T16:34:26+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "af35b5c602604b4e",
+      "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+      "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-24T16:27:19+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
     },
@@ -933,222 +1139,26 @@
       ]
     },
     {
-      "id": "4fbc8ae83b667a7d",
-      "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-vikram-solar-vs-acme-solar-top-solar-stock-to-buy-as-pm-surya-ghar-portal-reopening-on-jan-4-2027-11798089176438.html",
-      "title": "Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T06:25:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "dbca0a8ae420ae9f",
-      "url": "https://www.livemint.com/market/stock-market-news/shares-of-gmdc-rally-over-10-on-the-news-that-gnfc-signs-mou-with-it-to-explore-coal-to-chemicals-value-chain-11798091038908.html",
-      "title": "Shares of GMDC rally over 10% on the news that GNFC signs MoU with it to explore coal-to-chemicals value chain",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T06:10:22+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "deaa7b6297fa4fc2",
-      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html",
-      "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T06:07:13+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4a7738e718620d15",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
-      "title": "Sensex today | Stock Market Live: Sensex drops 600 pts, Nifty slips near 25,300; Airtel, Unilever lead losers",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T06:05:16+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3226df5e38903278",
-      "url": "https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html",
-      "title": "Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-24T06:00:03+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a7021bb8f8f2d65b",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "title": "Hundreds of papers include randomly generated data (follow-up)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "arstechnica.com via drmorr",
-      "published_at": "2026-12-24T05:58:33+00:00",
+      "id": "a38c0f5271e59745",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "title": "Tell HN: Merry Christmas",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "Bluestein",
+      "published_at": "2026-12-24T15:58:26+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
     },
     {
-      "id": "4331b4158b23a207",
-      "url": "https://www.thehindubusinessline.com/markets/scripbox-wealth-managers-files-ipo-papers-with-sebi-via-confidential-route/article71851624.ece",
-      "title": "Scripbox Wealth Managers files IPO papers with Sebi via confidential route",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:56:59+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "18ef5caee87830bc",
-      "url": "https://www.business-standard.com/markets/news/swara-baby-products-shares-rally-nearly-10-after-q2-profit-rises-35-yoy-126122400277_1.html",
-      "title": "Swara Baby Products shares rally nearly 10% after Q2 profit rises 35% YoY",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:56:14+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f1829667e0a50c18",
-      "url": "https://dlants.me/intents.html",
-      "title": "Keeping track of intent in AI-generated code",
+      "id": "21528b87d7975e71",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "title": "Happy Holidays to you and all of your folks",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "dlants.me by dlants",
-      "published_at": "2026-12-24T05:52:15+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "11647f31282ff938",
-      "url": "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html",
-      "title": "UAE investors exit Trump-linked crypto stake ahead of Democrat takeover",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:38:40+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "187f53069d7b8d84",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:37:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "b4e5291665be8c58",
-      "url": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece",
-      "title": "Carlsberg Share Price Live: Carlsberg shares dip after 20% premium debut",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:31:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4543f0c768b79204",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:26:30+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "5ea42c4a22de4f20",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-24T05:18:37+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c86275ed28ba16b4",
-      "url": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
-      "title": "The Best Books I Read in 2026",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-23T02:31:40+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "86b6e3b24d45119c",
-      "url": "https://filtercoffee.substack.com/p/robots-for-grandchildren-yes-please",
-      "title": "Robots for grandchildren? Yes please 🧸",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-23T02:30:45+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "d9348b7c5f380f96",
-      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-      "title": "Super VGA and the edge of yesterday",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "bumbershootsoft.wordpress.com via classichasclass",
-      "published_at": "2026-12-24T03:27:20+00:00",
+      "author": "by freddyb",
+      "published_at": "2026-12-24T15:44:49+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -1156,6 +1166,21 @@
     }
   ],
   "long_reads": [
+    {
+      "id": "596f56aa1ad51f98",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-24T08:09:05+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage).",
+      "read_minutes": 54,
+      "paywall": "metered"
+    },
     {
       "id": "e75fef04c0d27e9c",
       "url": "https://freefincal.com/my-stock-portfolio-analysis-dec-2026/",
@@ -1247,21 +1272,6 @@
       "paywall": "metered"
     },
     {
-      "id": "4e7cd1a29a9b2389",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "swyx .ai",
-      "published_at": "2026-12-22T03:18:21+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash.",
-      "read_minutes": 61,
-      "paywall": "metered"
-    },
-    {
       "id": "3fbbf264c926e472",
       "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -1292,32 +1302,32 @@
       "read_minutes": 23
     },
     {
-      "id": "6ac9f4a6ac19697f",
-      "url": "https://scroll.in/article/1097948/in-maharashtra-another-crisis-the-drought-of-work-opportunities",
-      "title": "In Maharashtra, another crisis – the drought of work opportunities",
+      "id": "a5ba649a13e88975",
+      "url": "https://scroll.in/article/1097965/the-problems-with-the-clat-law-exam-were-well-known-expert-panel-had-recommended-changes",
+      "title": "The problems with the CLAT law exam were well known. Expert panel had recommended changes",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-24T06:34:54+00:00",
+      "published_at": "2026-12-24T19:01:44+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "“There is no water for our cattle,” said Nadim Karimuddin, a farmer in Maharashtra’s Akola district.",
-      "read_minutes": 7
+      "opening_line": "India’s future lawyers went to the Supreme Court last week seeking redressal for a poorly drafted entrance exam to law universities.",
+      "read_minutes": 9
     },
     {
-      "id": "d9c4e8e03bb94b85",
-      "url": "https://scroll.in/article/1097509/stephen-alter-writes-about-his-adventures-in-the-satpura-tiger-reserve-and-other-wild-places",
-      "title": "Stephen Alter writes about his adventures in the Satpura Tiger Reserve and other ‘wild’ places",
+      "id": "52cf2c8138da6d96",
+      "url": "https://scroll.in/article/1097959/tech-mahindra-global-india-book-prize-has-announced-its-inaugural-shortlist-of-six-books",
+      "title": "Tech Mahindra Global India Book Prize has announced its inaugural shortlist of six books",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-24T06:34:54+00:00",
+      "published_at": "2026-12-24T19:01:44+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "The core area of Satpura Tiger Reserve lies to the south of Forsyth Lodge, on the other side of the Denwa backwaters, which were created when the Tawa Dam was completed in 1978.",
-      "read_minutes": 4
+      "opening_line": "Tech Mahindra and the Jaipur Literature Festival has announced the six books shortlisted for the inaugural Tech Mahindra Global India Book Prize.",
+      "read_minutes": 2
     },
     {
       "id": "8199bee0790bea71",
@@ -1401,45 +1411,42 @@
       "read_minutes": 30
     },
     {
-      "id": "95bc6526f66acaa0",
-      "url": "https://thehooghlyreview.com/sadie-kaye-and-erica-bergsmeds/",
-      "title": "DROPPING THE MASK: The Art of Hiding in Plain Sight — Sadie Kaye and Erica Bergsmeds",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-21T17:03:35+00:00",
+      "id": "ce9b9e5f4e886ad7",
+      "url": "https://indianexpress.com/article/books-and-literature/snow-leopard-kulbhushansingh-suryawanshi-the-ghost-of-the-mountains-11019657/",
+      "title": "Living with the Ghost of the Mountains: The fight to save the snow leopard",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2026-12-24T11:56:20+00:00",
       "topics": [
         "books-publishing"
-      ],
-      "opening_line": "Swedish-born, London-based multi-hyphenate artist, fashion photographer, and film director Erica Bergsmeds ambushes raw emotion.",
-      "read_minutes": 9
+      ]
     },
     {
-      "id": "a5c7715959604e7e",
-      "url": "https://www.thehindu.com/books/books-reviews/unfolding-novel-rahul-singh-memory-love-gay-desire/article71588048.ece",
-      "title": "Review | ‘Unfolding’ by Rahul Singh: confrontations with memory, the body and the lover",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
+      "id": "d1c002b7a3e11e29",
+      "url": "https://indianexpress.com/article/books-and-literature/indian-express-best-books-2026-reading-list-interactive-bookshelf-11019364/",
+      "title": "Which books make your 2026 shelf? Browse the Express Books picks",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2026-12-24T08:19:38+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "a052ecdd51cd15a1",
+      "url": "https://www.hindustantimes.com/books/gabriela-ybarra-once-a-book-is-out-it-s-beyond-the-author-s-control-101798098489150.html",
+      "title": "Gabriela Ybarra: “Once a book is out, it’s beyond the author’s control”",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
       "author": null,
-      "published_at": "2026-12-21T12:01:09+00:00",
+      "published_at": "2026-12-24T07:48:08+00:00",
       "topics": [
         "books-publishing"
       ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8788130a9f60a650",
-      "url": "https://thehooghlyreview.com/sadie-kaye-vs-maureen-tai/",
-      "title": "Late-blooming, self-wounding, and award-winning creator of artistic miscellany who, when she’s finally brought herself to sit at her desk to do the hard work of creating, is invariably gripped by the urgent need to tweeze her upper lip hairs, vacuum her entire apartment, and repot her house plants.",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-21T11:30:00+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "SK: If a detective looked at your browser tabs right now, would they arrest you, call an exorcist, or buy you a weighted blanket?",
-      "read_minutes": 8
+      "opening_line": "Your novel, The Dinner Guest, is autofiction. I’m curious about this self-categorisation of your literary work.",
+      "read_minutes": 7
     }
   ],
   "papers": [
