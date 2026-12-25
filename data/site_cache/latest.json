@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T06:47:58+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T18:55:04+00:00",
   "following": [
     {
       "id": "e53df5013d0bf508",
@@ -780,6 +780,85 @@
   ],
   "new": [
     {
+      "id": "249103414a4ff87b",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "Pelican brass band Christmas carols",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4bb83deed9165c19",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "9d53c16cd5f293a2",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-25T18:53:18+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "675d5f1df06b8c2d",
+      "url": "https://lwn.net/Articles/1116502/",
+      "title": "Ruby 4.1 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-25T17:25:31+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "454c5edaf324d687",
+      "url": "https://lwn.net/Articles/1116500/",
+      "title": "Anacron backdoor discovered in Debian",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-25T17:18:31+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "497bede6a84e1253",
+      "url": "https://lwn.net/Articles/1116495/",
+      "title": "Security updates for Friday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-25T14:24:02+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "4cbfdd8eeca26412",
       "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -818,18 +897,6 @@
       ]
     },
     {
-      "id": "09ceaa9a9dd7e124",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
-      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
       "id": "ba646dfe0bb04b2e",
       "url": "https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise/",
       "title": "Thursday links: depleting human expertise",
@@ -842,31 +909,30 @@
       ]
     },
     {
-      "id": "1fd3e9e09515d2a0",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-23T23:55:15+00:00",
+      "id": "35c4a8d5fb29a30d",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "title": "Dev Mystery Hunt",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "youtube.com by janiczek",
+      "published_at": "2026-12-25T18:02:55+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "acb43da75e900c48",
-      "url": "https://lwn.net/Articles/1116414/",
-      "title": "Rust version 1.101.0 released",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "daroc",
-      "published_at": "2026-12-24T16:03:22+00:00",
+      "id": "396394827588a7ad",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "title": "What makes a Quantum Programming Language?",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "abhamra.com by aphaelion",
+      "published_at": "2026-12-25T17:32:22+00:00",
       "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
+        "open-source",
+        "python-devtools"
+      ]
     },
     {
       "id": "cb3d03960d119943",
@@ -879,6 +945,45 @@
       "topics": [
         "markets-us"
       ]
+    },
+    {
+      "id": "8df64f3e5b9a51df",
+      "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
+      "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-25T16:53:12+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4ba2f5fd4baa79ee",
+      "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
+      "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-25T16:48:48+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "9d5ff89788e77d5a",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-25T16:42:58+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "29673932c8370e3a",
@@ -894,147 +999,133 @@
       ]
     },
     {
-      "id": "abdd39a0994bf172",
-      "url": "https://lwn.net/Articles/1115624/",
-      "title": "[$] The beginning of the 7.5 merge window",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-24T14:26:02+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6cdf3e5590d3f60f",
-      "url": "https://lwn.net/Articles/1116407/",
-      "title": "GNU coreutils 9.13 released",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-24T14:25:36+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "772401b2d9abb155",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "title": "Quoting Boris Cherny",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-23T10:29:47+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "604ecc2c5aaf5af2",
-      "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
-      "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T06:15:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "757d92779c11f272",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
-      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-25T05:52:47+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "b6d2fc101794bd52",
-      "url": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
-      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T05:51:57+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "173865f74a2f1704",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
-      "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T05:50:23+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "49be0296086850d0",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece",
-      "title": "Oil industry seeks removal of windfall tax on fuel exports",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-25T05:26:19+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4b13059d45444311",
-      "url": "https://www.thehindubusinessline.com/markets/global-investors-return-to-indian-financial-stocks-favour-banks-over-nbfcs-nuvama/article71855619.ece",
-      "title": "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-25T05:20:19+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "064d9aad00e443a0",
-      "url": "https://ircdocs.horse/",
-      "title": "IRC docs and links",
+      "id": "38f5c1382257659e",
+      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "title": "What are you doing this weekend?",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "ircdocs.horse via FedericoSchonborn",
-      "published_at": "2026-12-25T05:03:31+00:00",
+      "author": "by caius",
+      "published_at": "2026-12-25T16:41:37+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "5e05ca823071a9fc",
-      "url": "https://dzfrias.dev/blog/asan-zig-0/",
-      "title": "Writing an ASan Runtime in Zig #0",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "dzfrias.dev via FedericoSchonborn",
-      "published_at": "2026-12-25T04:55:09+00:00",
+      "id": "c1c85a4788ae92dc",
+      "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
+      "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T16:09:02+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "8f393afdb61ce38b",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
+      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T15:45:13+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "240e9db9c79e2211",
+      "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
+      "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T15:33:47+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "eda9f08399ba72a8",
+      "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece",
+      "title": "Corporate bond issuances may not be met with adequate demand",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T15:14:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ae33f008e05467d8",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+      "title": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T15:08:23+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1f688b3e31f430ea",
+      "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-big-opportunity-in-125-crore-investor-segment/article71856160.ece",
+      "title": "Ionic Wealth sees big opportunity in ₹1–25 crore investor segment",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T15:04:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "da2f7bc08c9ff95b",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "title": "Found a backdoor on my NixOS laptop",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "aendruk",
+      "published_at": "2026-12-25T14:59:10+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "8561ce065e3cd2a9",
+      "url": "https://grugbrain.dev/",
+      "title": "The Grug Brained Developer (2022)",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "tosh",
+      "published_at": "2026-12-25T13:35:44+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "c98b06a8815b28fb",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "kyzo",
+      "published_at": "2026-12-25T12:45:18+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
       ]
     },
     {
@@ -1052,118 +1143,30 @@
       "paywall": "metered"
     },
     {
-      "id": "70d3ba2b72707f48",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+      "id": "c46831311daecfd8",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-25T04:30:21+00:00",
+      "published_at": "2026-12-25T08:43:18+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "7b863865d24db828",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "id": "8e5c0973ff179741",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-25T04:13:29+00:00",
+      "published_at": "2026-12-25T08:38:23+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "e981e00021503cd8",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/natural-diamonds-witnessing-an-uptrend-after-slowdown-in-recent-years-says-igi/article71853147.ece",
-      "title": "Natural diamonds witnessing an uptrend after slowdown in recent years, says IGI",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-25T03:45:06+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "28d174d6a51b6881",
-      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
-      "title": "Scheme Index (R7RS large + SRFIs)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "scheme-index.aartaka.me via FedericoSchonborn",
-      "published_at": "2026-12-25T03:20:52+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "9ad93b9723f2cd03",
-      "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
-      "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-25T01:47:19+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0669a8d7b397b179",
-      "url": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
-      "title": "Wednesday links: limits and expectations",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-23T17:56:09+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "393a99de2f4e8e60",
-      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
-      "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-23T13:00:48+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "61c71312cca3dcc5",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
-      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "abbb79f993739eaf",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
-      "topics": [
-        "markets-india"
-      ]
     }
   ],
   "long_reads": [
@@ -1290,6 +1293,20 @@
   ],
   "books": [
     {
+      "id": "168f109ec506a2a9",
+      "url": "https://jankipul.com/five-poems-by-shankaranand.html",
+      "title": "शंकरानंद की पाँच कविताएँ",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-25T18:24:44+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "आज पढ़िए शंकरानंद की पाँच कविताएँ। इन कविताओं में विनम्रतापूर्वक सत्ता से सवाल भी है और मन के भीतर स्मृतियों में विचरण भी। प्रस्तुत है- अनुरंजनी",
+      "read_minutes": 3
+    },
+    {
       "id": "92c49b4a92767675",
       "url": "https://jankipul.com/banaras-lit-fest-book-awards.html",
       "title": "बनारस लिट फ़ेस्ट बुक अवॉर्ड्स की लांग लिस्ट",
@@ -1318,6 +1335,20 @@
       "read_minutes": 9
     },
     {
+      "id": "997c287ffe0ec2fa",
+      "url": "https://scroll.in/article/1097985/2027-banaras-lit-fest-book-awards-announces-longlists-across-eight-categories-in-english-and-hindi",
+      "title": "2027 Banaras Lit Fest Book Awards announces longlists across eight categories in English and Hindi",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-25T18:53:18+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The Banaras Lit Fest Book Awards announced the longlists across eight categories in English and Hindi for its 2027 edition.",
+      "read_minutes": 3
+    },
+    {
       "id": "585df88cf165d7d8",
       "url": "https://scroll.in/article/1097974/flavours-of-christmas-pudding-tweaked-for-india-celebrated-as-a-triumph-of-the-british-empire",
       "title": "Flavours of Christmas pudding: Tweaked for India, celebrated as a triumph of the British empire",
@@ -1332,32 +1363,17 @@
       "read_minutes": 11
     },
     {
-      "id": "d510bbbf731054d2",
-      "url": "https://scroll.in/article/1097978/gerrymandering-to-gen-z-six-things-that-defined-indian-politics-in-2026",
-      "title": "Gerrymandering to Gen Z: Six things that defined Indian politics in 2026",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
+      "id": "86fba6522e69ffa7",
+      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
+      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
       "author": null,
-      "published_at": "2026-12-25T06:46:00+00:00",
+      "published_at": "2026-12-25T05:42:19+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Merry Christmas and welcome to The India Fix by Shoaib Daniyal, a newsletter on Indian politics.",
-      "read_minutes": 6
-    },
-    {
-      "id": "857a2aeb4d258420",
-      "url": "https://jankipul.com/an-article-by-dipti-kushwah.html",
-      "title": "विदा की चार देहरियाँ: परदे से घर तक",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-24T03:50:20+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "आज पढ़िए दीप्ति कुशवाह का यह लेख। इस लेख में दीप्ति जी ने चार फ़िल्मों को आधार बनाकर विदा की अवधारणा को समझने का प्रयास किया है। बहुत रोचक और विचारणीय लेख है- मॉडरेटर",
-      "read_minutes": 23
+      "paywall": "metered"
     },
     {
       "id": "0925a8a8e02053c2",
@@ -1427,30 +1443,16 @@
       "read_minutes": 8
     },
     {
-      "id": "ce9b9e5f4e886ad7",
-      "url": "https://indianexpress.com/article/books-and-literature/snow-leopard-kulbhushansingh-suryawanshi-the-ghost-of-the-mountains-11019657/",
-      "title": "Living with the Ghost of the Mountains: The fight to save the snow leopard",
+      "id": "5890f32d6cecd1a2",
+      "url": "https://indianexpress.com/article/books-and-literature/explained-the-nutcracker-dark-fairy-tale-american-christmas-classic-11020891/",
+      "title": "Explained: How The Nutcracker went from dark fairy tale to American Christmas classic",
       "source_id": "indian-express-books",
       "source_name": "Indian Express: Books and literature",
       "author": "Aishwarya Khosla",
-      "published_at": "2026-12-24T11:56:20+00:00",
+      "published_at": "2026-12-25T11:10:47+00:00",
       "topics": [
         "books-publishing"
       ]
-    },
-    {
-      "id": "95bc6526f66acaa0",
-      "url": "https://thehooghlyreview.com/sadie-kaye-and-erica-bergsmeds/",
-      "title": "DROPPING THE MASK: The Art of Hiding in Plain Sight — Sadie Kaye and Erica Bergsmeds",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-21T17:03:35+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Swedish-born, London-based multi-hyphenate artist, fashion photographer, and film director Erica Bergsmeds ambushes raw emotion.",
-      "read_minutes": 9
     }
   ],
   "papers": [
