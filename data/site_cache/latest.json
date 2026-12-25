@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-24T19:03:17+00:00",
+  "generated_at": "2026-12-25T06:47:58+00:00",
   "following": [
     {
       "id": "e53df5013d0bf508",
@@ -780,6 +780,20 @@
   ],
   "new": [
     {
+      "id": "4cbfdd8eeca26412",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
       "id": "ba2d3bff828431ff",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "title": "Auction of State Government Securities",
@@ -813,6 +827,32 @@
       "published_at": "2026-12-24T19:01:44+00:00",
       "topics": [
         "markets-india"
+      ]
+    },
+    {
+      "id": "ba646dfe0bb04b2e",
+      "url": "https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise/",
+      "title": "Thursday links: depleting human expertise",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-24T18:36:37+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "1fd3e9e09515d2a0",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-23T23:55:15+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
       ]
     },
     {
@@ -880,20 +920,6 @@
       "paywall": "metered"
     },
     {
-      "id": "1fd3e9e09515d2a0",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-23T23:55:15+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
       "id": "772401b2d9abb155",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "title": "Quoting Boris Cherny",
@@ -905,6 +931,110 @@
         "ai-ml",
         "python-devtools",
         "open-source"
+      ]
+    },
+    {
+      "id": "604ecc2c5aaf5af2",
+      "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
+      "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T06:15:52+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "757d92779c11f272",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-25T05:52:47+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b6d2fc101794bd52",
+      "url": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
+      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T05:51:57+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "173865f74a2f1704",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
+      "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-25T05:50:23+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "49be0296086850d0",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece",
+      "title": "Oil industry seeks removal of windfall tax on fuel exports",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T05:26:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4b13059d45444311",
+      "url": "https://www.thehindubusinessline.com/markets/global-investors-return-to-indian-financial-stocks-favour-banks-over-nbfcs-nuvama/article71855619.ece",
+      "title": "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T05:20:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "064d9aad00e443a0",
+      "url": "https://ircdocs.horse/",
+      "title": "IRC docs and links",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "ircdocs.horse via FedericoSchonborn",
+      "published_at": "2026-12-25T05:03:31+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "5e05ca823071a9fc",
+      "url": "https://dzfrias.dev/blog/asan-zig-0/",
+      "title": "Writing an ASan Runtime in Zig #0",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "dzfrias.dev via FedericoSchonborn",
+      "published_at": "2026-12-25T04:55:09+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -922,17 +1052,93 @@
       "paywall": "metered"
     },
     {
-      "id": "92c366383e30cea8",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-22T23:58:27+00:00",
+      "id": "70d3ba2b72707f48",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+      "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-25T04:30:21+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "7b863865d24db828",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-25T04:13:29+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e981e00021503cd8",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/natural-diamonds-witnessing-an-uptrend-after-slowdown-in-recent-years-says-igi/article71853147.ece",
+      "title": "Natural diamonds witnessing an uptrend after slowdown in recent years, says IGI",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-25T03:45:06+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "28d174d6a51b6881",
+      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "scheme-index.aartaka.me via FedericoSchonborn",
+      "published_at": "2026-12-25T03:20:52+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "9ad93b9723f2cd03",
+      "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
+      "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-25T01:47:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "0669a8d7b397b179",
+      "url": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
+      "title": "Wednesday links: limits and expectations",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-23T17:56:09+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "393a99de2f4e8e60",
+      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
+      "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-23T13:00:48+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
       ]
     },
     {
@@ -958,214 +1164,24 @@
       "topics": [
         "markets-india"
       ]
-    },
-    {
-      "id": "767af731729ed810",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
-      "title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "8286e7e8af76bd95",
-      "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T18:56:49+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "bfe3f9cfc4128772",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
-      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-24T18:44:27+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0669a8d7b397b179",
-      "url": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
-      "title": "Wednesday links: limits and expectations",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-23T17:56:09+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "c14854b42d99b382",
-      "url": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
-      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-24T18:23:13+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "67e4a061862d328f",
-      "url": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-      "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-24T18:17:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "016ea6a6b4b15b6d",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-24T18:10:53+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "1d89c65297e400df",
-      "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
-      "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T17:52:05+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "bb74e634b011d4b2",
-      "url": "https://abnormalreturns.com/2026/12/23/personal-finance-links-exercising-agency/",
-      "title": "Personal finance links: exercising agency",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-23T14:42:22+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "5622f7aba27ec444",
-      "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
-      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-24T16:41:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e758951e796af47c",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece",
-      "title": "RBI sells $23.8 billion net in spot forex market in October",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T16:35:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3a6bdfd9bcf8266d",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
-      "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T16:34:26+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "af35b5c602604b4e",
-      "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
-      "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-24T16:27:19+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "393a99de2f4e8e60",
-      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
-      "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-23T13:00:48+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "a38c0f5271e59745",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "title": "Tell HN: Merry Christmas",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "Bluestein",
-      "published_at": "2026-12-24T15:58:26+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "21528b87d7975e71",
-      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-      "title": "Happy Holidays to you and all of your folks",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "by freddyb",
-      "published_at": "2026-12-24T15:44:49+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
     }
   ],
   "long_reads": [
+    {
+      "id": "2c40e9e7b5e51d52",
+      "url": "https://freefincal.com/portfolio-audit-2026-the-annual-review-of-my-goal-based-investments/",
+      "title": "Portfolio Audit 2026: The annual review of my goal-based investments",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-25T00:30:20+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Last Updated on December 25, 2026 at 8:15 am",
+      "read_minutes": 5
+    },
     {
       "id": "596f56aa1ad51f98",
       "url": "https://latent.space/p/ainews-agent-oversight/",
@@ -1270,23 +1286,65 @@
       "opening_line": "Before we start: the lineup for The Pragmatic Engineer Summit is 95% complete.",
       "read_minutes": 27,
       "paywall": "metered"
-    },
-    {
-      "id": "3fbbf264c926e472",
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "source_id": "sebastian-raschka",
-      "source_name": "Ahead of AI",
-      "author": "Sebastian Raschka, PhD",
-      "published_at": "2026-12-19T12:51:30+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments.",
-      "read_minutes": 27
     }
   ],
   "books": [
+    {
+      "id": "92c49b4a92767675",
+      "url": "https://jankipul.com/banaras-lit-fest-book-awards.html",
+      "title": "बनारस लिट फ़ेस्ट बुक अवॉर्ड्स की लांग लिस्ट",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-25T04:20:45+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "कल बनारस लिट फ़ेस्ट की ओर से हिंदी और अंग्रेज़ी कथा, कथेतर साहित्य, कविता और अनुवाद के क्षेत्र में आठ श्रेणियों में लांग लिस्ट की घोषणा हो चुकी है। पूरी लिस्ट यहाँ पढ़ सकते हैं- मॉडरेटर",
+      "read_minutes": 3
+    },
+    {
+      "id": "3d6ffca656a22545",
+      "url": "https://samalochan.com/mariam/",
+      "title": "बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2026-12-25T02:42:34+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Home » बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
+      "read_minutes": 9
+    },
+    {
+      "id": "585df88cf165d7d8",
+      "url": "https://scroll.in/article/1097974/flavours-of-christmas-pudding-tweaked-for-india-celebrated-as-a-triumph-of-the-british-empire",
+      "title": "Flavours of Christmas pudding: Tweaked for India, celebrated as a triumph of the British empire",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-25T06:46:00+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Here is a glimpse into two sets of historic recipes for Christmas plum pudding, a dish synonymous with the holiday.",
+      "read_minutes": 11
+    },
+    {
+      "id": "d510bbbf731054d2",
+      "url": "https://scroll.in/article/1097978/gerrymandering-to-gen-z-six-things-that-defined-indian-politics-in-2026",
+      "title": "Gerrymandering to Gen Z: Six things that defined Indian politics in 2026",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-25T06:46:00+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Merry Christmas and welcome to The India Fix by Shoaib Daniyal, a newsletter on Indian politics.",
+      "read_minutes": 6
+    },
     {
       "id": "857a2aeb4d258420",
       "url": "https://jankipul.com/an-article-by-dipti-kushwah.html",
@@ -1302,46 +1360,18 @@
       "read_minutes": 23
     },
     {
-      "id": "a5ba649a13e88975",
-      "url": "https://scroll.in/article/1097965/the-problems-with-the-clat-law-exam-were-well-known-expert-panel-had-recommended-changes",
-      "title": "The problems with the CLAT law exam were well known. Expert panel had recommended changes",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
+      "id": "0925a8a8e02053c2",
+      "url": "https://kitaab.org/2026/12/25/between-the-lines-the-many-ways-women-claim-their-stories/",
+      "title": "Between the Lines: The Many Ways Women Claim Their Stories",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-24T20:07:00+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "India’s future lawyers went to the Supreme Court last week seeking redressal for a poorly drafted entrance exam to law universities.",
-      "read_minutes": 9
-    },
-    {
-      "id": "52cf2c8138da6d96",
-      "url": "https://scroll.in/article/1097959/tech-mahindra-global-india-book-prize-has-announced-its-inaugural-shortlist-of-six-books",
-      "title": "Tech Mahindra Global India Book Prize has announced its inaugural shortlist of six books",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-24T19:01:44+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Tech Mahindra and the Jaipur Literature Festival has announced the six books shortlisted for the inaugural Tech Mahindra Global India Book Prize.",
-      "read_minutes": 2
-    },
-    {
-      "id": "8199bee0790bea71",
-      "url": "https://jankipul.com/premchands-article-on-hindi-and-urdu.html",
-      "title": "प्रेमचंद का निबंध ‘हिन्दी, उर्दू और हिन्दोस्तानी’",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-23T06:32:16+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "राही मासूम रज़ा की जन्मशती के साल में उर्दू-हिन्दी को लेकर बहस छिड़ी हुई है। ऐसे में मुझे प्रेमचंद के निबंध का ध्यान आया जिसका शीर्षक है ‘हिन्दी, उर्दू और हिन्दोस्तानी’। पल्लव द्वारा संपादित तथा राजपाल एंड संज से हाल में प्रकाशित किताब ‘प्रेमचंद के श्रेष्ठ निबंध’ में यह लेख…",
-      "read_minutes": 7
+      "opening_line": "Published every Friday, Between the Lines is a weekly column by Namrata, where she explores the hidden architecture of literature.",
+      "read_minutes": 6
     },
     {
       "id": "91cdeeb808eb3706",
@@ -1397,20 +1427,6 @@
       "read_minutes": 8
     },
     {
-      "id": "5c727236823812b1",
-      "url": "https://samalochan.com/sabk-e-hindi/",
-      "title": "सब्क-ए-हिंदी : निशांत कौशिक",
-      "source_id": "samalochan",
-      "source_name": "Samalochan (Hindi)",
-      "author": "arun dev",
-      "published_at": "2026-12-21T02:52:01+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "इन दिनों मेरे हाथ में किताब ‘चहार अक्स’ है. यह किताब उन चार शायरों पर एकाग्र है जिन्हें फ़ारसी शायरी की सब्क-ए-हिंदी शैली का प्रतिनिधि माना जाता है.",
-      "read_minutes": 30
-    },
-    {
       "id": "ce9b9e5f4e886ad7",
       "url": "https://indianexpress.com/article/books-and-literature/snow-leopard-kulbhushansingh-suryawanshi-the-ghost-of-the-mountains-11019657/",
       "title": "Living with the Ghost of the Mountains: The fight to save the snow leopard",
@@ -1423,30 +1439,18 @@
       ]
     },
     {
-      "id": "d1c002b7a3e11e29",
-      "url": "https://indianexpress.com/article/books-and-literature/indian-express-best-books-2026-reading-list-interactive-bookshelf-11019364/",
-      "title": "Which books make your 2026 shelf? Browse the Express Books picks",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Aishwarya Khosla",
-      "published_at": "2026-12-24T08:19:38+00:00",
-      "topics": [
-        "books-publishing"
-      ]
-    },
-    {
-      "id": "a052ecdd51cd15a1",
-      "url": "https://www.hindustantimes.com/books/gabriela-ybarra-once-a-book-is-out-it-s-beyond-the-author-s-control-101798098489150.html",
-      "title": "Gabriela Ybarra: “Once a book is out, it’s beyond the author’s control”",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-24T07:48:08+00:00",
+      "id": "95bc6526f66acaa0",
+      "url": "https://thehooghlyreview.com/sadie-kaye-and-erica-bergsmeds/",
+      "title": "DROPPING THE MASK: The Art of Hiding in Plain Sight — Sadie Kaye and Erica Bergsmeds",
+      "source_id": "hooghly-review",
+      "source_name": "The Hooghly Review",
+      "author": "The Hooghly Review",
+      "published_at": "2026-12-21T17:03:35+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Your novel, The Dinner Guest, is autofiction. I’m curious about this self-categorisation of your literary work.",
-      "read_minutes": 7
+      "opening_line": "Swedish-born, London-based multi-hyphenate artist, fashion photographer, and film director Erica Bergsmeds ambushes raw emotion.",
+      "read_minutes": 9
     }
   ],
   "papers": [
@@ -1467,139 +1471,138 @@
       "preprint": true
     },
     {
-      "id": "50937f1a9120bf69",
-      "url": "https://arxiv.org/abs/2612.31735",
-      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+      "id": "18177487922e2b4c",
+      "url": "https://arxiv.org/abs/2612.39838",
+      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Ridlo Abelian",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam",
-        "speech-audio"
-      ],
-      "opening_line": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers…",
-      "preprint": true
-    },
-    {
-      "id": "863e5b2e17f4a2e7",
-      "url": "https://arxiv.org/abs/2612.37846",
-      "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Manasi Waghe, Mohammad Aamir Rayyan, Danish Chandargi, Raviraj Joshi",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Multilingual text generation requires both task fulfillment and compliance with the requested response language.",
-      "preprint": true
-    },
-    {
-      "id": "4e1eeb5255a1732b",
-      "url": "https://arxiv.org/abs/2612.37883",
-      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Amina Imam Abubakar, Falalu Ibrahim Lawan",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "author": "Tianqi Xia, Luyan Zhang",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Alignment of large language models (LLMs) depends on human preference data, yet almost none exists for African languages.",
+      "opening_line": "Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns.",
       "preprint": true
     },
     {
-      "id": "3ee076554d3437ae",
-      "url": "https://arxiv.org/abs/2612.38136",
-      "title": "Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering",
+      "id": "b67c4086ed718eef",
+      "url": "https://arxiv.org/abs/2612.39864",
+      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Vinh Q. Vo, Tin Ngo Trung, Anh Trac Duc Dinh, Tho T. Quan, Anh Duc Le",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Zero-shot cross-lingual extractive question answering (QA) transfers answer localization from English to a target language without target-language QA labels, yet alignment methods often trade target gains for source-language forgetting or answer-boundary ambiguity.",
-      "preprint": true
-    },
-    {
-      "id": "e8c2f49fbd5a7edf",
-      "url": "https://arxiv.org/abs/2612.38166",
-      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Yang Liu, Yifeng Fan, Li Wan, Yiteng Huang, Florian Pinel, Yong Xu, Jinxi Guo, Surya Appini, Ankur Bansal, Yangyang Shi, Saurabh Adya, Ming Sun, Florian Metze, Ahmed Aly",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "author": "Jiaqi Xu, Xianghe Liu, Sun Tao, Siqi Wang",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts.",
+      "opening_line": "When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category?",
       "preprint": true
     },
     {
-      "id": "41d9b6fb5a1b3807",
-      "url": "https://arxiv.org/abs/2612.38423",
-      "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+      "id": "1653a264184285ea",
+      "url": "https://arxiv.org/abs/2612.39947",
+      "title": "Domain Robust, Fast, And Compact Neural Language Models",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Sudalai Rajkumar, Sairaam Varadarajan",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content.",
-      "preprint": true
-    },
-    {
-      "id": "b3e62a8ef6e7c8cc",
-      "url": "https://arxiv.org/abs/2612.38538",
-      "title": "Who Spoke When, Over the Phone",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Tatiana Khaidukova, Husein Zolkepli",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "author": "Alexander Gerstenberger, Kazuki Irie, Pavel Golik, Eugen Beck, Hermann Ney",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "End-to-end models that write speaker turns as text lead open benchmarks on meetings and podcasts, but are untested on telephone calls.",
+      "opening_line": "Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task.",
       "preprint": true
     },
     {
-      "id": "efcd25352aac2129",
-      "url": "https://arxiv.org/abs/2612.38649",
-      "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "id": "49b296aa18a761e3",
+      "url": "https://arxiv.org/abs/2612.40210",
+      "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Yuezhang Peng, Hao-Xiang Xu, Yuxin Liu, Yunchong Xiao, Jiajun He, Wupeng Wang, Peixin Chen, Zhifu Gao, Xie Chen, Xiangang Li",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "author": "Mirae Kim, Seonghun Jeong, Youngjun Kwak, Youngjun Jo, Hyunchul Ahn, Seulgi Choi, Daehee Han, Hyunkyu Kim, Mansik Kim, Subin Kim, Yejin Lee, Yunseung Lee, Juyoung Oh, Jongseok Park, Junoh Park, Hyunse",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Large language models have advanced automatic speech recognition (ASR), improving multilingual and dialectal recognition and contextual understanding.",
+      "opening_line": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services.",
       "preprint": true
     },
     {
-      "id": "eaca10aeb86f1f1e",
-      "url": "https://arxiv.org/abs/2612.38785",
-      "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+      "id": "561a0c2b7ff6e2fb",
+      "url": "https://arxiv.org/abs/2612.40426",
+      "title": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Ziyad Fahoum, Ameen Ali, Lior Wolf, Mahmood Sharif",
-      "published_at": "2026-12-24T05:00:00+00:00",
+      "author": "Hafiz Arslan Ramzan, Sadia Ramzan, Tehmina Kalsum, Dekhkonov Burkhon",
+      "published_at": "2026-12-25T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning.",
+      "opening_line": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions.",
+      "preprint": true
+    },
+    {
+      "id": "8f1e083942af1fa6",
+      "url": "https://arxiv.org/abs/2612.40484",
+      "title": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Jeremy H. M. Wong, Nancy F. Chen",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "In datasets for subjective tasks, disagreement between annotators is often accommodated by recording annotations from multiple annotators for each datapoint.",
+      "preprint": true
+    },
+    {
+      "id": "c16d9080889015b1",
+      "url": "https://arxiv.org/abs/2612.40516",
+      "title": "Zero-Shot Pronunciation Assessment Using Pre-trained Spoken Language Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Pei Chin Tsai, Liang-Hsuan Tseng, Hung-yi Lee",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Pronunciation assessment is essential for second language learning, yet it remains unclear whether spoken language models (SLMs) can provide useful training-free signals for this task.",
+      "preprint": true
+    },
+    {
+      "id": "e0c7bd94309226bb",
+      "url": "https://arxiv.org/abs/2612.40543",
+      "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Mengze Hong, Brian Li, Hongyu Shan, Ethan Liu, Liang Zhu, Aaron Zecheng Qiu, Minlong Peng, Xianjie Wu, Chengzhi Wang, Zhanghao Hu, Jiawei Zhou, Robin Zhou, Jessica Zhang, Yuansong Wang, Tao Huang, Yul",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Human interaction is inherently streaming and always-on, yet most strong omnimodal models remain turn-based, and single-sequence streaming protocols interleave observations with reply tokens in ways that disrupt generation and shift the base output distribution.",
+      "preprint": true
+    },
+    {
+      "id": "8af5c904beadfbb4",
+      "url": "https://arxiv.org/abs/2612.40574",
+      "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Hyeonwoo Jung, Hyunwook Yoon, Sanghee Park, Jinbae Im, Geewook Kim",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval.",
       "preprint": true
     }
   ],
