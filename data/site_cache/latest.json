@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-25T18:55:04+00:00",
+  "generated_at": "2026-12-26T06:29:45+00:00",
   "following": [
+    {
+      "id": "ebc400c040016ae2",
+      "url": "https://behindthefeature.substack.com/p/for-decades-women-had-learned-to",
+      "title": "For decades, women had learned to live with mediocre period products. Plush gave them a reason not to.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-26T03:30:30+00:00",
+      "topics": [],
+      "opening_line": "From the way it feels to the way it looks, Plush rethought every little detail of period care.",
+      "read_minutes": 12,
+      "paywall": "metered"
+    },
     {
       "id": "e53df5013d0bf508",
       "url": "https://kavyamanohar.com/post/personal-bests/",
@@ -780,6 +793,20 @@
   ],
   "new": [
     {
+      "id": "421042f0916d81e4",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
       "id": "249103414a4ff87b",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "title": "Pelican brass band Christmas carols",
@@ -859,18 +886,121 @@
       "paywall": "metered"
     },
     {
-      "id": "4cbfdd8eeca26412",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-24T22:58:15+00:00",
+      "id": "ea84df22535a6b04",
+      "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+      "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-26T06:05:10+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "44307ffbc27d30ed",
+      "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+      "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-26T05:51:55+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5ce6ff4c23eed7b9",
+      "url": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+      "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-26T05:19:46+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "44dd788b2a5a4e03",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-26T04:52:06+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ce4bb7d0c8c3b820",
+      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "title": "Handwritten Digit Recognition",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "code.jsoftware.com via veqq",
+      "published_at": "2026-12-26T04:51:38+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
+    },
+    {
+      "id": "30ebe92e9ad166bc",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "sciencedirect.com via veqq",
+      "published_at": "2026-12-26T04:50:51+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "1f702447bc5ab4c1",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Freenet 1.0",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "freenet.org via justinpombrio",
+      "published_at": "2026-12-26T04:30:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "7f26c622f2177fe4",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-26T04:20:11+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "bb97354b15a3ef85",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "title": "EM stocks, currencies gain as US-China trade truce extended",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-26T03:08:11+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "ba2d3bff828431ff",
@@ -909,32 +1039,6 @@
       ]
     },
     {
-      "id": "35c4a8d5fb29a30d",
-      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
-      "title": "Dev Mystery Hunt",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "youtube.com by janiczek",
-      "published_at": "2026-12-25T18:02:55+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "396394827588a7ad",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "title": "What makes a Quantum Programming Language?",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "abhamra.com by aphaelion",
-      "published_at": "2026-12-25T17:32:22+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
       "id": "cb3d03960d119943",
       "url": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
       "title": "Longform links: meaningful social interaction",
@@ -944,6 +1048,19 @@
       "published_at": "2026-12-24T14:58:54+00:00",
       "topics": [
         "markets-us"
+      ]
+    },
+    {
+      "id": "29673932c8370e3a",
+      "url": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
+      "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-24T14:30:40+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
       ]
     },
     {
@@ -986,67 +1103,16 @@
       "paywall": "metered"
     },
     {
-      "id": "29673932c8370e3a",
-      "url": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
-      "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-24T14:30:40+00:00",
+      "id": "15c2ae4805640743",
+      "url": "https://filtercoffee.substack.com/p/abu-dhabis-billion-dollar-bet-on",
+      "title": "Abu Dhabi’s billion-dollar bet on India ⛽",
+      "source_id": "filter-coffee",
+      "source_name": "Filter Coffee",
+      "author": "Filter Coffee ☕️",
+      "published_at": "2026-12-24T02:30:53+00:00",
       "topics": [
-        "markets-us",
+        "markets-india",
         "personal-finance"
-      ]
-    },
-    {
-      "id": "38f5c1382257659e",
-      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
-      "title": "What are you doing this weekend?",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "by caius",
-      "published_at": "2026-12-25T16:41:37+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "c1c85a4788ae92dc",
-      "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
-      "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T16:09:02+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8f393afdb61ce38b",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
-      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T15:45:13+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "240e9db9c79e2211",
-      "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
-      "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-25T15:33:47+00:00",
-      "topics": [
-        "markets-india"
       ],
       "paywall": "metered"
     },
@@ -1114,62 +1180,38 @@
         "open-source",
         "ai-ml"
       ]
-    },
+    }
+  ],
+  "long_reads": [
     {
-      "id": "c98b06a8815b28fb",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "kyzo",
-      "published_at": "2026-12-25T12:45:18+00:00",
+      "id": "cd7e939efe951b0f",
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "title": "2026 Year in Review",
+      "source_id": "eugene-yan",
+      "source_name": "Eugene Yan",
+      "author": "Eugene Yan",
+      "published_at": "2026-12-26T00:00:00+00:00",
       "topics": [
-        "open-source",
         "ai-ml"
-      ]
+      ],
+      "opening_line": "After six years of calm, 2026 brought more change than all of them combined.",
+      "read_minutes": 4
     },
     {
-      "id": "15c2ae4805640743",
-      "url": "https://filtercoffee.substack.com/p/abu-dhabis-billion-dollar-bet-on",
-      "title": "Abu Dhabi’s billion-dollar bet on India ⛽",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-24T02:30:53+00:00",
+      "id": "851aeda3cd4dd40c",
+      "url": "https://freefincal.com/thirty-crores-in-thirty-days-lessons-in-managing-wealth-from-arunachalam/",
+      "title": "Thirty Crores in Thirty Days: Lessons in Managing Wealth from Arunachalam",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-26T00:30:26+00:00",
       "topics": [
         "markets-india",
         "personal-finance"
       ],
-      "paywall": "metered"
+      "opening_line": "Everyone talks about becoming wealthy. But how many stop to think about what happens after they become wealthy?",
+      "read_minutes": 13
     },
-    {
-      "id": "c46831311daecfd8",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-25T08:43:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8e5c0973ff179741",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
-      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-25T08:38:23+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    }
-  ],
-  "long_reads": [
     {
       "id": "2c40e9e7b5e51d52",
       "url": "https://freefincal.com/portfolio-audit-2026-the-annual-review-of-my-goal-based-investments/",
@@ -1259,36 +1301,6 @@
       "opening_line": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open.",
       "read_minutes": 49,
       "paywall": "metered"
-    },
-    {
-      "id": "9f2a066b480177be",
-      "url": "https://freefincal.com/15-years-one-spreadsheet-and-a-wealth-building-lesson/",
-      "title": "15 Years, One Spreadsheet, and a Wealth-Building Lesson",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-23T00:30:30+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "I have tracked the amount invested in my goal portfolio for over 15 years.",
-      "read_minutes": 6
-    },
-    {
-      "id": "7e60241a8b0de5f7",
-      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
-      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published_at": "2026-12-22T15:35:03+00:00",
-      "topics": [
-        "python-devtools"
-      ],
-      "opening_line": "Before we start: the lineup for The Pragmatic Engineer Summit is 95% complete.",
-      "read_minutes": 27,
-      "paywall": "metered"
     }
   ],
   "books": [
@@ -1305,6 +1317,34 @@
       ],
       "opening_line": "आज पढ़िए शंकरानंद की पाँच कविताएँ। इन कविताओं में विनम्रतापूर्वक सत्ता से सवाल भी है और मन के भीतर स्मृतियों में विचरण भी। प्रस्तुत है- अनुरंजनी",
       "read_minutes": 3
+    },
+    {
+      "id": "2c8bebf39dd3559e",
+      "url": "https://scroll.in/article/1097768/harsh-mander-the-indians-who-dedicated-their-lives-to-healing-their-country",
+      "title": "Harsh Mander: The Indians who dedicated their lives to healing their country",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-26T06:28:20+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In the cynical times that we are living in, we may despair about the possibilities of kindness, selfless service, sacrifice and care.",
+      "read_minutes": 10
+    },
+    {
+      "id": "11a026b8c2a32a05",
+      "url": "https://scroll.in/article/1097955/malayali-writer-k-saraswathi-ammas-diary-notes-are-a-vital-gateway-into-the-life-of-a-gifted-genius",
+      "title": "Malayali writer K Saraswathi Amma’s diary notes are a vital gateway into the life of a gifted genius",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-26T06:28:20+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "This year, 1974, ends today. The peculiarity of this year is that it made me the only surviving member of my family.”",
+      "read_minutes": 18
     },
     {
       "id": "92c49b4a92767675",
@@ -1333,34 +1373,6 @@
       ],
       "opening_line": "Home » बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
       "read_minutes": 9
-    },
-    {
-      "id": "997c287ffe0ec2fa",
-      "url": "https://scroll.in/article/1097985/2027-banaras-lit-fest-book-awards-announces-longlists-across-eight-categories-in-english-and-hindi",
-      "title": "2027 Banaras Lit Fest Book Awards announces longlists across eight categories in English and Hindi",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-25T18:53:18+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "The Banaras Lit Fest Book Awards announced the longlists across eight categories in English and Hindi for its 2027 edition.",
-      "read_minutes": 3
-    },
-    {
-      "id": "585df88cf165d7d8",
-      "url": "https://scroll.in/article/1097974/flavours-of-christmas-pudding-tweaked-for-india-celebrated-as-a-triumph-of-the-british-empire",
-      "title": "Flavours of Christmas pudding: Tweaked for India, celebrated as a triumph of the British empire",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-25T06:46:00+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Here is a glimpse into two sets of historic recipes for Christmas plum pudding, a dish synonymous with the holiday.",
-      "read_minutes": 11
     },
     {
       "id": "86fba6522e69ffa7",
@@ -1609,5 +1621,7 @@
     }
   ],
   "source_count": 87,
-  "failing_sources": []
+  "failing_sources": [
+    "vinod-ganesan"
+  ]
 }
