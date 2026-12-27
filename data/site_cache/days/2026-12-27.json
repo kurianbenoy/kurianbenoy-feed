@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T06:19:41+00:00",
+  "generated_at": "2026-12-27T18:11:29+00:00",
   "following": [
+    {
+      "id": "309ffe42e815b84c",
+      "url": "https://www.s-anand.net/blog/ai-proofing-tds-in-2026/",
+      "title": "AI-proofing TDS in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-27T09:54:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "My Tools in Data Science course at IITM aims to teach even when students can use AI and collaborate.",
+      "read_minutes": 3
+    },
+    {
+      "id": "634bead91b887dda",
+      "url": "https://www.s-anand.net/blog/things-i-learned-27-dec-2026/",
+      "title": "Things I Learned - 27 Dec 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I said “practically every conference room TV can be controlled in a similar fashion” after a demonstration of wireless Android TV control.",
+      "read_minutes": 4
+    },
     {
       "id": "ebc400c040016ae2",
       "url": "https://behindthefeature.substack.com/p/for-decades-women-had-learned-to",
@@ -47,6 +77,21 @@
       "read_minutes": 2
     },
     {
+      "id": "c31f7a496a599d9d",
+      "url": "https://www.s-anand.net/blog/the-agent-could-do-the-homework-493-students-still-got-zero/",
+      "title": "The Agent Could Do the Homework. 493 Students Still Got Zero.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I conducted a session on Mon, 21 Dec 2026 at TDS Course Ideation — Open Design Meeting, Sep 2026 - Remote.",
+      "read_minutes": 2
+    },
+    {
       "id": "dfec5daab067c314",
       "url": "https://www.s-anand.net/blog/technologies-of-social-distance/",
       "title": "Technologies of Social Distance",
@@ -87,21 +132,6 @@
         "python-devtools"
       ],
       "opening_line": "I started using Antigravity CLI because:",
-      "read_minutes": 1
-    },
-    {
-      "id": "228e8fdd4cc936eb",
-      "url": "https://www.s-anand.net/blog/things-i-learned-20-dec-2026/",
-      "title": "Things I Learned - 20 Dec 2026",
-      "source_id": "s-anand",
-      "source_name": "S Anand",
-      "author": "S Anand",
-      "published_at": "2026-12-20T00:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools"
-      ],
-      "opening_line": "I said “They were outside Hiroshima and Nagasaki” when asked about survivors of the atomic bombings.",
       "read_minutes": 1
     },
     {
@@ -793,6 +823,72 @@
   ],
   "new": [
     {
+      "id": "58cf9baac8631fed",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Publishing Git repos with a static site generator",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "0a8fe079a7b55dc6",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "447b87e5e785ae3e",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "d56660b5203e79bb",
+      "url": "https://abnormalreturns.com/2026/12/27/sunday-links-the-knowledge-base-of-ai/",
+      "title": "Sunday links: the knowledge base of AI",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-27T15:57:49+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "84fac96493462cbc",
+      "url": "https://abnormalreturns.com/2026/12/27/top-clicks-this-week-on-abnormal-returns-884/",
+      "title": "Top clicks this week on Abnormal Returns",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-27T12:42:10+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
       "id": "a83ae725ca47c875",
       "url": "https://marketbites.substack.com/p/2026-was-the-year-of-analogue",
       "title": "2026 was the ‘Year of Analogue’",
@@ -806,18 +902,82 @@
       "paywall": "metered"
     },
     {
-      "id": "421042f0916d81e4",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-26T05:10:47+00:00",
+      "id": "8dea521fff24edcb",
+      "url": "https://blog.python.org/2026/12/spe-refresh/",
+      "title": "Modernising speed.python.org",
+      "source_id": "python-insider",
+      "source_name": "Python Insider",
+      "author": "Stan Ulbrych",
+      "published_at": "2026-12-27T00:00:00+00:00",
       "topics": [
-        "ai-ml",
         "python-devtools",
         "open-source"
       ]
+    },
+    {
+      "id": "b345ae8afff4c4ef",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "fractalfir.github.io via 355E3B",
+      "published_at": "2026-12-27T18:09:04+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "99a39c7363a86290",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "title": "Spooky False Sharing at a Distance",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "orlp.net via fanf",
+      "published_at": "2026-12-27T17:05:54+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "825b05f28705016a",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "chunkofcoal.com by matthewkim",
+      "published_at": "2026-12-27T16:49:14+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "b246eba1fd1b3530",
+      "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
+      "title": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T15:52:09+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "106fd16b716d0f23",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+      "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T15:26:17+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "b9b8aff8bdd72202",
@@ -832,162 +992,95 @@
       ]
     },
     {
-      "id": "249103414a4ff87b",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "title": "Pelican brass band Christmas carols",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-25T15:45:33+00:00",
+      "id": "f3bd55fb8f0f482d",
+      "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+      "title": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T14:34:02+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
-      "id": "4bb83deed9165c19",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-25T11:31:54+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "128ce7051ae5ebe4",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-      "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "id": "4fd1f81e18a3eb91",
+      "url": "https://www.thehindubusinessline.com/markets/sme-migrations-to-mainboard-remain-subdued-in-2026/article71861846.ece",
+      "title": "SME migrations to mainboard remain subdued in 2026",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-27T06:11:10+00:00",
+      "published_at": "2026-12-27T13:19:13+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "3185ec086f8b025b",
-      "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-      "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
+      "id": "8b1be7b2d7f9bf82",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
+      "title": "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2026-12-27T06:01:51+00:00",
+      "published_at": "2026-12-27T12:38:57+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "38ccd56df4856481",
-      "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
-      "title": "Oil prices, foreign investors' trading activity may drive markets this week",
+      "id": "80b2877749c94d5b",
+      "url": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece",
+      "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-27T09:20:42+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "eff8738410548677",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "DeepLogin",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "22117e690b68e0cb",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+      "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T08:46:22+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "79e2e8997447c5c6",
+      "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
+      "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
       "source_id": "bs-markets",
       "source_name": "Business Standard: markets",
       "author": null,
-      "published_at": "2026-12-27T05:39:15+00:00",
+      "published_at": "2026-12-27T06:37:40+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "3d04cb97ae99a094",
-      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
-      "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-27T05:13:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "1598ada0f0030c91",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
-      "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-27T05:01:47+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6b00a15666cafaaa",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-27T04:30:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "058ad10600317450",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-      "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-27T04:20:35+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4e061c96933db0e2",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-      "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-27T04:12:20+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6342f4a440db9008",
-      "url": "https://sic.pm/about/purpose/",
-      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "sic.pm via aka_dude",
-      "published_at": "2026-12-27T01:47:06+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "ebd612da407ab563",
-      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-      "title": "News/Merry Christmas 2026! NEVER SEEN",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "hiddenpalace.org via FedericoSchonborn",
-      "published_at": "2026-12-27T01:05:41+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
     },
     {
       "id": "9d53c16cd5f293a2",
@@ -1028,6 +1121,45 @@
       "paywall": "metered"
     },
     {
+      "id": "38ccd56df4856481",
+      "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
+      "title": "Oil prices, foreign investors' trading activity may drive markets this week",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-27T05:39:15+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6b00a15666cafaaa",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T04:30:00+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "058ad10600317450",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+      "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T04:20:35+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "497bede6a84e1253",
       "url": "https://lwn.net/Articles/1116495/",
       "title": "Security updates for Friday",
@@ -1039,84 +1171,6 @@
         "open-source"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "da642c60597fed6a",
-      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
-      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "cs.cmu.edu via calvin",
-      "published_at": "2026-12-26T22:02:16+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "c875e43aaf68919b",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/investing-in-us-stocks-which-platform-works-the-best-for-you/article71847832.ece",
-      "title": "Investing in US stocks: Which platform works the best for you",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-26T16:29:26+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "773593d6ec5bbbf9",
-      "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-tata-steel-bharat-petroleum-corporation-limited-bpcl-jaiprakash-power-ventures-limited-jpvl-equitas-small-finance-bank-sfb-what-is-the-outlook-where-are-these-stocks-headed/article71855663.ece",
-      "title": "Tech Query: Tata Steel, Bharat Petroleum Corporation Limited (BPCL), Jaiprakash Power Ventures Limited (JPVL), Equitas Small Finance Bank (SFB) - What is the outlook? Where are these stocks headed?",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-26T16:28:47+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "45cdc552181d9f31",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "ksec",
-      "published_at": "2026-12-26T16:19:19+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "e81b43a442df600c",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "title": "Everyone is building something and no one is using anything",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "thelamer",
-      "published_at": "2026-12-26T15:10:46+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "abf7fd7c871abb0c",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "JohnHammersley",
-      "published_at": "2026-12-26T14:51:39+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
     },
     {
       "id": "ba2d3bff828431ff",
@@ -1143,40 +1197,16 @@
       ]
     },
     {
-      "id": "ba646dfe0bb04b2e",
-      "url": "https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise/",
-      "title": "Thursday links: depleting human expertise",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-24T18:36:37+00:00",
+      "id": "45cdc552181d9f31",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "ksec",
+      "published_at": "2026-12-26T16:19:19+00:00",
       "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "cb3d03960d119943",
-      "url": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
-      "title": "Longform links: meaningful social interaction",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-24T14:58:54+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "29673932c8370e3a",
-      "url": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
-      "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-24T14:30:40+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
+        "open-source",
+        "ai-ml"
       ]
     }
   ],
@@ -1256,79 +1286,88 @@
       "read_minutes": 5
     },
     {
-      "id": "596f56aa1ad51f98",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "swyx .ai",
-      "published_at": "2026-12-24T08:09:05+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage).",
-      "read_minutes": 54,
-      "paywall": "metered"
-    },
-    {
-      "id": "11948973777a4f3b",
-      "url": "https://latent.space/p/openai-agentic-modes/",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "Richard MacManus",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive, and the global spread of dots (its personal agents).",
-      "read_minutes": 7,
-      "paywall": "metered"
-    },
-    {
-      "id": "b153d72044275f4c",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
-      "title": "The Pragmatic Engineer in 2026",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published_at": "2026-12-23T13:02:41+00:00",
+      "id": "efa84162b7145810",
+      "url": "https://realpython.com/mcp-vs-api/",
+      "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+      "source_id": "real-python",
+      "source_name": "Real Python",
+      "author": null,
+      "published_at": "2026-12-27T14:00:00+00:00",
       "topics": [
         "python-devtools"
       ],
-      "opening_line": "It’s hard to believe that 2026 is soon to be consigned to the history books – what a year it’s been!",
-      "read_minutes": 15,
-      "paywall": "metered"
+      "opening_line": "Anthropic open-sourced the Model Context Protocol (MCP) in November 2024 to fix a scaling problem: every new tool a model reached for needed its own integration, built on direct API calls.",
+      "read_minutes": 4
+    },
+    {
+      "id": "23cfe66e4c3f6913",
+      "url": "https://realpython.com/python-gui-with-wxpython/",
+      "title": "How to Build a Python GUI Application With wxPython",
+      "source_id": "real-python",
+      "source_name": "Real Python",
+      "author": null,
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "There are many graphical user interface (GUI) toolkits that you can use with the Python programming language.",
+      "read_minutes": 3
+    },
+    {
+      "id": "c2e4512bdb3d5a75",
+      "url": "https://realpython.com/pandas-plot-python/",
+      "title": "Plot With pandas: Python Data Visualization for Beginners",
+      "source_id": "real-python",
+      "source_name": "Real Python",
+      "author": null,
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "Whether you’re just getting to know a dataset or preparing to publish your findings, visualization is an essential tool.",
+      "read_minutes": 3
     }
   ],
   "books": [
     {
-      "id": "869f82057c6cabf0",
-      "url": "https://scroll.in/article/1098007/ramachandra-guha-will-chhattisgarhs-jal-jangal-and-zameen-be-handed-over-to-crony-capitalists",
-      "title": "Ramachandra Guha: Will Chhattisgarh’s jal, jangal and zameen be handed over to crony capitalists?",
+      "id": "4af98d6457789aca",
+      "url": "https://scroll.in/article/1097970/dear-publishers-and-literary-agents-an-open-letter-from-765-writers-about-ethical-boundaries",
+      "title": "‘Dear publishers and literary agents’: An open letter from 765 writers about ethical boundaries Scroll",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-27T06:18:31+00:00",
+      "published_at": "2026-12-27T18:09:37+00:00",
       "topics": [
         "books-publishing"
-      ],
-      "opening_line": "In June 2006, I went on a field trip to the Bastar region of Chhattisgarh state as part of a team of independent citizens who wished to study at first hand the bloody civil conflict in the state.",
-      "read_minutes": 7
+      ]
     },
     {
-      "id": "f835a0d24d4884eb",
-      "url": "https://scroll.in/article/1097909/code-switching-and-translation-challenges-how-multilingualism-makes-fanfiction-more-fun",
-      "title": "Code-switching and translation challenges: How multilingualism makes fanfiction more fun",
+      "id": "02b66a5d7f778910",
+      "url": "https://scroll.in/article/1097017/why-saikat-majumdar-recommends-out-a-landmark-anthology-of-short-fiction-about-queer-lives",
+      "title": "Why Saikat Majumdar recommends ‘Out!’, a landmark anthology of short fiction about queer lives",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-27T06:18:31+00:00",
+      "published_at": "2026-12-27T18:09:37+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Over the past few months, I’ve been reading a lot of Heated Rivalry fanfiction.",
-      "read_minutes": 7
+      "opening_line": "How does an imaginative writer write literary history? I emphasise the phrase imaginative writer not to privilege any particular form of writing – fiction, poetry, essays, plays, films – but rather to indicate such a historian’s own integral place in the history they may write.",
+      "read_minutes": 8
+    },
+    {
+      "id": "744cb3f92547e861",
+      "url": "https://kitaab.org/2026/12/27/short-story-dings-by-alexander-clevewood-ng/",
+      "title": "Short Story: Dings by Alexander Clevewood Ng",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-27T06:37:34+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In this short story, Alexander Clevewood Ng discusses classism and Western interference in local pro-democratic advocacy in Hong Kong.",
+      "read_minutes": 14
     },
     {
       "id": "168f109ec506a2a9",
@@ -1387,19 +1426,6 @@
       "read_minutes": 10
     },
     {
-      "id": "86fba6522e69ffa7",
-      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
-      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
-      "author": null,
-      "published_at": "2026-12-25T05:42:19+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "paywall": "metered"
-    },
-    {
       "id": "91cdeeb808eb3706",
       "url": "https://samalochan.com/muhalle-ka-aakhiri-hindu-ghar/",
       "title": "मुहल्ले का आखिरी हिन्दू घर : वसीम अहमद अलीमी",
@@ -1414,18 +1440,29 @@
       "read_minutes": 12
     },
     {
-      "id": "0925a8a8e02053c2",
-      "url": "https://kitaab.org/2026/12/25/between-the-lines-the-many-ways-women-claim-their-stories/",
-      "title": "Between the Lines: The Many Ways Women Claim Their Stories",
-      "source_id": "kitaab",
-      "source_name": "Kitaab",
-      "author": "Editor_Kitaab",
-      "published_at": "2026-12-24T20:07:00+00:00",
+      "id": "780b2b7dfa9d0330",
+      "url": "https://indianexpress.com/article/books-and-literature/the-boy-who-lived-and-the-row-that-wont-die-can-you-love-harry-potter-and-not-j-k-rowling-11022959/",
+      "title": "The Boy Who Lived and the row that won’t die: Can you love Harry Potter but not J K Rowling",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2026-12-27T12:47:24+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "86fba6522e69ffa7",
+      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
+      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-25T05:42:19+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Published every Friday, Between the Lines is a weekly column by Namrata, where she explores the hidden architecture of literature.",
-      "read_minutes": 6
+      "paywall": "metered"
     },
     {
       "id": "8f1e3c08de913107",
@@ -1451,20 +1488,6 @@
         "books-publishing"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "95bc6526f66acaa0",
-      "url": "https://thehooghlyreview.com/sadie-kaye-and-erica-bergsmeds/",
-      "title": "DROPPING THE MASK: The Art of Hiding in Plain Sight — Sadie Kaye and Erica Bergsmeds",
-      "source_id": "hooghly-review",
-      "source_name": "The Hooghly Review",
-      "author": "The Hooghly Review",
-      "published_at": "2026-12-21T17:03:35+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Swedish-born, London-based multi-hyphenate artist, fashion photographer, and film director Erica Bergsmeds ambushes raw emotion.",
-      "read_minutes": 9
     }
   ],
   "papers": [
