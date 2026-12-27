@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T17:49:04+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:19:41+00:00",
   "following": [
     {
       "id": "ebc400c040016ae2",
@@ -793,6 +793,19 @@
   ],
   "new": [
     {
+      "id": "a83ae725ca47c875",
+      "url": "https://marketbites.substack.com/p/2026-was-the-year-of-analogue",
+      "title": "2026 was the ‘Year of Analogue’",
+      "source_id": "market-bites",
+      "source_name": "Market Bites (Filter Coffee)",
+      "author": "Filter Coffee ☕️",
+      "published_at": "2026-12-27T03:30:42+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "421042f0916d81e4",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -847,6 +860,136 @@
       ]
     },
     {
+      "id": "128ce7051ae5ebe4",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+      "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-27T06:11:10+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3185ec086f8b025b",
+      "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
+      "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T06:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "38ccd56df4856481",
+      "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
+      "title": "Oil prices, foreign investors' trading activity may drive markets this week",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-27T05:39:15+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3d04cb97ae99a094",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
+      "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T05:13:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1598ada0f0030c91",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
+      "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-27T05:01:47+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6b00a15666cafaaa",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T04:30:00+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "058ad10600317450",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+      "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T04:20:35+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4e061c96933db0e2",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+      "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-27T04:12:20+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "6342f4a440db9008",
+      "url": "https://sic.pm/about/purpose/",
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "sic.pm via aka_dude",
+      "published_at": "2026-12-27T01:47:06+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "ebd612da407ab563",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "hiddenpalace.org via FedericoSchonborn",
+      "published_at": "2026-12-27T01:05:41+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
       "id": "9d53c16cd5f293a2",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -885,13 +1028,26 @@
       "paywall": "metered"
     },
     {
-      "id": "93bd122e16a5957f",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "id": "497bede6a84e1253",
+      "url": "https://lwn.net/Articles/1116495/",
+      "title": "Security updates for Friday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-25T14:24:02+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "da642c60597fed6a",
+      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "ralfj.de via robot_rover",
-      "published_at": "2026-12-26T16:40:00+00:00",
+      "author": "cs.cmu.edu via calvin",
+      "published_at": "2026-12-26T22:02:16+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -924,55 +1080,16 @@
       "paywall": "metered"
     },
     {
-      "id": "e6763b73b6f1be54",
-      "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-slip-before-a-rally/article71855964.ece",
-      "title": "Index Outlook: Slip before a rally",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-26T16:28:29+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a97a9d727e8066fe",
-      "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
-      "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-26T16:21:29+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "497bede6a84e1253",
-      "url": "https://lwn.net/Articles/1116495/",
-      "title": "Security updates for Friday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-25T14:24:02+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "83e34cfa249d2c6d",
-      "url": "https://moonotype.jross.dev/",
-      "title": "Moonotype, a font that runs Lua",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "moonotype.jross.dev via hongminhee",
-      "published_at": "2026-12-26T15:50:37+00:00",
+      "id": "45cdc552181d9f31",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "ksec",
+      "published_at": "2026-12-26T16:19:19+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
     },
     {
@@ -989,82 +1106,17 @@
       ]
     },
     {
-      "id": "4166e72dd96ffbbc",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "title": "Glibc cbrt is not monotonic",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "nick-black.com via fanf",
-      "published_at": "2026-12-26T15:02:29+00:00",
+      "id": "abf7fd7c871abb0c",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "JohnHammersley",
+      "published_at": "2026-12-26T14:51:39+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
-    },
-    {
-      "id": "0b420ce90bf183ed",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
-      "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-26T14:02:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "365d8566542607af",
-      "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
-      "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-26T13:58:50+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2b3ccc2603426217",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
-      "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-26T12:26:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a7d41c92f2b6661e",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
-      "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-26T10:00:42+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "dbf9c40c6f4ea047",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
-      "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-26T09:37:44+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     },
     {
       "id": "ba2d3bff828431ff",
@@ -1126,59 +1178,6 @@
         "markets-us",
         "personal-finance"
       ]
-    },
-    {
-      "id": "15c2ae4805640743",
-      "url": "https://filtercoffee.substack.com/p/abu-dhabis-billion-dollar-bet-on",
-      "title": "Abu Dhabi’s billion-dollar bet on India ⛽",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-24T02:30:53+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e7303f4598385f62",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "title": "End of an Era",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "czottmann",
-      "published_at": "2026-12-25T21:29:57+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "d71b1494e47c5cb5",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "floweronthehill",
-      "published_at": "2026-12-25T19:53:20+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "8df64f3e5b9a51df",
-      "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
-      "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-25T16:53:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
@@ -1195,6 +1194,36 @@
       ],
       "opening_line": "After six years of calm, 2026 brought more change than all of them combined.",
       "read_minutes": 4
+    },
+    {
+      "id": "22d90b28d632c078",
+      "url": "https://freefincal.com/implementing-an-income-ladder-in-retirement/",
+      "title": "Implementing an Income ladder in Retirement",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-27T00:30:04+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "We discuss the role of income laddering (also known as annuity laddering) in retirement planning and how to implement it effectively.",
+      "read_minutes": 4
+    },
+    {
+      "id": "dc08eefd188398fa",
+      "url": "https://latent.space/p/goodfire-2/",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "Latent.Space",
+      "published_at": "2026-12-26T23:44:20+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
+      "read_minutes": 3,
+      "paywall": "metered"
     },
     {
       "id": "851aeda3cd4dd40c",
@@ -1242,21 +1271,6 @@
       "paywall": "metered"
     },
     {
-      "id": "e75fef04c0d27e9c",
-      "url": "https://freefincal.com/my-stock-portfolio-analysis-dec-2026/",
-      "title": "My Stock Portfolio Analysis: Dec 2026",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-24T00:30:56+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "This article compares my stock portfolio with an equivalent investment in a Nifty index fund and the Nifty 100 Low Volatility 30 TR index.",
-      "read_minutes": 4
-    },
-    {
       "id": "11948973777a4f3b",
       "url": "https://latent.space/p/openai-agentic-modes/",
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
@@ -1285,23 +1299,37 @@
       "opening_line": "It’s hard to believe that 2026 is soon to be consigned to the history books – what a year it’s been!",
       "read_minutes": 15,
       "paywall": "metered"
-    },
-    {
-      "id": "9044d9e0323b2460",
-      "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
-      "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
-      "source_id": "real-python",
-      "source_name": "Real Python",
-      "author": null,
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "topics": [
-        "python-devtools"
-      ],
-      "opening_line": "We asked Kimi K3.2 Flash to draw a python reading a book using the turtle module.",
-      "read_minutes": 3
     }
   ],
   "books": [
+    {
+      "id": "869f82057c6cabf0",
+      "url": "https://scroll.in/article/1098007/ramachandra-guha-will-chhattisgarhs-jal-jangal-and-zameen-be-handed-over-to-crony-capitalists",
+      "title": "Ramachandra Guha: Will Chhattisgarh’s jal, jangal and zameen be handed over to crony capitalists?",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-27T06:18:31+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In June 2006, I went on a field trip to the Bastar region of Chhattisgarh state as part of a team of independent citizens who wished to study at first hand the bloody civil conflict in the state.",
+      "read_minutes": 7
+    },
+    {
+      "id": "f835a0d24d4884eb",
+      "url": "https://scroll.in/article/1097909/code-switching-and-translation-challenges-how-multilingualism-makes-fanfiction-more-fun",
+      "title": "Code-switching and translation challenges: How multilingualism makes fanfiction more fun",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-27T06:18:31+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Over the past few months, I’ve been reading a lot of Heated Rivalry fanfiction.",
+      "read_minutes": 7
+    },
     {
       "id": "168f109ec506a2a9",
       "url": "https://jankipul.com/five-poems-by-shankaranand.html",
@@ -1357,34 +1385,6 @@
       ],
       "opening_line": "Bristisnata Kashyap’s short story captures the innocence of childhood, the heartbreak of dreams shattering, and the moment when you come face-to-face with the truth.",
       "read_minutes": 10
-    },
-    {
-      "id": "2c8bebf39dd3559e",
-      "url": "https://scroll.in/article/1097768/harsh-mander-the-indians-who-dedicated-their-lives-to-healing-their-country",
-      "title": "Harsh Mander: The Indians who dedicated their lives to healing their country",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-26T06:28:20+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "In the cynical times that we are living in, we may despair about the possibilities of kindness, selfless service, sacrifice and care.",
-      "read_minutes": 10
-    },
-    {
-      "id": "11a026b8c2a32a05",
-      "url": "https://scroll.in/article/1097955/malayali-writer-k-saraswathi-ammas-diary-notes-are-a-vital-gateway-into-the-life-of-a-gifted-genius",
-      "title": "Malayali writer K Saraswathi Amma’s diary notes are a vital gateway into the life of a gifted genius",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-26T06:28:20+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "This year, 1974, ends today. The peculiarity of this year is that it made me the only surviving member of my family.”",
-      "read_minutes": 18
     },
     {
       "id": "86fba6522e69ffa7",
@@ -1453,35 +1453,21 @@
       "paywall": "metered"
     },
     {
-      "id": "5890f32d6cecd1a2",
-      "url": "https://indianexpress.com/article/books-and-literature/explained-the-nutcracker-dark-fairy-tale-american-christmas-classic-11020891/",
-      "title": "Explained: How The Nutcracker went from dark fairy tale to American Christmas classic",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Aishwarya Khosla",
-      "published_at": "2026-12-25T11:10:47+00:00",
+      "id": "95bc6526f66acaa0",
+      "url": "https://thehooghlyreview.com/sadie-kaye-and-erica-bergsmeds/",
+      "title": "DROPPING THE MASK: The Art of Hiding in Plain Sight — Sadie Kaye and Erica Bergsmeds",
+      "source_id": "hooghly-review",
+      "source_name": "The Hooghly Review",
+      "author": "The Hooghly Review",
+      "published_at": "2026-12-21T17:03:35+00:00",
       "topics": [
         "books-publishing"
-      ]
+      ],
+      "opening_line": "Swedish-born, London-based multi-hyphenate artist, fashion photographer, and film director Erica Bergsmeds ambushes raw emotion.",
+      "read_minutes": 9
     }
   ],
   "papers": [
-    {
-      "id": "fffb1650844e3a1a",
-      "url": "https://arxiv.org/abs/2612.39187",
-      "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Katharina Sommer, Fabian Karl, Florian Matthes",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam",
-        "speech-audio"
-      ],
-      "opening_line": "Cross-lingual consistency is widely treated as a desirable property in large language models (LLMs), yet many answers objectively differ across languages (e.g., proverbially, a cat has nine lives in English but seven in German).",
-      "preprint": true
-    },
     {
       "id": "18177487922e2b4c",
       "url": "https://arxiv.org/abs/2612.39838",
@@ -1615,6 +1601,21 @@
         "speech-audio"
       ],
       "opening_line": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval.",
+      "preprint": true
+    },
+    {
+      "id": "11a9292f67e781ad",
+      "url": "https://arxiv.org/abs/2612.40634",
+      "title": "Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Jithin VG, Ditto PS",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "A voice agent that works with tools is caught between two failures: a turn-based pipeline goes silent while its model and tools run, and a fast end-to-end speech model tends to take the floor when the caller has only paused.",
       "preprint": true
     }
   ],
