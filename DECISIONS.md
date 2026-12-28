@@ -137,3 +137,10 @@ after 5 and then 15 seconds; a retry often leaves Cloudflare from another addres
 is not retried. Worst case, every relayed feed refused every time, adds about 7 minutes to a run,
 inside its 20-minute limit; the usual cost is about 30 seconds.
 Not done: a cache or retry inside the relay itself, which would hold a Worker open for the waits.
+
+## 19. Designers are followed by watching their portfolios (28 Dec 2026)
+
+Eight designers, including the four listed for Sarvam AI on wallofportfolios.in, are followed. None
+of their sites has a feed, so each is read as `page_links` (Kamini Choudhary's as a `sitemap` of
+`/work/` pages): a new link counts as a new project. A project added without a link, or an edit to
+an existing one, is not seen. The Sarvam list is the directory's on this day and is not re-read.

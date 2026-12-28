@@ -37,6 +37,10 @@
     {
       "slug": "books-publishing",
       "name": "Books and publishing"
+    },
+    {
+      "slug": "design",
+      "name": "Design"
     }
   ],
   "paper_keywords": {
@@ -231,6 +235,150 @@
       "status": "active",
       "verified_at": "2026-12-28",
       "author": "Krace Kumar"
+    },
+    {
+      "id": "harish-kumar",
+      "name": "Harish Kumar (kochiboy)",
+      "kind": "page_links",
+      "feed_url": "https://www.kochiboy.com/",
+      "site_url": "https://www.kochiboy.com/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#|kochiboy\\.com/k$",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Harish Kumar (kochiboy)"
+    },
+    {
+      "id": "abid-aboobaker",
+      "name": "Abid Aboobaker",
+      "kind": "page_links",
+      "feed_url": "https://ekuttan.in/",
+      "site_url": "https://ekuttan.in/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Abid Aboobaker"
+    },
+    {
+      "id": "ande-varun",
+      "name": "Ande Varun",
+      "kind": "page_links",
+      "feed_url": "https://varun-portfolio-469bb9.webflow.io/",
+      "site_url": "https://varun-portfolio-469bb9.webflow.io/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#|/info/|//webflow\\.com|awwwards\\.com/varun-ande",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Ande Varun"
+    },
+    {
+      "id": "adyasha-padhy",
+      "name": "Adyasha Padhy",
+      "kind": "page_links",
+      "feed_url": "https://adyasha.me/",
+      "site_url": "https://adyasha.me/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Adyasha Padhy"
+    },
+    {
+      "id": "adith-narein",
+      "name": "Adith Narein",
+      "kind": "page_links",
+      "feed_url": "https://www.adithnarein.com/",
+      "site_url": "https://www.adithnarein.com/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#|reddit\\.com|youtube\\.com/watch|(behance\\.net|dribbble\\.com|github\\.com)/[^/]+/?$",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Adith Narein"
+    },
+    {
+      "id": "anmoldeep-singh",
+      "name": "Anmoldeep Singh",
+      "kind": "page_links",
+      "feed_url": "https://anmoldeep.dev/",
+      "site_url": "https://anmoldeep.dev/",
+      "exclude": "//(www\\.)?(linkedin\\.com|x\\.com|twitter\\.com|instagram\\.com|bsky\\.app|cal\\.com|drive\\.google\\.com|bento\\.me|peerlist\\.io|layers\\.to)/|/(about|contact|connect|resources)/?$|#|anmoldeep\\.dev/writing/?$|github\\.com/[^/]+/?$",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Anmoldeep Singh"
+    },
+    {
+      "id": "abhinav-srivatsa",
+      "name": "Abhinav Srivatsa",
+      "kind": "page_links",
+      "feed_url": "https://www.abhinavsrivatsa.com/",
+      "site_url": "https://www.abhinavsrivatsa.com/",
+      "include": "abhinavsrivatsa\\.com/work/",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Abhinav Srivatsa"
+    },
+    {
+      "id": "kamini-choudhary",
+      "name": "Kamini Choudhary",
+      "kind": "sitemap",
+      "feed_url": "https://kaamdesigns.framer.website/sitemap.xml",
+      "site_url": "https://kaamdesigns.framer.website/",
+      "include": "/work/",
+      "speed": "slow",
+      "topics": [
+        "design"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Kamini Choudhary"
     },
     {
       "id": "kavya-manohar",
