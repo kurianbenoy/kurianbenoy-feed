@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-28",
   "topics": [
     {
       "slug": "ai-ml",
@@ -104,6 +104,133 @@
       "status": "active",
       "verified_at": "2026-12-15",
       "author": "Santhosh Thottingal"
+    },
+    {
+      "id": "kailash-nadh",
+      "name": "Kailash Nadh",
+      "kind": "feed",
+      "feed_url": "https://nadh.in/index.xml",
+      "site_url": "https://nadh.in/",
+      "speed": "slow",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Kailash Nadh"
+    },
+    {
+      "id": "armin-ronacher",
+      "name": "Armin Ronacher",
+      "kind": "feed",
+      "feed_url": "https://lucumr.pocoo.org/feed.atom",
+      "site_url": "https://lucumr.pocoo.org/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Armin Ronacher"
+    },
+    {
+      "id": "shahul-es",
+      "name": "Shahul Es",
+      "kind": "page_links",
+      "feed_url": "https://shahules786.github.io/posts/",
+      "site_url": "https://shahules786.github.io/posts/",
+      "exclude": "^https://shahules786\\.github\\.io(/(about|news|posts|projects))?/?$|Fastbyte01|gohugo\\.io",
+      "speed": "slow",
+      "topics": [
+        "ai-ml"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Shahul Es"
+    },
+    {
+      "id": "subin-siby",
+      "name": "Subin Siby",
+      "kind": "feed",
+      "feed_url": "https://subinsb.com/index.xml",
+      "site_url": "https://subinsb.com/",
+      "speed": "slow",
+      "topics": [
+        "open-source",
+        "indic-malayalam"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Subin Siby"
+    },
+    {
+      "id": "jithin-james",
+      "name": "Jithin James",
+      "kind": "feed",
+      "feed_url": "https://jjmachan.in/posts/index.xml",
+      "site_url": "https://jjmachan.in/posts/",
+      "speed": "slow",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Jithin James"
+    },
+    {
+      "id": "sreeram-venkitesh",
+      "name": "Sreeram Venkitesh",
+      "kind": "feed",
+      "feed_url": "https://sreeram.xyz/feed.xml",
+      "site_url": "https://sreeram.xyz/",
+      "speed": "slow",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Sreeram Venkitesh"
+    },
+    {
+      "id": "kracekumar",
+      "name": "Krace Kumar",
+      "kind": "feed",
+      "feed_url": "https://kracekumar.com/index.xml",
+      "site_url": "https://kracekumar.com/",
+      "speed": "slow",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "weight": 3,
+      "follow": true,
+      "paywall": "open",
+      "status": "active",
+      "verified_at": "2026-12-28",
+      "author": "Krace Kumar"
     },
     {
       "id": "kavya-manohar",
