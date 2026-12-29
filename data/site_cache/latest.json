@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:37:08+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T20:17:54+00:00",
   "following": [
+    {
+      "id": "f3b2bfbf2a7a3196",
+      "url": "https://www.s-anand.net/blog/how-i-have-been-using-ai/",
+      "title": "How I have been using AI",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-29T14:59:27+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Business Today wanted a forward-looking story on how AI can simplify everyday life - practical ways the common person can best use AI.",
+      "read_minutes": 1
+    },
+    {
+      "id": "9ae21d3cdfc72614",
+      "url": "https://www.s-anand.net/blog/books-in-2026/",
+      "title": "Books in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-29T07:52:47+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I read 19 books start-to-end. All fiction, and only three were new.",
+      "read_minutes": 1
+    },
     {
       "id": "9377774064d7f31c",
       "url": "https://invertedpassion.substack.com/p/2026-review-sparks-of-singularity",
@@ -967,37 +997,135 @@
   ],
   "new": [
     {
-      "id": "0ead4c1a3d589bea",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
-      "title": "Money Market Operations as on December 28, 2026",
+      "id": "5b9480c8de4f161f",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-29T07:33:42+00:00",
+      "published_at": "2026-12-29T20:14:50+00:00",
       "topics": [
         "markets-india"
       ]
     },
     {
-      "id": "952fcf40c3e34613",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-      "title": "Auction of Government of India Dated Securities",
+      "id": "010d3e2e9576b752",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-28T22:49:15+00:00",
+      "published_at": "2026-12-29T20:14:50+00:00",
       "topics": [
         "markets-india"
       ]
     },
     {
-      "id": "6b90ccd6025b64ba",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-      "title": "Conversion/Switch of State Government Securities",
+      "id": "0d51beffff830740",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-28T22:49:15+00:00",
+      "published_at": "2026-12-29T20:14:50+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "3bbc8e24ac684060",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source_id": "federal-reserve",
+      "source_name": "Federal Reserve press releases",
+      "author": null,
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "8c83f2770f63edd9",
+      "url": "https://abnormalreturns.com/2026/12/29/tuesday-links-explanatory-variables/",
+      "title": "Tuesday links: explanatory variables",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-29T18:08:32+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "2a3e3ec9281f1219",
+      "url": "https://abnormalreturns.com/2026/12/29/research-links-generic-factors/",
+      "title": "Research links: generic factors",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-29T14:41:17+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "e245e831449460b5",
+      "url": "https://lwn.net/Articles/1113887/",
+      "title": "[$] In-place memory conversion for confidential VMs",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-29T14:20:37+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "7ebfac5ac176d7c1",
+      "url": "https://lwn.net/Articles/1116900/",
+      "title": "Security updates for Tuesday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-29T14:10:09+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a107b751d4a90904",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+      "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-29T20:14:50+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "22bdb5dfe5c4d863",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-29T20:14:50+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "96affdd8331ed34a",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-m-l-nagda-pan-aaopn7420k-a-r-shingewar-pan-aabps3329r-and-madangopal-murllidhar-mundhra-pan-akbpm2697n-jointly-and-severally-defaulters-in-the-matter-o-_106524.html",
+      "title": "General Remittance Advice against: M.L. Nagda (PAN: AAOPN7420K), A.R.Shingewar (PAN: AABPS3329R) and Madangopal Murllidhar Mundhra (PAN: AKBPM2697N), jointly & severally, [Defaulters], in the matter of Liberty Phosphate Limited: under Recovery Certificate No. 3488 of 2021.",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-29T20:14:50+00:00",
       "topics": [
         "markets-india"
       ]
@@ -1016,6 +1144,19 @@
       "paywall": "metered"
     },
     {
+      "id": "b7c201882508c189",
+      "url": "https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html",
+      "title": "Dollar reaches 22-month high as Fed minutes loom",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T19:32:16+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "6095a3b70613f7bc",
       "url": "https://abnormalreturns.com/2026/12/28/monday-links-outsourcing-all-decisions/",
       "title": "Monday links: outsourcing all decisions",
@@ -1028,54 +1169,68 @@
       ]
     },
     {
-      "id": "8013202934e1ef74",
-      "url": "https://lwn.net/Articles/1114754/",
-      "title": "[$] File descriptors with strings attached",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-28T16:15:06+00:00",
+      "id": "a97559c4bda681e7",
+      "url": "https://www.business-standard.com/markets/news/sebi-raises-profit-bar-for-sme-ipos-opens-qib-route-for-ineligible-firms-126123000011_1.html",
+      "title": "Sebi raises profit bar for SME IPOs, opens QIB route for ineligible firms",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-29T18:46:26+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "2e77fa3d53f48103",
-      "url": "https://abnormalreturns.com/2026/12/28/adviser-links-the-value-of-tax-deferral/",
-      "title": "Adviser links: the value of tax deferral",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-28T15:16:32+00:00",
+      "id": "222ceca278dfd885",
+      "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
+      "title": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T18:33:37+00:00",
       "topics": [
-        "markets-us"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "40ca5041fcdd22ae",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "media.ccc.de via c-cube",
+      "published_at": "2026-12-29T18:32:36+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "0898dd30d1052068",
-      "url": "https://lwn.net/Articles/1116736/",
-      "title": "OpenSSH 10.7 released",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-28T15:12:20+00:00",
+      "id": "5aff2b2cc29fae14",
+      "url": "https://www.business-standard.com/markets/news/f-o-expiry-day-blues-bank-stocks-drag-markets-amid-rising-cyber-fears-126122901043_1.html",
+      "title": "F&O expiry-day blues: Bank stocks drag markets amid rising cyber fears",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-29T18:28:18+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "a3659ccd3b8b0909",
-      "url": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
-      "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-28T13:00:42+00:00",
+      "id": "ef3ced1aa6096be0",
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "mjcachon.com via LolPython",
+      "published_at": "2026-12-29T17:59:41+00:00",
       "topics": [
-        "markets-us",
-        "personal-finance"
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -1107,6 +1262,32 @@
       ]
     },
     {
+      "id": "d8080bcd934050fe",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "title": "Nice Plaintext Formats",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "aartaka.me via vamolessa",
+      "published_at": "2026-12-29T17:08:16+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "b632104c08e37fb8",
+      "url": "https://380kv.eu/",
+      "title": "Europe's Electricity, Live",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "plurby",
+      "published_at": "2026-12-29T16:56:17+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
       "id": "447b87e5e785ae3e",
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -1121,242 +1302,100 @@
       ]
     },
     {
-      "id": "a458e57913e22450",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-rs-50-jumps-after-this-acquisition-update-do-you-own-11798527733036.html",
-      "title": "Small-cap IT stock under ₹50 jumps after this acquisition update; do you own?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:27:44+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0fe364b615b171f7",
-      "url": "https://www.business-standard.com/markets/news/cyient-dlm-share-price-plunges-35-in-2-days-hits-5-month-low-here-s-why-126122900395_1.html",
-      "title": "Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:17:30+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4f2b2441cb268928",
-      "url": "https://www.livemint.com/market/stock-market-news/psu-stock-dividend-alert-last-chance-to-buy-stock-today-to-qualify-for-rs-3-share-record-date-dividend-history-yield-11798526825902.html",
-      "title": "PSU stock dividend alert: Last chance to buy stock today to qualify for ₹3/share; record date, dividend history, yield",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:09:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "eb18bd0ea1398e20",
-      "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html",
-      "title": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:08:55+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4a377ee9b6f42910",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
-      "title": "Sensex today | Stock Market Live: Sensex down 500 pts, Nifty drops to 25,200; Tata Consumers, BEL, SBI top losers",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:01:37+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "bec30994630f2722",
-      "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
-      "title": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-29T07:00:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f3c38acfdae32b90",
-      "url": "https://jaydip.me/music",
-      "title": "Albums I listen to when I code",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "jaydip.me by jellydeck",
-      "published_at": "2026-12-29T06:59:06+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "43123d6d341b2e56",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
-      "title": "HDFC Bank falls, annual streak at risk",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:56:21+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4bbc7e60019799c4",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
-      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:45:11+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "39fbaa1ba0618d2f",
-      "url": "https://www.business-standard.com/markets/news/pngs-reva-diamond-jewellery-shares-skyrocket-17-on-25-crore-block-deal-126122900335_1.html",
-      "title": "PNGS Reva Diamond Jewellery shares skyrocket 17% on ₹25 crore block deal",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:41:51+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "92ec2b28e4b56a91",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
-      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:18:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "62ead51013df0e78",
-      "url": "https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html",
-      "title": "Divi's Labs zooms 51% from October low; hits new high in tepid market",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:16:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "85db677bd7744afd",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
-      "title": "Alphabet Stock: Why Google parent shares are under pressure",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-29T06:05:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c4ce958d1d5e1534",
-      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
-      "title": "HTML Cheat Sheet",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "syntaxsimplified.com via andyc",
-      "published_at": "2026-12-29T05:58:05+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "e710685ea0f3dbd9",
-      "url": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
-      "title": "Some Holiday Takes",
+      "id": "a3659ccd3b8b0909",
+      "url": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
+      "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
       "source_id": "wealth-common-sense",
       "source_name": "A Wealth of Common Sense",
       "author": "Ben Carlson",
-      "published_at": "2026-12-28T03:46:23+00:00",
+      "published_at": "2026-12-28T13:00:42+00:00",
       "topics": [
         "markets-us",
         "personal-finance"
       ]
     },
     {
-      "id": "868e8fe86196a226",
-      "url": "https://filtercoffee.substack.com/p/2026-wrapped-the-market-edition",
-      "title": "2026 Wrapped: The market edition 📈",
-      "source_id": "filter-coffee",
-      "source_name": "Filter Coffee",
-      "author": "Filter Coffee ☕️",
-      "published_at": "2026-12-28T02:30:37+00:00",
+      "id": "87f7a18f27510b2f",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html",
+      "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T16:19:27+00:00",
       "topics": [
-        "markets-india",
-        "personal-finance"
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "a534b5eba8503014",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "stratosphereips.org via fanf",
-      "published_at": "2026-12-29T02:54:04+00:00",
+      "id": "bf71532a27939b7f",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-sugar-stockholding-limits-for-bulk-consumers-till-march-2027-eases-norms-for-imports/article71869304.ece",
+      "title": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-29T16:10:13+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b0c49d2403a8341e",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source_id": "github-blog",
+      "source_name": "The GitHub Blog",
+      "author": "Pamela Fox",
+      "published_at": "2026-12-29T16:00:00+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "e348331de84c7c66",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "title": "Removing a fraud prevention test from Claude",
+      "id": "123a25d231950b96",
+      "url": "https://github.com/simeronAI/marlin",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "source_id": "hacker-news-300",
       "source_name": "Hacker News (300+ points)",
-      "author": "matthieu_bl",
-      "published_at": "2026-12-29T01:18:53+00:00",
+      "author": "CostasSarantino",
+      "published_at": "2026-12-29T15:45:09+00:00",
       "topics": [
         "open-source",
         "ai-ml"
       ]
+    },
+    {
+      "id": "1ede2be02cae07cf",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-29T15:34:34+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     }
   ],
   "long_reads": [
+    {
+      "id": "f3bba1edc2931a3f",
+      "url": "https://zerodha.com/z-connect/business-updates/opening-an-nri-account-is-now-completely-online",
+      "title": "Opening an NRI account is now completely online",
+      "source_id": "zerodha-z-connect",
+      "source_name": "Z-Connect by Zerodha",
+      "author": "Team Zerodha",
+      "published_at": "2026-12-29T12:38:43+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Opening a trading and demat account in India has become incredibly easy over the years.",
+      "read_minutes": 3
+    },
     {
       "id": "dad9b0993898ee2e",
       "url": "https://latent.space/p/ainews-declaude/",
@@ -1460,21 +1499,6 @@
       "opening_line": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
       "read_minutes": 3,
       "paywall": "metered"
-    },
-    {
-      "id": "03864563370b2d5d",
-      "url": "https://swyx.io/games",
-      "title": "High Value Games",
-      "source_id": "swyx",
-      "source_name": "swyx",
-      "author": "swyx",
-      "published_at": "2026-12-29T03:39:20+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools"
-      ],
-      "opening_line": "this was written at a brief 2026 writing retreat with Sarah.",
-      "read_minutes": 4
     }
   ],
   "books": [
@@ -1493,32 +1517,46 @@
       "read_minutes": 4
     },
     {
-      "id": "cef22a13d1eb632f",
-      "url": "https://scroll.in/article/1097969/indian-infrastructure-is-being-built-for-the-inauguration-photo-op-not-much-longer",
-      "title": "Indian infrastructure is being built for the inauguration photo-op – not for the long term",
+      "id": "9df8898070c31794",
+      "url": "https://scroll.in/article/1098080/sheikh-hasina-is-helping-serve-modis-domestic-political-agenda",
+      "title": "How Sheikh Hasina is helping serve Modi’s domestic political agenda",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-29T07:33:42+00:00",
+      "published_at": "2026-12-29T20:14:50+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "When a building collapses, a street flood or an open manhole causes an accident, the questions we ask immediately are: was the construction unsafe?",
-      "read_minutes": 5
+      "opening_line": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh on December 28 needs to be understood not merely in the context of Bangladesh’s internal political struggle or India’s declining influence in its neighborhood, but primarily in the context of Narendra Modi’s domestic…",
+      "read_minutes": 7
     },
     {
-      "id": "c3632b445509d5d3",
-      "url": "https://scroll.in/article/1097980/backstory-when-old-politicians-turned-to-me-for-gen-z-advice",
-      "title": "Backstory: When old politicians turned to me for Gen Z advice",
+      "id": "b5d8743bfde823c1",
+      "url": "https://scroll.in/article/1097669/how-satish-dhawan-transformed-indias-fledgling-space-effort-at-isro-into-a-world-class-programme",
+      "title": "How Satish Dhawan transformed India’s fledgling space effort at ISRO into a world-class programme",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-29T07:33:42+00:00",
+      "published_at": "2026-12-29T20:14:50+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "The Congress politician’s eyes lit up. I could tell that he loved the idea of his party organising all its activities around one goal: ‘rage-baiting’ its principal opponent, the ruling Bharatiya Janata Party, in the hope that it will make mistakes in response.",
-      "read_minutes": 5
+      "opening_line": "After the completion of SITE (Satellite Instructional Television Experiment) in July 1976, India did not stand up and embrace the new leapfrogging approach to development as envisaged by Sarabhai.",
+      "read_minutes": 6
+    },
+    {
+      "id": "17684233fb2b85db",
+      "url": "https://kitaab.org/2026/12/29/essay-an-egyptian-moment/",
+      "title": "Essay: An Egyptian Moment",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-29T13:38:05+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In this personal essay + prose poetry, Cécile Rischmann shares an unexpected experience of trying to write a dance sequence for her novel and discovering a new inspiration.",
+      "read_minutes": 2
     },
     {
       "id": "a6a5bef5cd80468e",
@@ -1549,20 +1587,6 @@
       "read_minutes": 5
     },
     {
-      "id": "744cb3f92547e861",
-      "url": "https://kitaab.org/2026/12/27/short-story-dings-by-alexander-clevewood-ng/",
-      "title": "Short Story: Dings by Alexander Clevewood Ng",
-      "source_id": "kitaab",
-      "source_name": "Kitaab",
-      "author": "Editor_Kitaab",
-      "published_at": "2026-12-27T06:37:34+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "In this short story, Alexander Clevewood Ng discusses classism and Western interference in local pro-democratic advocacy in Hong Kong.",
-      "read_minutes": 14
-    },
-    {
       "id": "3d6ffca656a22545",
       "url": "https://samalochan.com/mariam/",
       "title": "बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
@@ -1575,6 +1599,32 @@
       ],
       "opening_line": "Home » बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
       "read_minutes": 9
+    },
+    {
+      "id": "07b1cded41f92cb9",
+      "url": "https://indianexpress.com/article/books-and-literature/history-of-the-world-told-through-50-murders-review-11025507/",
+      "title": "From ancient Athens to Olof Palme, a history of the world told through 50 murders",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Akriti Rana, Nimish Dubey",
+      "published_at": "2026-12-29T11:09:12+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "3cf09e2ba294bbe9",
+      "url": "https://www.hindustantimes.com/books/books-to-look-forward-to-in-2027-101798533776506.html",
+      "title": "Books to look forward to in 2027",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-29T08:42:56+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Few things cheer up a reader like the news of a fresh book from a favourite author.",
+      "read_minutes": 7
     },
     {
       "id": "91cdeeb808eb3706",
@@ -1591,20 +1641,6 @@
       "read_minutes": 12
     },
     {
-      "id": "eac6946f2c8c7c81",
-      "url": "https://www.hindustantimes.com/books/ishani-banerjee-the-only-way-to-write-is-to-write-101798454193565.html",
-      "title": "Ishani Banerjee: “The only way to write is to write”",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-28T10:36:33+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "It was in Jamshedpur, growing up in small row house quarters provided by Tata Steel.",
-      "read_minutes": 10
-    },
-    {
       "id": "86fba6522e69ffa7",
       "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
       "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
@@ -1618,33 +1654,174 @@
       "paywall": "metered"
     },
     {
-      "id": "b836cf90d8ff4186",
-      "url": "https://indianexpress.com/article/books-and-literature/blf-book-awards-2027-vikram-seth-avni-doshi-jerry-pinto-longlist-11023520/",
-      "title": "BLF Book Awards 2027: Vikram Seth, Avni Doshi, Jerry Pinto on longlist",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
+      "id": "eac6946f2c8c7c81",
+      "url": "https://www.hindustantimes.com/books/ishani-banerjee-the-only-way-to-write-is-to-write-101798454193565.html",
+      "title": "Ishani Banerjee: “The only way to write is to write”",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
       "author": null,
-      "published_at": "2026-12-28T03:42:31+00:00",
+      "published_at": "2026-12-28T10:36:33+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "The Banaras Lit Fest (BLF) has announced the longlists for the third edition of its Book Awards, naming 80 titles across eight categories in English and Hindi.",
-      "read_minutes": 6
-    },
-    {
-      "id": "780b2b7dfa9d0330",
-      "url": "https://indianexpress.com/article/books-and-literature/the-boy-who-lived-and-the-row-that-wont-die-can-you-love-harry-potter-and-not-j-k-rowling-11022959/",
-      "title": "The Boy Who Lived and the row that won’t die: Can you love Harry Potter but not J K Rowling",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Aishwarya Khosla",
-      "published_at": "2026-12-27T12:47:24+00:00",
-      "topics": [
-        "books-publishing"
-      ]
+      "opening_line": "It was in Jamshedpur, growing up in small row house quarters provided by Tata Steel.",
+      "read_minutes": 10
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "id": "29cd4eea93b777fc",
+      "url": "https://arxiv.org/abs/2612.41478",
+      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Hasini Jasthi, Chahat Raj, Anjishnu Mukherjee, Ziwei Zhu",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent.",
+      "preprint": true
+    },
+    {
+      "id": "2364e59d9912d7c6",
+      "url": "https://arxiv.org/abs/2612.42031",
+      "title": "Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Ali Nawaz, Muqadas Fareed, Ameer Amanullah Sanjrani",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Sindhi is written in a Perso-Arabic script in print and is also typed in Roman letters.",
+      "preprint": true
+    },
+    {
+      "id": "a33730fe075104fe",
+      "url": "https://arxiv.org/abs/2612.42382",
+      "title": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Charlotte Zhu, Ling Sun, Shuju Shi",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Automatic speech recognition (ASR) for second-language (L2) learner speech remains challenging, as disfluency tags such as false starts and hesitations carry diagnostic value for proficiency assessment yet are systematically suppressed by models like Whisper due to inherent…",
+      "preprint": true
+    },
+    {
+      "id": "430e0b04affc7404",
+      "url": "https://arxiv.org/abs/2612.43503",
+      "title": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Hyunjung Byun, Gun Il Kim, Beakcheol Jang",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch.",
+      "preprint": true
+    },
+    {
+      "id": "10bf7998c171a1e6",
+      "url": "https://arxiv.org/abs/2612.43663",
+      "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Matthew J. Vowels, Apoorv Jha, Shivali Sharma, Laura M. Vowels",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Patient simulators are important for benchmarking and safety evaluation of conversational AI.",
+      "preprint": true
+    },
+    {
+      "id": "30f7e3e5a255b75c",
+      "url": "https://arxiv.org/abs/2612.43749",
+      "title": "PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Wenxu Jia, Zihan Zhang, Dongjie Fu, Xize Cheng, Yongbo He, Yaocheng Tang, Linjun Li, Wenshi Chen, Tao Jin",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "One-pass speech synthesis requires coordinating thousands of acoustic predictions without autoregressive decoding or iterative refinement.",
+      "preprint": true
+    },
+    {
+      "id": "35d180c781255394",
+      "url": "https://arxiv.org/abs/2612.44174",
+      "title": "Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Xinyi Shi",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "The speech recognizer Whisper checks for repetition by compressing each proposed transcript.",
+      "preprint": true
+    },
+    {
+      "id": "93f214297d043017",
+      "url": "https://arxiv.org/abs/2612.44250",
+      "title": "Same Weights, Different Tokens: How Silent Library Changes Distort Multilingual Evaluation",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Ahsanul Karim Raiyan, Raiyan Ahmed, Sayed Ashraful Islam Opin, Mohammed Rayyanul Haque, Oishee Debnath, Ibne Farabi Shihab",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam"
+      ],
+      "opening_line": "A multilingual benchmark score is read as a property of a model, but it also depends on the library that turns text into token ids.",
+      "preprint": true
+    },
+    {
+      "id": "f8fe86e30b2b5f64",
+      "url": "https://arxiv.org/abs/2612.44355",
+      "title": "Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Taishi Yamaoka, Jihun Choi",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "In systems that record meetings, people who did not attend read a transcript produced by automatic speech recognition (ASR) and act on it.",
+      "preprint": true
+    },
+    {
+      "id": "a49a264194bd9273",
+      "url": "https://arxiv.org/abs/2612.44570",
+      "title": "Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Kenji Hilasaca, Nouran Khallaf, Serge Sharoff",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Token attribution methods assign importance scores to individual words to explain model predictions, and their heatmaps are increasingly trusted to guide downstream decisions, yet researchers rarely test whether these scores mirror actual human decision-making.",
+      "preprint": true
+    }
+  ],
   "source_count": 102,
-  "failing_sources": []
+  "failing_sources": [
+    "iit-prof-musings"
+  ]
 }
