@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-28T22:52:29+00:00",
+  "generated_at": "2026-12-29T07:37:08+00:00",
   "following": [
     {
       "id": "9377774064d7f31c",
@@ -967,6 +967,18 @@
   ],
   "new": [
     {
+      "id": "0ead4c1a3d589bea",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+      "title": "Money Market Operations as on December 28, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-29T07:33:42+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
       "id": "952fcf40c3e34613",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
       "title": "Auction of Government of India Dated Securities",
@@ -982,18 +994,6 @@
       "id": "6b90ccd6025b64ba",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
       "title": "Conversion/Switch of State Government Securities",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-28T22:49:15+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "bce4f70bda501886",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
-      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
@@ -1121,6 +1121,188 @@
       ]
     },
     {
+      "id": "a458e57913e22450",
+      "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-rs-50-jumps-after-this-acquisition-update-do-you-own-11798527733036.html",
+      "title": "Small-cap IT stock under ₹50 jumps after this acquisition update; do you own?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:27:44+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "0fe364b615b171f7",
+      "url": "https://www.business-standard.com/markets/news/cyient-dlm-share-price-plunges-35-in-2-days-hits-5-month-low-here-s-why-126122900395_1.html",
+      "title": "Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:17:30+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4f2b2441cb268928",
+      "url": "https://www.livemint.com/market/stock-market-news/psu-stock-dividend-alert-last-chance-to-buy-stock-today-to-qualify-for-rs-3-share-record-date-dividend-history-yield-11798526825902.html",
+      "title": "PSU stock dividend alert: Last chance to buy stock today to qualify for ₹3/share; record date, dividend history, yield",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:09:12+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "eb18bd0ea1398e20",
+      "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html",
+      "title": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:08:55+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4a377ee9b6f42910",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
+      "title": "Sensex today | Stock Market Live: Sensex down 500 pts, Nifty drops to 25,200; Tata Consumers, BEL, SBI top losers",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:01:37+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "bec30994630f2722",
+      "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+      "title": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-29T07:00:00+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f3c38acfdae32b90",
+      "url": "https://jaydip.me/music",
+      "title": "Albums I listen to when I code",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "jaydip.me by jellydeck",
+      "published_at": "2026-12-29T06:59:06+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "43123d6d341b2e56",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
+      "title": "HDFC Bank falls, annual streak at risk",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:56:21+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4bbc7e60019799c4",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:45:11+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "39fbaa1ba0618d2f",
+      "url": "https://www.business-standard.com/markets/news/pngs-reva-diamond-jewellery-shares-skyrocket-17-on-25-crore-block-deal-126122900335_1.html",
+      "title": "PNGS Reva Diamond Jewellery shares skyrocket 17% on ₹25 crore block deal",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:41:51+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "92ec2b28e4b56a91",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:18:56+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "62ead51013df0e78",
+      "url": "https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html",
+      "title": "Divi's Labs zooms 51% from October low; hits new high in tepid market",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:16:52+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "85db677bd7744afd",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+      "title": "Alphabet Stock: Why Google parent shares are under pressure",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-29T06:05:12+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "c4ce958d1d5e1534",
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "title": "HTML Cheat Sheet",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "syntaxsimplified.com via andyc",
+      "published_at": "2026-12-29T05:58:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
       "id": "e710685ea0f3dbd9",
       "url": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
       "title": "Some Holiday Takes",
@@ -1148,214 +1330,63 @@
       "paywall": "metered"
     },
     {
-      "id": "57f8d8daa9d30995",
-      "url": "https://www.livemint.com/market/dollar-jumps-em-assets-dip-as-cuba-strike-boosts-haven-bets-11798494927048.html",
-      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-28T21:55:26+00:00",
+      "id": "a534b5eba8503014",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "stratosphereips.org via fanf",
+      "published_at": "2026-12-29T02:54:04+00:00",
       "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
+        "open-source",
+        "python-devtools"
+      ]
     },
     {
-      "id": "0032b46613aaad4d",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "title": "Check if Claude's trojan ran on your device",
+      "id": "e348331de84c7c66",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Removing a fraud prevention test from Claude",
       "source_id": "hacker-news-300",
       "source_name": "Hacker News (300+ points)",
-      "author": "prototo3",
-      "published_at": "2026-12-28T20:36:56+00:00",
+      "author": "matthieu_bl",
+      "published_at": "2026-12-29T01:18:53+00:00",
       "topics": [
         "open-source",
         "ai-ml"
       ]
-    },
-    {
-      "id": "663f61c0cb8fbb45",
-      "url": "https://de-claude.net/",
-      "title": "Time to DeClaude",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "hdjY28",
-      "published_at": "2026-12-28T20:36:07+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "17331438992f87bb",
-      "url": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
-      "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "liljedue.dk via athas",
-      "published_at": "2026-12-28T20:23:17+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "c35101b40e23d404",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "LawnGnome",
-      "published_at": "2026-12-28T20:16:25+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "8cc921b9ea8767aa",
-      "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html",
-      "title": "US Treasury yields rise after weak auctions revive supply worries",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-28T20:05:57+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "b184daad9de15941",
-      "url": "https://obeli.sk/blog/group-fsync/",
-      "title": "SQLite with synchronous=NORMAL, without losing data",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "obeli.sk by tomas",
-      "published_at": "2026-12-28T19:31:29+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "d56660b5203e79bb",
-      "url": "https://abnormalreturns.com/2026/12/27/sunday-links-the-knowledge-base-of-ai/",
-      "title": "Sunday links: the knowledge base of AI",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-27T15:57:49+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "561e609153ca53c9",
-      "url": "https://www.livemint.com/market/worst-december-since-1981-hits-munis-as-investors-yank-cash-11798483159075.html",
-      "title": "Worst December Since 1981 Hits Munis as Investors Yank Cash",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-28T18:39:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "83c80a8878486eae",
-      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
-      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "sporks.space by calvin",
-      "published_at": "2026-12-28T17:51:01+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "c59734bc1b2fe48d",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
-      "title": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-28T16:34:54+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ca070249ec892d41",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
-      "title": "Rupee fell the most in six months on slower FII inflow",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-28T16:34:22+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "883838412b0d695a",
-      "url": "https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece",
-      "title": "SBI Funds International to manage $200 million Social Impact Fund",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-28T16:24:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "82a526bde945f215",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-28T16:01:10+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "4ce32e5154aa2fd7",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "source_id": "github-blog",
-      "source_name": "The GitHub Blog",
-      "author": "Fabian Aguilar Gomez",
-      "published_at": "2026-12-28T16:00:00+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "ef3ee28426eb8657",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
-      "title": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-28T14:26:25+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
+    {
+      "id": "dad9b0993898ee2e",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-29T06:27:20+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud…",
+      "read_minutes": 33,
+      "paywall": "metered"
+    },
+    {
+      "id": "282329c8974dbd1e",
+      "url": "https://freefincal.com/how-to-invest-rs-5-crores-safely-for-retirement/",
+      "title": "How to invest Rs. 5 Crores safely for retirement?",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-29T00:30:31+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Last Updated on December 29, 2026 at 8:54 am",
+      "read_minutes": 3
+    },
     {
       "id": "fff727cedf625ce6",
       "url": "https://latent.space/p/ai-media-2026/",
@@ -1372,6 +1403,20 @@
       "paywall": "metered"
     },
     {
+      "id": "cd7e939efe951b0f",
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "title": "2026 Year in Review",
+      "source_id": "eugene-yan",
+      "source_name": "Eugene Yan",
+      "author": "Eugene Yan",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "After six years of calm, 2026 brought more change than all of them combined.",
+      "read_minutes": 4
+    },
+    {
       "id": "c09864518a20bfe8",
       "url": "https://freefincal.com/handpicked-list-of-mutual-funds-jan-mar-2027-plumbline/",
       "title": "Handpicked List of Mutual Funds Jan-Mar 2027 (PlumbLine)",
@@ -1385,20 +1430,6 @@
       ],
       "opening_line": "These are the freefincal handpicked mutual funds. New and experienced investors can use it based on their specific needs.",
       "read_minutes": 6
-    },
-    {
-      "id": "cd7e939efe951b0f",
-      "url": "https://eugeneyan.com/writing/2026-review",
-      "title": "2026 Year in Review",
-      "source_id": "eugene-yan",
-      "source_name": "Eugene Yan",
-      "author": "Eugene Yan",
-      "published_at": "2026-12-26T00:00:00+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "After six years of calm, 2026 brought more change than all of them combined.",
-      "read_minutes": 4
     },
     {
       "id": "22d90b28d632c078",
@@ -1431,50 +1462,64 @@
       "paywall": "metered"
     },
     {
-      "id": "851aeda3cd4dd40c",
-      "url": "https://freefincal.com/thirty-crores-in-thirty-days-lessons-in-managing-wealth-from-arunachalam/",
-      "title": "Thirty Crores in Thirty Days: Lessons in Managing Wealth from Arunachalam",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-26T00:30:26+00:00",
+      "id": "03864563370b2d5d",
+      "url": "https://swyx.io/games",
+      "title": "High Value Games",
+      "source_id": "swyx",
+      "source_name": "swyx",
+      "author": "swyx",
+      "published_at": "2026-12-29T03:39:20+00:00",
       "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "Everyone talks about becoming wealthy. But how many stop to think about what happens after they become wealthy?",
-      "read_minutes": 13
-    },
-    {
-      "id": "c537ff022a2019e7",
-      "url": "https://realpython.com/python-mappings/",
-      "title": "Python Mappings: A Comprehensive Guide",
-      "source_id": "real-python",
-      "source_name": "Real Python",
-      "author": null,
-      "published_at": "2026-12-28T14:00:00+00:00",
-      "topics": [
+        "ai-ml",
         "python-devtools"
       ],
-      "opening_line": "One of the main data structures you learn about early in your Python learning journey is the dictionary.",
+      "opening_line": "this was written at a brief 2026 writing retreat with Sarah.",
       "read_minutes": 4
-    },
-    {
-      "id": "f2ad100ec9f8cc7b",
-      "url": "https://realpython.com/python-init-py/",
-      "title": "What Is Python's __init__.py For?",
-      "source_id": "real-python",
-      "source_name": "Real Python",
-      "author": null,
-      "published_at": "2026-12-28T14:00:00+00:00",
-      "topics": [
-        "python-devtools"
-      ],
-      "opening_line": "Python’s special __init__.py file marks a directory as a regular Python package and allows you to import its modules.",
-      "read_minutes": 3
     }
   ],
   "books": [
+    {
+      "id": "7be4b242b2814a48",
+      "url": "https://jankipul.com/a-review-of-ashok-kumar-pandeys-book.html",
+      "title": "क्या गांधी भगत सिंह को बचा सकते थे?",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-29T03:03:18+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "बहुत दिनों बाद किसी किताब की समीक्षा लिखी है। किताब है अशोक कुमार पाण्डेय की ‘हिंसा अहिंसा और भगत सिंह’। पढ़कर बताइएगा- प्रभात रंजन",
+      "read_minutes": 4
+    },
+    {
+      "id": "cef22a13d1eb632f",
+      "url": "https://scroll.in/article/1097969/indian-infrastructure-is-being-built-for-the-inauguration-photo-op-not-much-longer",
+      "title": "Indian infrastructure is being built for the inauguration photo-op – not for the long term",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-29T07:33:42+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "When a building collapses, a street flood or an open manhole causes an accident, the questions we ask immediately are: was the construction unsafe?",
+      "read_minutes": 5
+    },
+    {
+      "id": "c3632b445509d5d3",
+      "url": "https://scroll.in/article/1097980/backstory-when-old-politicians-turned-to-me-for-gen-z-advice",
+      "title": "Backstory: When old politicians turned to me for Gen Z advice",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-29T07:33:42+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The Congress politician’s eyes lit up. I could tell that he loved the idea of his party organising all its activities around one goal: ‘rage-baiting’ its principal opponent, the ruling Bharatiya Janata Party, in the hope that it will make mistakes in response.",
+      "read_minutes": 5
+    },
     {
       "id": "a6a5bef5cd80468e",
       "url": "https://jankipul.com/a-short-story-of-amber-pandey.html",
@@ -1490,20 +1535,6 @@
       "read_minutes": 55
     },
     {
-      "id": "0b09b656accd3822",
-      "url": "https://scroll.in/article/1097569/indias-battle-for-privacy-as-voluntary-digital-public-services-become-mandatory",
-      "title": "India’s battle for privacy as ‘voluntary’ digital public services become mandatory",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-28T22:49:15+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "A few months after floating the idea, the government of India in April abruptly withdrew a proposal to have all smartphones sold in the country mandatorily include a pre-installed state-owned Aadhaar application.",
-      "read_minutes": 9
-    },
-    {
       "id": "f257766a4589332d",
       "url": "https://kitaab.org/2026/12/28/book-excerpt-the-long-night-stories-by-sushant-dhar/",
       "title": "Book Excerpt: The Long Night- Stories by Sushant Dhar",
@@ -1516,34 +1547,6 @@
       ],
       "opening_line": "An exclusive excerpt from The Long Night: Stories by Sushant Dhar (2026), a short story collection that explores the absurdity of human existence through the interwoven themes of time, memory, and dreams.",
       "read_minutes": 5
-    },
-    {
-      "id": "33da8ee63cb614c3",
-      "url": "https://scroll.in/article/1097960/backstory-the-long-anxious-journey-to-a-village-in-manipur",
-      "title": "Backstory: The long, anxious journey to a village in Manipur",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-28T07:13:48+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "On a sunny morning in June, I was on my way to a Naga village in Manipur, whose people had been caught in an act of unspeakable violence.",
-      "read_minutes": 4
-    },
-    {
-      "id": "168f109ec506a2a9",
-      "url": "https://jankipul.com/five-poems-by-shankaranand.html",
-      "title": "शंकरानंद की पाँच कविताएँ",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-25T18:24:44+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "आज पढ़िए शंकरानंद की पाँच कविताएँ। इन कविताओं में विनम्रतापूर्वक सत्ता से सवाल भी है और मन के भीतर स्मृतियों में विचरण भी। प्रस्तुत है- अनुरंजनी",
-      "read_minutes": 3
     },
     {
       "id": "744cb3f92547e861",
@@ -1574,6 +1577,20 @@
       "read_minutes": 9
     },
     {
+      "id": "91cdeeb808eb3706",
+      "url": "https://samalochan.com/muhalle-ka-aakhiri-hindu-ghar/",
+      "title": "मुहल्ले का आखिरी हिन्दू घर : वसीम अहमद अलीमी",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2026-12-23T02:33:28+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Home » मुहल्ले का आखिरी हिन्दू घर : वसीम अहमद अलीमी",
+      "read_minutes": 12
+    },
+    {
       "id": "eac6946f2c8c7c81",
       "url": "https://www.hindustantimes.com/books/ishani-banerjee-the-only-way-to-write-is-to-write-101798454193565.html",
       "title": "Ishani Banerjee: “The only way to write is to write”",
@@ -1588,18 +1605,17 @@
       "read_minutes": 10
     },
     {
-      "id": "91cdeeb808eb3706",
-      "url": "https://samalochan.com/muhalle-ka-aakhiri-hindu-ghar/",
-      "title": "मुहल्ले का आखिरी हिन्दू घर : वसीम अहमद अलीमी",
-      "source_id": "samalochan",
-      "source_name": "Samalochan (Hindi)",
-      "author": "arun dev",
-      "published_at": "2026-12-23T02:33:28+00:00",
+      "id": "86fba6522e69ffa7",
+      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
+      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-25T05:42:19+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Home » मुहल्ले का आखिरी हिन्दू घर : वसीम अहमद अलीमी",
-      "read_minutes": 12
+      "paywall": "metered"
     },
     {
       "id": "b836cf90d8ff4186",
@@ -1616,26 +1632,13 @@
       "read_minutes": 6
     },
     {
-      "id": "86fba6522e69ffa7",
-      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
-      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
-      "author": null,
-      "published_at": "2026-12-25T05:42:19+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8f1e3c08de913107",
-      "url": "https://www.printweek.in/article/pune-book-festival-2026-clocks-inr-80-crore-book-sales/45972w3jm8tx9x0058vhf8h05w",
-      "title": "Pune Book Festival 2026 clocks INR 80-crore book sales",
-      "source_id": "printweek-publishing",
-      "source_name": "PrintWeek India: Publishing",
-      "author": null,
-      "published_at": "2026-12-22T06:56:14+00:00",
+      "id": "780b2b7dfa9d0330",
+      "url": "https://indianexpress.com/article/books-and-literature/the-boy-who-lived-and-the-row-that-wont-die-can-you-love-harry-potter-and-not-j-k-rowling-11022959/",
+      "title": "The Boy Who Lived and the row that won’t die: Can you love Harry Potter but not J K Rowling",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2026-12-27T12:47:24+00:00",
       "topics": [
         "books-publishing"
       ]
@@ -1643,7 +1646,5 @@
   ],
   "papers": [],
   "source_count": 102,
-  "failing_sources": [
-    "svara"
-  ]
+  "failing_sources": []
 }
