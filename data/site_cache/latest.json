@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T07:02:48+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T19:50:19+00:00",
   "following": [
     {
       "id": "ab0b5efb7f9700b9",
@@ -988,6 +988,68 @@
   ],
   "new": [
     {
+      "id": "739fd312b28ed016",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Quoting Helen Toner",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "0b54eae69e92a599",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "title": "RBI releases the Financial Stability Report, December 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "328584bbaf18cf0c",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+      "title": "Treasury Bills: Full Auction Result",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "881a168f1d6528ed",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "8fae97a2f64f62a7",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source_id": "federal-reserve",
+      "source_name": "Federal Reserve press releases",
+      "author": null,
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
       "id": "59c1b16195d77b68",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "title": "Jarvis",
@@ -1016,41 +1078,67 @@
       ]
     },
     {
-      "id": "b52f3959d2476ee5",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "title": "Datasette video advent calendar retrospective",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-29T20:24:35+00:00",
+      "id": "7b33ebaee32ba2f6",
+      "url": "https://lwn.net/Articles/1107829/",
+      "title": "[$] Paperless-ngx: a document-management system",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-30T14:55:28+00:00",
       "topics": [
-        "ai-ml",
-        "python-devtools",
         "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "8260c85e9e8a368a",
+      "url": "https://lwn.net/Articles/1117028/",
+      "title": "Three stable kernels for Wednesday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-30T13:59:55+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "1c569f26016a93ea",
+      "url": "https://lwn.net/Articles/1117027/",
+      "title": "Security updates for Wednesday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-30T13:50:41+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3d4378717316a885",
+      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
+      "title": "Animal Spirits: We’re Cooked",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2026-12-30T13:00:37+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
       ]
     },
     {
-      "id": "74da06fc1b2945fd",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-30T06:59:44+00:00",
+      "id": "748a9043f843f9fa",
+      "url": "https://abnormalreturns.com/2026/12/30/personal-finance-links-who-you-wish-you-were/",
+      "title": "Personal finance links: who you wish you were",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-30T12:15:08+00:00",
       "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "b2cf473362e14ebd",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-      "title": "Money Market Operations as on December 29, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-30T06:59:44+00:00",
-      "topics": [
-        "markets-india"
+        "markets-us"
       ]
     },
     {
@@ -1067,13 +1155,37 @@
       ]
     },
     {
-      "id": "5b9480c8de4f161f",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
+      "id": "35c9ea4eb02c342e",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+      "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
       "author": null,
-      "published_at": "2026-12-29T20:14:50+00:00",
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "f553db49e3bdd418",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
+      "title": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "3a689a93df1b6eaa",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
       "topics": [
         "markets-india"
       ]
@@ -1091,6 +1203,19 @@
       ]
     },
     {
+      "id": "22343ebeed78d865",
+      "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+      "title": "Corn and soybean futures dip as dollar firms, crude sags",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-30T19:20:44+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "8c83f2770f63edd9",
       "url": "https://abnormalreturns.com/2026/12/29/tuesday-links-explanatory-variables/",
       "title": "Tuesday links: explanatory variables",
@@ -1101,6 +1226,71 @@
       "topics": [
         "markets-us"
       ]
+    },
+    {
+      "id": "4aaacb039a07223d",
+      "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
+      "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-30T18:45:51+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f87bfa9815963022",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "title": "Fonts can do WHAT?",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "techiavellian.com via atmosx",
+      "published_at": "2026-12-30T17:38:27+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "c8dd3839a623f144",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "projectzero.google via madsmtm",
+      "published_at": "2026-12-30T17:33:10+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "7fb0c86521286049",
+      "url": "https://www.business-standard.com/markets/news/f-o-debut-buyback-limbo-drag-cupid-patanjali-foods-shares-down-23-126123000995_1.html",
+      "title": "F&O debut, buyback limbo drag Cupid, Patanjali Foods shares down 23%",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-30T17:21:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "79ab9d717c5a04be",
+      "url": "https://www.business-standard.com/markets/ipo/sagar-defence-stock-wipes-out-listing-gains-ends-nearly-1-lower-126123000859_1.html",
+      "title": "Sagar Defence stock wipes out listing gains, ends nearly 1% lower",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-30T17:19:03+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "2a3e3ec9281f1219",
@@ -1115,266 +1305,102 @@
       ]
     },
     {
-      "id": "e245e831449460b5",
-      "url": "https://lwn.net/Articles/1113887/",
-      "title": "[$] In-place memory conversion for confidential VMs",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-29T14:20:37+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "7ebfac5ac176d7c1",
-      "url": "https://lwn.net/Articles/1116900/",
-      "title": "Security updates for Tuesday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-29T14:10:09+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c39e583f3bd816d8",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
-      "title": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:46:54+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "fe6ff779f75f24a4",
-      "url": "https://www.livemint.com/market/stock-market-news/india-stock-market-winners-losers-in-2026-11798612225566.html",
-      "title": "Investors seek new winners in India as blue-chip bets unravel",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:43:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8fb213aa6bebbbc8",
-      "url": "https://www.livemint.com/market/stock-market-news/sun-tv-network-share-price-surges-7-stock-still-down-15-in-a-month-can-bulls-regain-control-what-lies-ahead-11798610462505.html",
-      "title": "Sun TV Network share price surges 7%; stock still down 15% in a month | Can bulls regain control? What lies ahead?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:41:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6cbcf37531844852",
-      "url": "https://pentester.ca/blog/troomi",
-      "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "pentester.ca via nogweii",
-      "published_at": "2026-12-30T06:40:17+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "eef27f561b7568f7",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece",
-      "title": "Sensex today | Stock Market Live: Markets erase morning gains, trade flat; BSE, Shriram Finance top losers",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:39:09+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "5e3fd3a504b2a848",
-      "url": "https://www.thehindubusinessline.com/markets/ipos-must-fund-business-growth-not-merely-pare-debt-sebi-chief/article71871284.ece",
-      "title": "IPOs must fund business growth, not merely pare debt: SEBI chief",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:37:51+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6daa5a54e58f3dc1",
-      "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece",
-      "title": "IPO Listing LIVE: Supreet Chemicals, Sagar Defence, Krishna Buildspace Shares Debut at Premium",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:34:18+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0889cd289ab09407",
-      "url": "https://www.business-standard.com/markets/news/lower-circuits-hfcl-sterlite-tfcil-sri-lotus-hubtown-tank-up-to-20-126123000339_1.html",
-      "title": "Lower circuits: HFCL, Sterlite, TFCIL, Sri Lotus, Hubtown tank up to 20%",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:22:16+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "116769a9aa2c3c45",
-      "url": "https://www.business-standard.com/markets/news/bandhan-bank-shares-rebound-2-as-lender-reports-no-operational-impact-126123000340_1.html",
-      "title": "Bandhan Bank shares surge over 5% after removal from F&O ban list",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-30T06:12:40+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3c8cc783c94dd65b",
-      "url": "https://www.business-standard.com/markets/news/physicswallah-stock-spikes-5-on-pact-with-up-govt-for-19-acre-noida-campus-126123000292_1.html",
-      "title": "Physicswallah stock spikes 5% on pact with UP govt for 19-acre Noida campus",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-30T05:44:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3c5754ee9e07c822",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
-      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-30T05:10:26+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f1a9cce8aa8b665a",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
-      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-30T03:47:31+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8063d5f564ed0960",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
-      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-30T03:38:48+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "7ab920b4c6830913",
-      "url": "https://boppreh.com/strings",
-      "title": "String operations are evil (2025)",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "boppreh.com via seb",
-      "published_at": "2026-12-30T03:20:37+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "ce72c5aca89bd396",
-      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
-      "title": "File descriptors with strings attached",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "lwn.net via vinipsmaker",
-      "published_at": "2026-12-30T02:08:21+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "d0a39f403ef0c5db",
-      "url": "https://lwn.net/Articles/1116771/",
-      "title": "A pause for man-pages maintenance",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "corbet",
-      "published_at": "2026-12-28T20:09:02+00:00",
-      "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "6095a3b70613f7bc",
-      "url": "https://abnormalreturns.com/2026/12/28/monday-links-outsourcing-all-decisions/",
-      "title": "Monday links: outsourcing all decisions",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-28T18:46:24+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "59acb723d8695c5f",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "title": "Why is everyone making the same game?",
+      "id": "14b6e0c5af3e65e4",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "Ladybird is now available for Windows",
       "source_id": "hacker-news-300",
       "source_name": "Hacker News (300+ points)",
-      "author": "chungusman",
-      "published_at": "2026-12-29T22:09:08+00:00",
+      "author": "frabjoused",
+      "published_at": "2026-12-30T16:50:14+00:00",
       "topics": [
         "open-source",
         "ai-ml"
       ]
+    },
+    {
+      "id": "6bd07ac3b417d39a",
+      "url": "https://www.thehindubusinessline.com/markets/2026-sebi-loosens-the-reins-for-easier-business/article71873304.ece",
+      "title": "2026: SEBI loosens the reins for easier business",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-30T16:38:46+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "28164b2aad8fdf2c",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "jonathanhuang",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "f20911c43016d9c9",
+      "url": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
+      "title": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-30T16:13:56+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "15d0de84236a8e3f",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "source_id": "github-blog",
+      "source_name": "The GitHub Blog",
+      "author": "Natalie Guevara",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
     }
   ],
   "long_reads": [
+    {
+      "id": "2fe1c20379334ee3",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published_at": "2026-12-30T16:11:37+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "Before we start: I had planned to log off for the year, but then remembered there is still one episode of the podcast waiting to be published(!).",
+      "read_minutes": 12,
+      "paywall": "metered"
+    },
+    {
+      "id": "080309a1f47bfcca",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on…",
+      "read_minutes": 46,
+      "paywall": "metered"
+    },
     {
       "id": "ba6765d389e848b1",
       "url": "https://freefincal.com/a-letter-from-the-you-of-2050/",
@@ -1464,66 +1490,50 @@
       "opening_line": "One of the viral music hits of 2026 was an AI-generated song.",
       "read_minutes": 9,
       "paywall": "metered"
-    },
-    {
-      "id": "c09864518a20bfe8",
-      "url": "https://freefincal.com/handpicked-list-of-mutual-funds-jan-mar-2027-plumbline/",
-      "title": "Handpicked List of Mutual Funds Jan-Mar 2027 (PlumbLine)",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-28T00:30:53+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "These are the freefincal handpicked mutual funds. New and experienced investors can use it based on their specific needs.",
-      "read_minutes": 6
-    },
-    {
-      "id": "dc08eefd188398fa",
-      "url": "https://latent.space/p/goodfire-2/",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "Latent.Space",
-      "published_at": "2026-12-26T23:44:20+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
-      "read_minutes": 3,
-      "paywall": "metered"
     }
   ],
   "books": [
     {
-      "id": "764076f846fe7be2",
-      "url": "https://scroll.in/article/1097827/who-is-a-good-hindu-in-your-film-bengali-movie-kalponik-awaits-certificate-for-over-20-months",
-      "title": "‘Who is a good Hindu in your film?’: Bengali movie ‘Kalponik’ awaits certificate for over 20 months",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-30T06:59:44+00:00",
+      "id": "cdcee964d1280027",
+      "url": "https://jankipul.com/kumari-rohini-on-anamikas-novel.html",
+      "title": "दूर देश के परिन्दे: इतिहास में मनुष्यता के बचे हुए निशान",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-30T02:36:00+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "For over 20 months, the Bengali film Kalponik has been awaiting certification by the Central Board of Film Certification so that it can be released in India.",
+      "opening_line": "इस साल आये उपन्यासों में साल के अंत तक जो उपन्यास बार बार याद आता रहा वह अनामिका का उपन्यास ‘दूर देश के परिन्दे’ है। हिंसा, भेदभाव के इस दौर में अनामिका अपने उपन्यासों में मेलज़ोल के सूत्र ढूँढती दिखाई देती हैं। पहले ‘आईनासाज़’, फिर ‘तृण धरि ओट’ और अब ‘दूर देश के परिन्दे’।…",
+      "read_minutes": 12
+    },
+    {
+      "id": "d68e1d42af572735",
+      "url": "https://scroll.in/article/1098108/bjp-cornered-72-of-political-donations-last-year-even-as-inflows-fell-by-60",
+      "title": "BJP cornered 72% of political donations last year, even as inflows fell by 60%",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-30T19:47:08+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The Bharatiya Janata Party received Rs 2,414 crore in political donations in 2025-’26, a drop of about 60% from Rs 6,125 crore in 2024-’25, according to disclosures filed with the Election Commission of India.",
       "read_minutes": 5
     },
     {
-      "id": "9984eee80786709b",
-      "url": "https://scroll.in/article/1098077/why-the-custodial-killing-of-a-truck-driver-has-sparked-solidarity-protests-in-bengal",
-      "title": "Why the custodial killing of a truck driver has sparked solidarity protests in Bengal",
+      "id": "18cb05e434bc770d",
+      "url": "https://scroll.in/article/1098090/how-self-absorbed-gen-z-protestors-beat-big-media-in-the-communication-game-in-2026",
+      "title": "How self-absorbed Gen Z protestors beat Big Media in the communications game in 2026",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-30T06:59:44+00:00",
+      "published_at": "2026-12-30T19:47:08+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Debashish Gayen, 42, has been in the transport business for over two decades.",
-      "read_minutes": 6
+      "opening_line": "Running a media school in India has always been a demanding experience, but 2026 was especially interesting: it was the year a generation that had been typecast as being apathetic actually seemed to be engaging with the world.",
+      "read_minutes": 5
     },
     {
       "id": "7be4b242b2814a48",
@@ -1554,18 +1564,18 @@
       "read_minutes": 2
     },
     {
-      "id": "a6a5bef5cd80468e",
-      "url": "https://jankipul.com/a-short-story-of-amber-pandey.html",
-      "title": "अम्बर पाण्डेय की कहानी ‘चौबीस हज़ार का बॉबकट’",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-28T03:39:44+00:00",
+      "id": "69dee5d56da96b8b",
+      "url": "https://www.hindustantimes.com/books/report-valley-of-words-festival-2026-101798642037369.html",
+      "title": "Report: Valley of Words festival 2026",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-30T14:47:17+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "समकालीन कथाकारों में भाषा, कथानक को लेकर जितने प्रयोग अम्बर पाण्डेय ने किए हैं शायद ही किसी लेखक ने किए हैं- जैसे उनकी यह कहानी। आप स्वयं पढ़कर देखिए- मॉडरेटर",
-      "read_minutes": 55
+      "opening_line": "Held at ITC Madhuban, Dehradun, the two-day Valley of Words (VoW) festival, that celebrated its tenth edition this year, was inaugurated by the Chief Minister of Arunachal Pradesh, Pema Khandu, on November 27.",
+      "read_minutes": 5
     },
     {
       "id": "f257766a4589332d",
@@ -1633,20 +1643,6 @@
         "books-publishing"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "eac6946f2c8c7c81",
-      "url": "https://www.hindustantimes.com/books/ishani-banerjee-the-only-way-to-write-is-to-write-101798454193565.html",
-      "title": "Ishani Banerjee: “The only way to write is to write”",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-28T10:36:33+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "It was in Jamshedpur, growing up in small row house quarters provided by Tata Steel.",
-      "read_minutes": 10
     },
     {
       "id": "b836cf90d8ff4186",
@@ -1819,6 +1815,6 @@
   "failing_sources": [
     "shaadi-salary-stability",
     "iit-prof-musings",
-    "chasing-curiosity"
+    "svara"
   ]
 }
