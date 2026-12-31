@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-30T19:50:19+00:00",
+  "generated_at": "2026-12-31T07:06:14+00:00",
   "following": [
+    {
+      "id": "09a1da5c9c5bc68c",
+      "url": "https://www.s-anand.net/blog/my-year-in-2026/",
+      "title": "My Year in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Here’s the report card for my 2026 goals bingo.",
+      "read_minutes": 1
+    },
     {
       "id": "ab0b5efb7f9700b9",
       "url": "https://thottingal.in/blog/2026/12/30/cocolata/",
@@ -988,6 +1003,42 @@
   ],
   "new": [
     {
+      "id": "bf0ea6e554b5bb63",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "b3ea2274a264f046",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
+      "title": "Underwriting Auction for sale of Government Securities for &#8377;36,000 crore on January 01, 2027",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "bba691bd540c1633",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+      "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
       "id": "739fd312b28ed016",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "title": "Quoting Helen Toner",
@@ -999,54 +1050,6 @@
         "ai-ml",
         "python-devtools",
         "open-source"
-      ]
-    },
-    {
-      "id": "0b54eae69e92a599",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
-      "title": "RBI releases the Financial Stability Report, December 2026",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "328584bbaf18cf0c",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
-      "title": "Treasury Bills: Full Auction Result",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "881a168f1d6528ed",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "source_id": "rbi-press",
-      "source_name": "RBI press releases",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "8fae97a2f64f62a7",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "source_id": "federal-reserve",
-      "source_name": "Federal Reserve press releases",
-      "author": null,
-      "published_at": "2026-12-30T19:00:00+00:00",
-      "topics": [
-        "markets-us"
       ]
     },
     {
@@ -1075,6 +1078,18 @@
         "ai-ml",
         "python-devtools",
         "open-source"
+      ]
+    },
+    {
+      "id": "8fae97a2f64f62a7",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source_id": "federal-reserve",
+      "source_name": "Federal Reserve press releases",
+      "author": null,
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "topics": [
+        "markets-us"
       ]
     },
     {
@@ -1142,6 +1157,172 @@
       ]
     },
     {
+      "id": "d3d157fde2a68426",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "558856e3d4328a1d",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+      "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "8bb8905071a48c91",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "890d85ed56481197",
+      "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
+      "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:51:25+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "9bcc61532d01489d",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-review-stt-hike-cas-change-in-weekly-expiries-what-changed-for-investors-11798697387395.html",
+      "title": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:32:08+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "de37b11feb382b36",
+      "url": "https://www.business-standard.com/markets/news/paytm-pine-labs-mobikwik-virat-jagad-decodes-charts-of-fintech-stocks-126123100309_1.html",
+      "title": "Paytm, Pine Labs, Mobikwik: Virat Jagad decodes charts of fintech stocks",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:24:21+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ebc932e16c50290d",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+      "title": "Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:22:36+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "7bad87385dfbea67",
+      "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
+      "title": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:21:54+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "516088486eedbd25",
+      "url": "https://www.business-standard.com/markets/news/gallantt-ispat-jumps-over-7-after-selection-for-coal-gasification-scheme-126123100294_1.html",
+      "title": "Gallantt Ispat jumps over 7% after selection for coal gasification scheme",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:13:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "ea56f1f553a839dd",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
+      "title": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:07:11+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a7753b0286cc37a2",
+      "url": "https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html",
+      "title": "SAIL vs Vedanta Iron &amp; Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T06:06:44+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "fd167d8b066868ab",
+      "url": "https://www.business-standard.com/markets/news/india-among-most-active-ipo-markets-fundraising-may-hit-4-trn-pantamoth-126123100271_1.html",
+      "title": "India among buzziest IPO mkts; fundraising may hit ₹4 trn in '27: Pantomath",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-31T05:59:59+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "62512a16e8173f6a",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+      "title": "Meta stock outlook: What should investors watch next?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-31T05:52:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "7788090b4215007b",
       "url": "https://awealthofcommonsense.com/2026/12/an-average-year-in-the-stock-market/",
       "title": "An Average Year in the Stock Market?",
@@ -1155,215 +1336,52 @@
       ]
     },
     {
-      "id": "35c9ea4eb02c342e",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
-      "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
+      "id": "9e50433103cb57e2",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+      "title": "India bonds buckle on last day of worst year in four",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "f553db49e3bdd418",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
-      "title": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "3a689a93df1b6eaa",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
-      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "3bbc8e24ac684060",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "source_id": "federal-reserve",
-      "source_name": "Federal Reserve press releases",
-      "author": null,
-      "published_at": "2026-12-29T19:00:00+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "22343ebeed78d865",
-      "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-      "title": "Corn and soybean futures dip as dollar firms, crude sags",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-30T19:20:44+00:00",
+      "published_at": "2026-12-31T05:44:38+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "8c83f2770f63edd9",
-      "url": "https://abnormalreturns.com/2026/12/29/tuesday-links-explanatory-variables/",
-      "title": "Tuesday links: explanatory variables",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-29T18:08:32+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "4aaacb039a07223d",
-      "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
-      "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
+      "id": "798eff7ecf129122",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-30T18:45:51+00:00",
+      "published_at": "2026-12-31T05:43:48+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "f87bfa9815963022",
-      "url": "https://techiavellian.com/fonts-can-do-what/",
-      "title": "Fonts can do WHAT?",
+      "id": "f91c29dc567b3718",
+      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+      "title": "Multistep Machines",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "techiavellian.com via atmosx",
-      "published_at": "2026-12-30T17:38:27+00:00",
+      "author": "blog.cofree.coffee by solomon",
+      "published_at": "2026-12-31T03:00:43+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "c8dd3839a623f144",
-      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
-      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "id": "c1f48aa8fbaf400b",
+      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "projectzero.google via madsmtm",
-      "published_at": "2026-12-30T17:33:10+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "7fb0c86521286049",
-      "url": "https://www.business-standard.com/markets/news/f-o-debut-buyback-limbo-drag-cupid-patanjali-foods-shares-down-23-126123000995_1.html",
-      "title": "F&O debut, buyback limbo drag Cupid, Patanjali Foods shares down 23%",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-30T17:21:33+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "79ab9d717c5a04be",
-      "url": "https://www.business-standard.com/markets/ipo/sagar-defence-stock-wipes-out-listing-gains-ends-nearly-1-lower-126123000859_1.html",
-      "title": "Sagar Defence stock wipes out listing gains, ends nearly 1% lower",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-30T17:19:03+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2a3e3ec9281f1219",
-      "url": "https://abnormalreturns.com/2026/12/29/research-links-generic-factors/",
-      "title": "Research links: generic factors",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-29T14:41:17+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "14b6e0c5af3e65e4",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "title": "Ladybird is now available for Windows",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "frabjoused",
-      "published_at": "2026-12-30T16:50:14+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "6bd07ac3b417d39a",
-      "url": "https://www.thehindubusinessline.com/markets/2026-sebi-loosens-the-reins-for-easier-business/article71873304.ece",
-      "title": "2026: SEBI loosens the reins for easier business",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-30T16:38:46+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "28164b2aad8fdf2c",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "jonathanhuang",
-      "published_at": "2026-12-30T16:38:29+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "f20911c43016d9c9",
-      "url": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
-      "title": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-30T16:13:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "15d0de84236a8e3f",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "source_id": "github-blog",
-      "source_name": "The GitHub Blog",
-      "author": "Natalie Guevara",
-      "published_at": "2026-12-30T16:00:00+00:00",
+      "author": "alexalejandre.com by veqq",
+      "published_at": "2026-12-31T02:27:41+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -1371,6 +1389,36 @@
     }
   ],
   "long_reads": [
+    {
+      "id": "6304fdb78a9cc9b4",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers.",
+      "read_minutes": 43,
+      "paywall": "metered"
+    },
+    {
+      "id": "64911b6546c7f297",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "Basil Chatha",
+      "published_at": "2026-12-30T22:45:31+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Commure’s AI agents now write and send 70% of insurance appeals.",
+      "read_minutes": 99,
+      "paywall": "metered"
+    },
     {
       "id": "2fe1c20379334ee3",
       "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
@@ -1447,21 +1495,6 @@
       "read_minutes": 3
     },
     {
-      "id": "dad9b0993898ee2e",
-      "url": "https://latent.space/p/ainews-declaude/",
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "swyx .ai",
-      "published_at": "2026-12-29T06:27:20+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud…",
-      "read_minutes": 33,
-      "paywall": "metered"
-    },
-    {
       "id": "282329c8974dbd1e",
       "url": "https://freefincal.com/how-to-invest-rs-5-crores-safely-for-retirement/",
       "title": "How to invest Rs. 5 Crores safely for retirement?",
@@ -1475,24 +1508,37 @@
       ],
       "opening_line": "Last Updated on December 29, 2026 at 8:54 am",
       "read_minutes": 3
-    },
-    {
-      "id": "fff727cedf625ce6",
-      "url": "https://latent.space/p/ai-media-2026/",
-      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "author": "Meg Tanaka",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "topics": [
-        "ai-ml"
-      ],
-      "opening_line": "One of the viral music hits of 2026 was an AI-generated song.",
-      "read_minutes": 9,
-      "paywall": "metered"
     }
   ],
   "books": [
+    {
+      "id": "19ce96fd2e1a9d09",
+      "url": "https://scroll.in/article/1098094/translation-challenges-the-writer-is-not-translating-a-poem-but-preparing-it-for-voice",
+      "title": "Translation challenges: ‘The writer is not translating a poem, but preparing it for voice’",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "We began with what seemed like a simple question: What does it mean to translate a Tamil poem into English?",
+      "read_minutes": 9
+    },
+    {
+      "id": "f168a37c4797973c",
+      "url": "https://scroll.in/article/1097367/a-new-book-shows-how-recreational-quizzing-for-children-became-aspirational-for-middle-class-indians",
+      "title": "A new book shows how recreational quizzing for children became aspirational for middle-class Indians",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2026-12-31T07:04:40+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Derek O’Brien was one of the earliest quizmasters to turn quizzing into a commercially viable profession.",
+      "read_minutes": 5
+    },
     {
       "id": "cdcee964d1280027",
       "url": "https://jankipul.com/kumari-rohini-on-anamikas-novel.html",
@@ -1508,32 +1554,17 @@
       "read_minutes": 12
     },
     {
-      "id": "d68e1d42af572735",
-      "url": "https://scroll.in/article/1098108/bjp-cornered-72-of-political-donations-last-year-even-as-inflows-fell-by-60",
-      "title": "BJP cornered 72% of political donations last year, even as inflows fell by 60%",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
+      "id": "70f423a78c72f16d",
+      "url": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece",
+      "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
       "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
+      "published_at": "2026-12-31T03:48:59+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "The Bharatiya Janata Party received Rs 2,414 crore in political donations in 2025-’26, a drop of about 60% from Rs 6,125 crore in 2024-’25, according to disclosures filed with the Election Commission of India.",
-      "read_minutes": 5
-    },
-    {
-      "id": "18cb05e434bc770d",
-      "url": "https://scroll.in/article/1098090/how-self-absorbed-gen-z-protestors-beat-big-media-in-the-communication-game-in-2026",
-      "title": "How self-absorbed Gen Z protestors beat Big Media in the communications game in 2026",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2026-12-30T19:47:08+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Running a media school in India has always been a demanding experience, but 2026 was especially interesting: it was the year a generation that had been typecast as being apathetic actually seemed to be engaging with the world.",
-      "read_minutes": 5
+      "paywall": "metered"
     },
     {
       "id": "7be4b242b2814a48",
@@ -1564,20 +1595,6 @@
       "read_minutes": 2
     },
     {
-      "id": "69dee5d56da96b8b",
-      "url": "https://www.hindustantimes.com/books/report-valley-of-words-festival-2026-101798642037369.html",
-      "title": "Report: Valley of Words festival 2026",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-30T14:47:17+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Held at ITC Madhuban, Dehradun, the two-day Valley of Words (VoW) festival, that celebrated its tenth edition this year, was inaugurated by the Chief Minister of Arunachal Pradesh, Pema Khandu, on November 27.",
-      "read_minutes": 5
-    },
-    {
       "id": "f257766a4589332d",
       "url": "https://kitaab.org/2026/12/28/book-excerpt-the-long-night-stories-by-sushant-dhar/",
       "title": "Book Excerpt: The Long Night- Stories by Sushant Dhar",
@@ -1589,6 +1606,20 @@
         "books-publishing"
       ],
       "opening_line": "An exclusive excerpt from The Long Night: Stories by Sushant Dhar (2026), a short story collection that explores the absurdity of human existence through the interwoven themes of time, memory, and dreams.",
+      "read_minutes": 5
+    },
+    {
+      "id": "69dee5d56da96b8b",
+      "url": "https://www.hindustantimes.com/books/report-valley-of-words-festival-2026-101798642037369.html",
+      "title": "Report: Valley of Words festival 2026",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2026-12-30T14:47:17+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Held at ITC Madhuban, Dehradun, the two-day Valley of Words (VoW) festival, that celebrated its tenth edition this year, was inaugurated by the Chief Minister of Arunachal Pradesh, Pema Khandu, on November 27.",
       "read_minutes": 5
     },
     {
@@ -1643,178 +1674,165 @@
         "books-publishing"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "b836cf90d8ff4186",
-      "url": "https://indianexpress.com/article/books-and-literature/blf-book-awards-2027-vikram-seth-avni-doshi-jerry-pinto-longlist-11023520/",
-      "title": "BLF Book Awards 2027: Vikram Seth, Avni Doshi, Jerry Pinto on longlist",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": null,
-      "published_at": "2026-12-28T03:42:31+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "The Banaras Lit Fest (BLF) has announced the longlists for the third edition of its Book Awards, naming 80 titles across eight categories in English and Hindi.",
-      "read_minutes": 6
     }
   ],
   "papers": [
     {
-      "id": "a81f2b023f0f6663",
-      "url": "https://arxiv.org/abs/2612.46020",
-      "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+      "id": "7c9c33fcb33a840c",
+      "url": "https://arxiv.org/abs/2612.48804",
+      "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Mika\\\"el A. Mousse",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Mohana Ramnath, Srividhya Asuvathraman, Jyotiraditya Cheemakurthi, Avisha Das",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech.",
+      "preprint": true
+    },
+    {
+      "id": "2543850eb3a805e3",
+      "url": "https://arxiv.org/abs/2612.48813",
+      "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code.",
+      "preprint": true
+    },
+    {
+      "id": "1feb98b0b04bef79",
+      "url": "https://arxiv.org/abs/2612.47343",
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Xiutian Zhao, Zihan Zhang, Luqi Sun, Shreeram Suresh Chandra, Siqing Qin, Bj\\\"orn Schuller, Berrak Sisman",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten.",
+      "opening_line": "Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood.",
       "preprint": true
     },
     {
-      "id": "f29bec329f5db7a7",
-      "url": "https://arxiv.org/abs/2612.46332",
-      "title": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
+      "id": "72d696a46c3d98e2",
+      "url": "https://arxiv.org/abs/2612.47781",
+      "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Jumana Alsubhi, Ahmed Alhusayni, Abdulrahman Gharawi, Israa Hamdine, Ibrahim Aldailami, Ahmad Shabana",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Yilin Chen, Mingan Lin, Xiaoyi Wang, Kaiquan Chen, Yue Ma, Moyang Qin, Jianyong Wang, Guannan Ma, Zili Huang, Jia Fu, Hailei Yan, Tianyu Qi, Wenze Zhang, Zeao Tu, Fan Yang, Lu Fan, Zenan Zhou, Xu Yang",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "End-to-end spoken language models have demonstrated significant advances in speech understanding and generation.",
+      "opening_line": "Despite recent advances in audio large language models, reliable tool use in real-world environments remains challenging.",
       "preprint": true
     },
     {
-      "id": "dfefc4d07dec6dc5",
-      "url": "https://arxiv.org/abs/2612.46343",
-      "title": "BanglaGram: A Large-Scale Machine-Checked Resource for Bengali Grammar in Lean 4",
+      "id": "1c8b2b999e55157e",
+      "url": "https://arxiv.org/abs/2612.47898",
+      "title": "NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Mohd. Ruhul Ameen",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "indic-malayalam"
-      ],
-      "opening_line": "A proof can establish a property of a Bengali word form while leaving its grammatical restrictions unspecified.",
-      "preprint": true
-    },
-    {
-      "id": "f60450772467afc2",
-      "url": "https://arxiv.org/abs/2612.46787",
-      "title": "Darija-IFEval: A Human-Reviewed Benchmark for Instruction Following in Moroccan Arabic",
-      "source_id": "arxiv-cs-cl",
-      "source_name": "arXiv cs.CL",
-      "author": "Hamza Fatnaoui",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Minki Hong",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "We present Darija-IFEval, a human-reviewed adaptation of English IFEval for Moroccan Arabic.",
+      "opening_line": "Generating culturally faithful social-norm dialogues and agents that adapt across changing contexts remains difficult.",
       "preprint": true
     },
     {
-      "id": "09462247ee65ac72",
-      "url": "https://arxiv.org/abs/2612.46969",
-      "title": "AfriCC: A Community-Seeded, Quality-Filtered Common Crawl Corpus for 254 African Languages",
+      "id": "8e1ab245261d787b",
+      "url": "https://arxiv.org/abs/2612.48413",
+      "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Idris Abdulmumin, Atnafu Lambebo Tonja, Shamsuddeen Hassan Muhammad, Seid Muhie Yimam, Faisal Muhammad Adam, Xuanli He, Verrah Otiende, Emmanuel Rassou, Yusuf Aliyu, Yasmin Moslem, Ayodele Awokoya, Ta",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Yanzhang Wang, Junchi Yao, Yi Xu, Lijie Hu",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Most African languages have little or no text in web corpora.",
+      "opening_line": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error.",
       "preprint": true
     },
     {
-      "id": "182d841de2beff64",
-      "url": "https://arxiv.org/abs/2612.45736",
-      "title": "TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming",
+      "id": "23e7b01a4a40e187",
+      "url": "https://arxiv.org/abs/2612.48807",
+      "title": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Yingzhe Ma, Yuzhe Liang, Qixi Zheng, Haina Zhu, Kangwen Zhou, Jianwei Yu, Xie Chen",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Shuxin Zhuang, Wenpeng Zhang, Changyi Ma, Runsheng Yu",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Bilingual singing voice conversion (SVC) must disentangle phonetic content, melody, and speaker identity under extreme vocal prosody.",
+      "opening_line": "Full-duplex spoken dialogue models enable natural, real-time interaction but still struggle with complex reasoning tasks.",
       "preprint": true
     },
     {
-      "id": "3f16ba50eeda3632",
-      "url": "https://arxiv.org/abs/2612.46087",
-      "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+      "id": "2c63dfdc2bb4ff97",
+      "url": "https://arxiv.org/abs/2612.48866",
+      "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Zachery M. Fogg (University of California, Davis - Department of Neurological Surgery), Nicholas S. Card (University of California, Davis - Department of Neurological Surgery), Jeremy D. Yeaton (Unive",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Ibrahim Said Ahmad, Youssef Mohamed, Idris Abdulmumin, Shamsuddeen Hassan Muhammad",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Many people with language disorders, including poststroke aphasia, are unlikely to benefit from neuroprostheses that decode only speech-motor neural correlates.",
+      "opening_line": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same feelings in every culture.",
       "preprint": true
     },
     {
-      "id": "671434a571f06c11",
-      "url": "https://arxiv.org/abs/2612.46430",
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "id": "93b7e880642bb6d5",
+      "url": "https://arxiv.org/abs/2612.48342",
+      "title": "Debiasing Text Representations with Modular Latent-Space Operations",
       "source_id": "arxiv-cs-cl",
       "source_name": "arXiv cs.CL",
-      "author": "Kuang Wang, Yunxin Li, Zhaokai Sun, Zhenyu Liu, Yitian Rong, Longteng Zhao, Taihua Chen, Xuanyu Zhang, Yunrong Ma, Shuhan Zhang, Zhengjun Yue, Baotian Hu, Min Zhang, Haizhou Li",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Leonhard Kestel, Philip Boustani, Ludwig Bothmann, Christoph Kern",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently.",
+      "opening_line": "Many pre-processing techniques for structured data carry conceptual meaning: they mitigate bias, preserve privacy, or estimate how an observation would look if one of its variables were changed.",
       "preprint": true
     },
     {
-      "id": "36aaefb88529e802",
-      "url": "https://arxiv.org/abs/2612.45749",
-      "title": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications",
+      "id": "2b8ef5137a4fcf08",
+      "url": "https://arxiv.org/abs/2612.47778",
+      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
       "source_id": "arxiv-cs-lg",
       "source_name": "arXiv cs.LG",
-      "author": "Liuyuan Jiang, Zhen Qin, Peiyao Xiao, Zhiyao Zhang, Lisha Chen, Tianyi Chen, Chaosheng Dong, Kaiyi Ji, Jia Liu",
-      "published_at": "2026-12-30T05:00:00+00:00",
+      "author": "Jinwoo Jung, DongHoon Lim, Joon-Hyuk Chang, Defang Chen",
+      "published_at": "2026-12-31T05:00:00+00:00",
       "topics": [
         "ai-ml",
         "speech-audio"
       ],
-      "opening_line": "Many machine learning systems must satisfy competing objectives.",
-      "preprint": true
-    },
-    {
-      "id": "cb9825f1c7fe64fc",
-      "url": "https://arxiv.org/abs/2612.46933",
-      "title": "Neural Network Programming Across Architectures and Modalities",
-      "source_id": "arxiv-cs-lg",
-      "source_name": "arXiv cs.LG",
-      "author": "Mohan Liu",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "topics": [
-        "ai-ml",
-        "speech-audio"
-      ],
-      "opening_line": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming.",
+      "opening_line": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality.",
       "preprint": true
     }
   ],
   "source_count": 102,
   "failing_sources": [
     "shaadi-salary-stability",
-    "iit-prof-musings",
-    "svara"
+    "iit-prof-musings"
   ]
 }
