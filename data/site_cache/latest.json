@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T07:06:14+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T20:04:10+00:00",
   "following": [
     {
       "id": "09a1da5c9c5bc68c",
@@ -1003,40 +1003,90 @@
   ],
   "new": [
     {
-      "id": "bf0ea6e554b5bb63",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+      "id": "cd73a5f999979184",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
+      "published_at": "2026-12-31T20:01:51+00:00",
       "topics": [
         "markets-india"
       ]
     },
     {
-      "id": "b3ea2274a264f046",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
-      "title": "Underwriting Auction for sale of Government Securities for &#8377;36,000 crore on January 01, 2027",
+      "id": "58834320b1fd9b23",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+      "title": "Auction of Government of India Dated Securities",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
+      "published_at": "2026-12-31T20:01:51+00:00",
       "topics": [
         "markets-india"
       ]
     },
     {
-      "id": "bba691bd540c1633",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
-      "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+      "id": "9c8538fde873d68d",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+      "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
       "source_id": "rbi-press",
       "source_name": "RBI press releases",
       "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
+      "published_at": "2026-12-31T20:01:51+00:00",
       "topics": [
         "markets-india"
       ]
+    },
+    {
+      "id": "1179b5c727201d8f",
+      "url": "https://abnormalreturns.com/2026/12/31/thursday-links-a-chronic-debt-crisis/",
+      "title": "Thursday links: a chronic debt crisis",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-31T18:05:45+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "c2029f9d87a315da",
+      "url": "https://abnormalreturns.com/2026/12/31/longform-links-nutritional-math/",
+      "title": "Longform links: nutritional math",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-31T15:47:13+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "28c642d6e4e645bc",
+      "url": "https://lwn.net/Articles/1117144/",
+      "title": "Niri 26.12 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-31T14:17:58+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "d9278e653510ee83",
+      "url": "https://lwn.net/Articles/1117143/",
+      "title": "Security updates for Thursday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-31T14:03:58+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "739fd312b28ed016",
@@ -1081,6 +1131,68 @@
       ]
     },
     {
+      "id": "3f4d0c64bdc9f2ed",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+      "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "1d8379627db0d463",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "07cfda3cd54dd42d",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+      "title": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "2943f354250201cf",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "orlp.net via fanf",
+      "published_at": "2026-12-31T19:55:40+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "4a3129fbeae8465e",
+      "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html",
+      "title": "Dollar posts best year in a decade",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T19:53:47+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
       "id": "8fae97a2f64f62a7",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -1090,6 +1202,58 @@
       "published_at": "2026-12-30T19:00:00+00:00",
       "topics": [
         "markets-us"
+      ]
+    },
+    {
+      "id": "2319b2c66868a889",
+      "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T19:02:02+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "01f5700bde4c1184",
+      "url": "https://www.livemint.com/market/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-11798741950287.html",
+      "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2026-12-31T18:32:29+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "322fecac2ca6bcfb",
+      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+      "title": "Ruby 4.1 changes",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "rubyreferences.github.io via squadette",
+      "published_at": "2026-12-31T18:26:15+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "10c1d8010a8387cf",
+      "url": "https://bernsteinbear.com/blog/tiny-proof/",
+      "title": "Building a tiny proof checker",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "bernsteinbear.com via eatonphil",
+      "published_at": "2026-12-31T17:51:55+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
@@ -1106,28 +1270,80 @@
       "paywall": "metered"
     },
     {
-      "id": "8260c85e9e8a368a",
-      "url": "https://lwn.net/Articles/1117028/",
-      "title": "Three stable kernels for Wednesday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-30T13:59:55+00:00",
+      "id": "cf51ae6c2b086244",
+      "url": "https://awfulaitools.com/blog",
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "ajbt200128",
+      "published_at": "2026-12-31T17:22:05+00:00",
       "topics": [
-        "open-source"
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "13f57c7e2cef93f0",
+      "url": "https://www.business-standard.com/markets/news/sebi-notifies-tighter-tenure-norms-for-exchange-mds-interest-directors-126123101204_1.html",
+      "title": "Sebi notifies tighter tenure norms for exchange MDs, interest directors",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2026-12-31T16:55:54+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "1c569f26016a93ea",
-      "url": "https://lwn.net/Articles/1117027/",
-      "title": "Security updates for Wednesday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-30T13:50:41+00:00",
+      "id": "47c4a96b40832177",
+      "url": "https://www.thehindubusinessline.com/markets/baroda-bnp-paribas-mf-mops-up-828-cr-via-balanced-hybrid-nfo/article71876308.ece",
+      "title": "Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T16:52:01+00:00",
       "topics": [
-        "open-source"
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f06746bc6b8fc0ad",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
+      "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2026-12-31T16:43:31+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b2ef93395bab30c2",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece",
+      "title": "Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T16:37:55+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "fa90e28d34c856f1",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
+      "title": "Sensex, Nifty snap 10-year winning run",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2026-12-31T16:37:45+00:00",
+      "topics": [
+        "markets-india"
       ],
       "paywall": "metered"
     },
@@ -1157,238 +1373,34 @@
       ]
     },
     {
-      "id": "d3d157fde2a68426",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
-      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "558856e3d4328a1d",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
-      "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "8bb8905071a48c91",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
-      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
-      "topics": [
-        "markets-india"
-      ]
-    },
-    {
-      "id": "890d85ed56481197",
-      "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
-      "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:51:25+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "9bcc61532d01489d",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-review-stt-hike-cas-change-in-weekly-expiries-what-changed-for-investors-11798697387395.html",
-      "title": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:32:08+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "de37b11feb382b36",
-      "url": "https://www.business-standard.com/markets/news/paytm-pine-labs-mobikwik-virat-jagad-decodes-charts-of-fintech-stocks-126123100309_1.html",
-      "title": "Paytm, Pine Labs, Mobikwik: Virat Jagad decodes charts of fintech stocks",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:24:21+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ebc932e16c50290d",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
-      "title": "Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:22:36+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "7bad87385dfbea67",
-      "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
-      "title": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:21:54+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "516088486eedbd25",
-      "url": "https://www.business-standard.com/markets/news/gallantt-ispat-jumps-over-7-after-selection-for-coal-gasification-scheme-126123100294_1.html",
-      "title": "Gallantt Ispat jumps over 7% after selection for coal gasification scheme",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:13:24+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "ea56f1f553a839dd",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
-      "title": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:07:11+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "a7753b0286cc37a2",
-      "url": "https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html",
-      "title": "SAIL vs Vedanta Iron &amp; Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2026-12-31T06:06:44+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "fd167d8b066868ab",
-      "url": "https://www.business-standard.com/markets/news/india-among-most-active-ipo-markets-fundraising-may-hit-4-trn-pantamoth-126123100271_1.html",
-      "title": "India among buzziest IPO mkts; fundraising may hit ₹4 trn in '27: Pantomath",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2026-12-31T05:59:59+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "62512a16e8173f6a",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
-      "title": "Meta stock outlook: What should investors watch next?",
+      "id": "30ac5855843f2283",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "title": "Dollar may wrong-foot bears again in 2027, say investors",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-31T05:52:38+00:00",
+      "published_at": "2026-12-31T15:07:10+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
-    },
-    {
-      "id": "7788090b4215007b",
-      "url": "https://awealthofcommonsense.com/2026/12/an-average-year-in-the-stock-market/",
-      "title": "An Average Year in the Stock Market?",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-30T04:38:38+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "9e50433103cb57e2",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-      "title": "India bonds buckle on last day of worst year in four",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-31T05:44:38+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "798eff7ecf129122",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
-      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2026-12-31T05:43:48+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f91c29dc567b3718",
-      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
-      "title": "Multistep Machines",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "blog.cofree.coffee by solomon",
-      "published_at": "2026-12-31T03:00:43+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "c1f48aa8fbaf400b",
-      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
-      "title": "Introduction to Hyperdimensional Computing with Gistish",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "alexalejandre.com by veqq",
-      "published_at": "2026-12-31T02:27:41+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
     }
   ],
   "long_reads": [
+    {
+      "id": "1c49c8b3fb0eefbb",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "source_id": "sebastian-raschka",
+      "source_name": "Ahead of AI",
+      "author": "Sebastian Raschka, PhD",
+      "published_at": "2026-12-31T12:06:14+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress.",
+      "read_minutes": 53
+    },
     {
       "id": "6304fdb78a9cc9b4",
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
@@ -1493,51 +1505,63 @@
       ],
       "opening_line": "Opening a trading and demat account in India has become incredibly easy over the years.",
       "read_minutes": 3
-    },
-    {
-      "id": "282329c8974dbd1e",
-      "url": "https://freefincal.com/how-to-invest-rs-5-crores-safely-for-retirement/",
-      "title": "How to invest Rs. 5 Crores safely for retirement?",
-      "source_id": "freefincal",
-      "source_name": "freefincal",
-      "author": "M. Pattabiraman",
-      "published_at": "2026-12-29T00:30:31+00:00",
-      "topics": [
-        "markets-india",
-        "personal-finance"
-      ],
-      "opening_line": "Last Updated on December 29, 2026 at 8:54 am",
-      "read_minutes": 3
     }
   ],
   "books": [
     {
-      "id": "19ce96fd2e1a9d09",
-      "url": "https://scroll.in/article/1098094/translation-challenges-the-writer-is-not-translating-a-poem-but-preparing-it-for-voice",
-      "title": "Translation challenges: ‘The writer is not translating a poem, but preparing it for voice’",
+      "id": "74b5ead42ef5ad41",
+      "url": "https://scroll.in/article/1098083/the-earth-has-been-spinning-for-a-while-five-new-poems-for-the-new-year",
+      "title": "‘The earth has been spinning for a while’: Five new poems for the new year",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
+      "published_at": "2026-12-31T20:01:51+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "We began with what seemed like a simple question: What does it mean to translate a Tamil poem into English?",
-      "read_minutes": 9
+      "opening_line": "Your dal will not cook here. That excuse will not walk here.",
+      "read_minutes": 3
     },
     {
-      "id": "f168a37c4797973c",
-      "url": "https://scroll.in/article/1097367/a-new-book-shows-how-recreational-quizzing-for-children-became-aspirational-for-middle-class-indians",
-      "title": "A new book shows how recreational quizzing for children became aspirational for middle-class Indians",
+      "id": "6edc8af89819bd27",
+      "url": "https://scroll.in/article/1098025/a-reader-compiled-a-list-of-65-indian-language-books-translated-into-english-and-published-in-2026",
+      "title": "A reader compiled a list of 65 Indian language books translated into English and published in 2026",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2026-12-31T07:04:40+00:00",
+      "published_at": "2026-12-31T20:01:51+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Derek O’Brien was one of the earliest quizmasters to turn quizzing into a commercially viable profession.",
-      "read_minutes": 5
+      "opening_line": "Maharashtra: Karjat village votes 295-0 against Torrent Power project",
+      "read_minutes": 1
+    },
+    {
+      "id": "c138a544e7efe08f",
+      "url": "https://kitaab.org/2026/12/31/book-review-the-man-who-made-plants-write-a-collection-of-essays-by-j-c-bose/",
+      "title": "Book Review: The Man Who Made Plants Write- A collection of essays by J.C. Bose",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-31T10:35:48+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Shalini Gupta reviews The Man Who Made Plants Write: A collection of essays by J.C.",
+      "read_minutes": 6
+    },
+    {
+      "id": "2dad97354005c9d2",
+      "url": "https://www.thehindu.com/books/books-reviews/review-of-mammals-of-india-by-ajt-johnsingh-po-nameer/article71864800.ece",
+      "title": "Our kin in the jungle | Review of Mammals of India by A.J.T. Johnsingh, P.O. Nameer",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-31T08:58:12+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "cdcee964d1280027",
@@ -1595,32 +1619,42 @@
       "read_minutes": 2
     },
     {
-      "id": "f257766a4589332d",
-      "url": "https://kitaab.org/2026/12/28/book-excerpt-the-long-night-stories-by-sushant-dhar/",
-      "title": "Book Excerpt: The Long Night- Stories by Sushant Dhar",
-      "source_id": "kitaab",
-      "source_name": "Kitaab",
-      "author": "Editor_Kitaab",
-      "published_at": "2026-12-28T07:34:42+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "An exclusive excerpt from The Long Night: Stories by Sushant Dhar (2026), a short story collection that explores the absurdity of human existence through the interwoven themes of time, memory, and dreams.",
-      "read_minutes": 5
-    },
-    {
-      "id": "69dee5d56da96b8b",
-      "url": "https://www.hindustantimes.com/books/report-valley-of-words-festival-2026-101798642037369.html",
-      "title": "Report: Valley of Words festival 2026",
+      "id": "5205bd64dc1b6a22",
+      "url": "https://www.hindustantimes.com/books/book-to-screen-pride-and-prejudice-101798728741660.html",
+      "title": "Book to Screen: Pride and Prejudice",
       "source_id": "hindustan-times-books",
       "source_name": "Hindustan Times: Books",
       "author": null,
-      "published_at": "2026-12-30T14:47:17+00:00",
+      "published_at": "2026-12-31T14:52:21+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "Held at ITC Madhuban, Dehradun, the two-day Valley of Words (VoW) festival, that celebrated its tenth edition this year, was inaugurated by the Chief Minister of Arunachal Pradesh, Pema Khandu, on November 27.",
-      "read_minutes": 5
+      "opening_line": "It is a truth universally acknowledged that adapting classics can be tricky.",
+      "read_minutes": 7
+    },
+    {
+      "id": "f5357558392588e8",
+      "url": "https://indianexpress.com/article/books-and-literature/from-the-furphy-to-the-goncourt-major-literary-ai-scandals-plagued-2026-11028614/",
+      "title": "From the Furphy to the Goncourt: Major literary AI scandals plagued 2026",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2026-12-31T14:09:17+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "860f3b8178cc7fcb",
+      "url": "https://indianexpress.com/article/books-and-literature/alexander-ramachandra-guha-10-books-books-2026-11028282/",
+      "title": "From Alexander to Ramachandra Guha: 10 books that stood out in 2026",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Akriti Rana, Nimish Dubey",
+      "published_at": "2026-12-31T10:26:35+00:00",
+      "topics": [
+        "books-publishing"
+      ]
     },
     {
       "id": "3d6ffca656a22545",
@@ -1635,45 +1669,6 @@
       ],
       "opening_line": "Home » बनारस में छपा था, 1857 की क्रांति पर एक अंग्रेज़ी उपन्यास : विवेकानंद सिंह",
       "read_minutes": 9
-    },
-    {
-      "id": "07b1cded41f92cb9",
-      "url": "https://indianexpress.com/article/books-and-literature/history-of-the-world-told-through-50-murders-review-11025507/",
-      "title": "From ancient Athens to Olof Palme, a history of the world told through 50 murders",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Akriti Rana, Nimish Dubey",
-      "published_at": "2026-12-29T11:09:12+00:00",
-      "topics": [
-        "books-publishing"
-      ]
-    },
-    {
-      "id": "3cf09e2ba294bbe9",
-      "url": "https://www.hindustantimes.com/books/books-to-look-forward-to-in-2027-101798533776506.html",
-      "title": "Books to look forward to in 2027",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-29T08:42:56+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Few things cheer up a reader like the news of a fresh book from a favourite author.",
-      "read_minutes": 7
-    },
-    {
-      "id": "86fba6522e69ffa7",
-      "url": "https://www.thehindu.com/books/books-reviews/review-of-against-heritage-by-lily-kelting/article71813774.ece",
-      "title": "Past on a platter | Review of Against Heritage by Lily Kelting",
-      "source_id": "hindu-book-reviews",
-      "source_name": "The Hindu: Book reviews",
-      "author": null,
-      "published_at": "2026-12-25T05:42:19+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "paywall": "metered"
     }
   ],
   "papers": [
@@ -1832,7 +1827,6 @@
   ],
   "source_count": 102,
   "failing_sources": [
-    "shaadi-salary-stability",
-    "iit-prof-musings"
+    "shaadi-salary-stability"
   ]
 }
