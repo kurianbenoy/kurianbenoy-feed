@@ -1,0 +1,1880 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T20:14:02+00:00",
+  "following": [
+    {
+      "id": "2690263ecccc6da6",
+      "url": "https://nehasharma.dev/posts/2026-wrap-up",
+      "title": "2026 wrap up",
+      "source_id": "neha-sharma",
+      "source_name": "Neha Sharma",
+      "author": "Neha Sharma",
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "2026 will be an unforgettable year for me. This is the year God has blessed me with motherhood.",
+      "read_minutes": 1
+    },
+    {
+      "id": "dad83304d820609b",
+      "url": "https://www.s-anand.net/blog/how-i-used-ai-in-2026/",
+      "title": "How I used AI in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2027-01-01T16:43:04+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I had ChatGPT and Claude analyze my AI usage in 2026 for insights.",
+      "read_minutes": 1
+    },
+    {
+      "id": "71794e08255710c6",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "title": "Agents Don’t Hallucinate",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ],
+      "opening_line": "“LLMs are bad at X” is a pretty common trope I see very often when it comes to people talking about what LLMs can do.",
+      "read_minutes": 7
+    },
+    {
+      "id": "09a1da5c9c5bc68c",
+      "url": "https://www.s-anand.net/blog/my-year-in-2026/",
+      "title": "My Year in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Here’s the report card for my 2026 goals bingo.",
+      "read_minutes": 1
+    },
+    {
+      "id": "ab0b5efb7f9700b9",
+      "url": "https://thottingal.in/blog/2026/12/30/cocolata/",
+      "title": "കോക്കലാറ്റ - ഒരു കൈയക്ഷരശൈലിയിലുള്ള ഫോണ്ട്",
+      "source_id": "santhosh-thottingal",
+      "source_name": "Santhosh Thottingal",
+      "author": "Santhosh Thottingal",
+      "published_at": "2026-12-29T23:30:00+00:00",
+      "topics": [
+        "indic-malayalam",
+        "open-source"
+      ],
+      "opening_line": "മലയാളത്തിനായി ഒരു പുതിയ ഫോണ്ടുകൂടി തയ്യാറാക്കിയിരിക്കുന്നു. കൈയക്ഷരശൈലിയിലുള്ള ഈ ഫോണ്ടിനു കോക്കലാറ്റ എന്നാണ് പേരിട്ടിരിക്കുന്നത്.",
+      "read_minutes": 1
+    },
+    {
+      "id": "f3b2bfbf2a7a3196",
+      "url": "https://www.s-anand.net/blog/how-i-have-been-using-ai/",
+      "title": "How I have been using AI",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-29T14:59:27+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Business Today wanted a forward-looking story on how AI can simplify everyday life - practical ways the common person can best use AI.",
+      "read_minutes": 1
+    },
+    {
+      "id": "9ae21d3cdfc72614",
+      "url": "https://www.s-anand.net/blog/books-in-2026/",
+      "title": "Books in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-29T07:52:47+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I read 19 books start-to-end. All fiction, and only three were new.",
+      "read_minutes": 1
+    },
+    {
+      "id": "9377774064d7f31c",
+      "url": "https://invertedpassion.substack.com/p/2026-review-sparks-of-singularity",
+      "title": "[2026 review] Sparks of Singularity",
+      "source_id": "inverted-passion",
+      "source_name": "Inverted Passion (Paras Chopra)",
+      "author": "Paras Chopra",
+      "published_at": "2026-12-28T06:30:47+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Despite AI automating most of the writing for most of the people, I’m still handwriting my yearly review of 2026.",
+      "read_minutes": 7,
+      "paywall": "metered"
+    },
+    {
+      "id": "f6b8b7ca0fef240c",
+      "url": "https://kracekumar.com/post/how-do-i-feel-entering-2027/",
+      "title": "How do I feel entering 2027?",
+      "source_id": "kracekumar",
+      "source_name": "Krace Kumar",
+      "author": "Krace Kumar",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source"
+      ],
+      "opening_line": "During the December 2025 holiday season, many developers, including myself, played around with the latest frontier models to test the model programming capabilities.",
+      "read_minutes": 4
+    },
+    {
+      "id": "309ffe42e815b84c",
+      "url": "https://www.s-anand.net/blog/ai-proofing-tds-in-2026/",
+      "title": "AI-proofing TDS in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-27T09:54:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "My Tools in Data Science course at IITM aims to teach even when students can use AI and collaborate.",
+      "read_minutes": 3
+    },
+    {
+      "id": "634bead91b887dda",
+      "url": "https://www.s-anand.net/blog/things-i-learned-27-dec-2026/",
+      "title": "Things I Learned - 27 Dec 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I said “practically every conference room TV can be controlled in a similar fashion” after a demonstration of wireless Android TV control.",
+      "read_minutes": 4
+    },
+    {
+      "id": "7c2586deef2fbdd1",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ],
+      "opening_line": "Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering.",
+      "read_minutes": 11
+    },
+    {
+      "id": "ebc400c040016ae2",
+      "url": "https://behindthefeature.substack.com/p/for-decades-women-had-learned-to",
+      "title": "For decades, women had learned to live with mediocre period products. Plush gave them a reason not to.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-26T03:30:30+00:00",
+      "topics": [],
+      "opening_line": "From the way it feels to the way it looks, Plush rethought every little detail of period care.",
+      "read_minutes": 12,
+      "paywall": "metered"
+    },
+    {
+      "id": "028fe9f8bcbe3acf",
+      "url": "https://subinsb.com/my-top-liked-instagram-reels-2026/",
+      "title": "My Top Liked Instagram Reels of 2026",
+      "source_id": "subin-siby",
+      "source_name": "Subin Siby",
+      "author": "Subin Siby",
+      "published_at": "2026-12-24T18:30:00+00:00",
+      "topics": [
+        "open-source",
+        "indic-malayalam"
+      ],
+      "opening_line": "It's the end of the year. Thought I'd look back at the reels I liked and have another laugh.",
+      "read_minutes": 1
+    },
+    {
+      "id": "e53df5013d0bf508",
+      "url": "https://kavyamanohar.com/post/personal-bests/",
+      "title": "Towards Personal Bests",
+      "source_id": "kavya-manohar",
+      "source_name": "Kavya Manohar",
+      "author": "sakhi.kavya@gmail.com (Kavya Manohar)",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "topics": [
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "Those who have known me for years know that I have never been a sports person.",
+      "read_minutes": 4
+    },
+    {
+      "id": "0a756f218ec76546",
+      "url": "https://www.s-anand.net/blog/agentic-robotic-arm/",
+      "title": "Agentic Robotic Arm",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-23T13:40:35+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I bought a LewanSoul Robot Arm in May - for this year’s “Build a robot” goal.",
+      "read_minutes": 2
+    },
+    {
+      "id": "c31f7a496a599d9d",
+      "url": "https://www.s-anand.net/blog/the-agent-could-do-the-homework-493-students-still-got-zero/",
+      "title": "The Agent Could Do the Homework. 493 Students Still Got Zero.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I conducted a session on Mon, 21 Dec 2026 at TDS Course Ideation — Open Design Meeting, Sep 2026 - Remote.",
+      "read_minutes": 2
+    },
+    {
+      "id": "dfec5daab067c314",
+      "url": "https://www.s-anand.net/blog/technologies-of-social-distance/",
+      "title": "Technologies of Social Distance",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-21T07:59:45+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "… got me thinking about technologies for social distancing. There have been many in the past:",
+      "read_minutes": 1
+    },
+    {
+      "id": "aa16b6a63c3028c5",
+      "url": "https://thefilteredfeed.substack.com/p/why-i-was-okay-quitting-without-a",
+      "title": "why i was okay quitting without a job offer",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-12-20T15:36:09+00:00",
+      "topics": [],
+      "opening_line": "it's been two months since i left my job, without another offer lined up. after my last post, a lot of you messaged asking why i did it that way, and what i'm doing now.",
+      "read_minutes": 3,
+      "paywall": "metered"
+    },
+    {
+      "id": "40e632e714cb8a0b",
+      "url": "https://www.s-anand.net/blog/the-excitement-of-antigravity/",
+      "title": "The Excitement of Antigravity",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-20T04:11:33+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I started using Antigravity CLI because:",
+      "read_minutes": 1
+    },
+    {
+      "id": "3c2e0fd00e655ef9",
+      "url": "https://behindthefeature.substack.com/p/1000-employees-to-30-how-1k-kirana",
+      "title": "1,000 employees to 30: how 1K Kirana collapsed.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-19T03:31:27+00:00",
+      "topics": [],
+      "opening_line": "1K Kirana raised millions to modernise the neighbourhood kirana.",
+      "read_minutes": 11,
+      "paywall": "metered"
+    },
+    {
+      "id": "cb6f1558c5b14faf",
+      "url": "https://www.s-anand.net/blog/how-do-you-spot-ai-writing/",
+      "title": "How do you spot AI writing",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-17T14:11:20+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Here’s what I shared for a request from Forbes about How To Spot AI Writing And AI Playing Telephone With Company Data?",
+      "read_minutes": 6
+    },
+    {
+      "id": "a42ddbd5edf496d4",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source_id": "hamel-husain",
+      "source_name": "Hamel Husain",
+      "author": "Antaripa Saha",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Over the past few months, we’ve been investigating public AI benchmarks.",
+      "read_minutes": 17
+    },
+    {
+      "id": "6a579922a2909346",
+      "url": "https://danielpink.substack.com/p/16-foolproof-ways-to-be-unhappy",
+      "title": "🔍 How to tell if you're making yourself miserable",
+      "source_id": "pink-report",
+      "source_name": "The Pink Report (Daniel Pink)",
+      "author": "Daniel Pink",
+      "published_at": "2026-12-16T17:02:25+00:00",
+      "topics": [],
+      "opening_line": "‘Tis the season to be jolly . . . so I made a video on how to be miserable.",
+      "read_minutes": 2,
+      "paywall": "metered"
+    },
+    {
+      "id": "22e47762cda44f4c",
+      "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
+      "title": "A Few Highlights from NeurIPS 2026",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Rachel Thomas",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Neural Information Processing Systems (NeurIPS) has been running for 40 years and is the world’s largest research AI conference.",
+      "read_minutes": 8
+    },
+    {
+      "id": "5f28c047648ea626",
+      "url": "https://invertedpassion.substack.com/p/when-youre-not-needed-youre-powerless",
+      "title": "When you’re not needed, you’re powerless",
+      "source_id": "inverted-passion",
+      "source_name": "Inverted Passion (Paras Chopra)",
+      "author": "Paras Chopra",
+      "published_at": "2026-12-15T09:55:16+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Right now, about half of all world’s income goes to labor. Each person is born with a body and a mind which are (for now) scarce inputs to economic goods.",
+      "read_minutes": 1,
+      "paywall": "metered"
+    },
+    {
+      "id": "fbc29c32e9ff8cb6",
+      "url": "https://www.mrmoneymustache.com/2026/12/14/rechargeable-life/",
+      "title": "How Four AA Batteries Can Unlock An Entire Lifetime of Power",
+      "source_id": "mr-money-mustache",
+      "source_name": "Mr. Money Mustache",
+      "author": "Mr. Money Mustache",
+      "published_at": "2026-12-14T16:33:01+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "opening_line": "It was the deepest point of winter 1985 in a small town in Canada, and I was a little kid waking up on Christmas Morning.",
+      "read_minutes": 6
+    },
+    {
+      "id": "754df3bcaa8462e3",
+      "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
+      "title": "AI Undermines Decades of Research on Human Happiness",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Rachel Thomas",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "This is part 2 in a series. Read part 1 here, about how the current AI trajectory undermines decades of research on effective problem solving.",
+      "read_minutes": 11
+    },
+    {
+      "id": "8314059bc8608ccd",
+      "url": "https://www.s-anand.net/blog/the-class-got-the-answer-right-most-students-still-lost-to-the-baseline/",
+      "title": "The Class Got the Answer Right. Most Students Still Lost to the Baseline.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I conducted a session on Mon, 14 Dec 2026 at TDS Course Ideation — Open Design Meeting, Sep 2026 - Remote.",
+      "read_minutes": 2
+    },
+    {
+      "id": "7e2622541ac89a8d",
+      "url": "https://shaadisalarystability.substack.com/p/reflections-from-a-month-of-unemployment",
+      "title": "Reflections from a month of unemployment",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-12-13T07:54:18+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "opening_line": "As of writing this, I am in week 5 of unemployment. I had promised to share my journey as I live it - all my thoughts, feelings, experiences, ideas, and plans.",
+      "read_minutes": 24,
+      "paywall": "metered"
+    },
+    {
+      "id": "4a556f532d07338a",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "title": "A Language For Nobody",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "8a26a6af58d6faa0",
+      "url": "https://behindthefeature.substack.com/p/apna-hit-11bn-in-22-months-revenue",
+      "title": "Apna hit $1.1bn in 22 months. Revenue never caught up.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-12T03:30:35+00:00",
+      "topics": [],
+      "opening_line": "It cracked the job market everyone ignored, India’s blue and grey-collar workforce.",
+      "read_minutes": 9,
+      "paywall": "metered"
+    },
+    {
+      "id": "7ca3e87ea2e61044",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "title": "Debugging Routers",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "1d3021364d0286e5",
+      "url": "https://thefilteredfeed.substack.com/p/my-very-busy-week-of-doing-nothing",
+      "title": "my very busy week of doing nothing important",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-12-08T16:29:20+00:00",
+      "topics": [],
+      "opening_line": "nothing important happened this week. i was still busy the whole time.",
+      "read_minutes": 3,
+      "paywall": "metered"
+    },
+    {
+      "id": "76b5e6c25a21ec2b",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Rachel Thomas",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "In this 2-part series, I will cover how the current AI trajectory undermines decades of research on effective problem solving (part 1) and decades of research on human happiness (part 2).",
+      "read_minutes": 8
+    },
+    {
+      "id": "85602a7f254e49c1",
+      "url": "https://www.s-anand.net/blog/they-built-a-counter-it-couldnt-see-who-was-missing/",
+      "title": "They Built a Counter. It Couldn’t See Who Was Missing.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I conducted a session on Mon, 07 Dec 2026 at TDS Course Ideation — Open Design Meeting, Sep 2026 - Remote.",
+      "read_minutes": 1
+    },
+    {
+      "id": "bb81434bd02e988e",
+      "url": "https://thefilteredfeed.substack.com/p/mughal-windows-are-actually-insane",
+      "title": "mughal windows are actually insane",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-12-06T14:32:42+00:00",
+      "topics": [],
+      "opening_line": "a single tweet about yemeni windows sent me down a rabbit hole about the dynasty that built the taj mahal, and now i can't look at a wall normally.",
+      "read_minutes": 11,
+      "paywall": "metered"
+    },
+    {
+      "id": "dc7b1b6b9e51f091",
+      "url": "https://behindthefeature.substack.com/p/urban-company-was-profitable-its",
+      "title": "Urban Company was profitable. It's losing ₹182 crore on purpose.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-12-05T03:30:40+00:00",
+      "topics": [],
+      "opening_line": "A decade in, Urban Company finally made money. Then it chose to set ₹174 crore a quarter on fire to win a service it loses money on every single order.",
+      "read_minutes": 11,
+      "paywall": "metered"
+    },
+    {
+      "id": "fd3eea75c28c8f91",
+      "url": "https://www.s-anand.net/blog/when-ai-agents-start-spending-money/",
+      "title": "When AI Agents Start Spending Money",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-12-03T01:26:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "Here’s what I shared for a request from Forbes about FinTech to watch:",
+      "read_minutes": 5
+    },
+    {
+      "id": "68b5a667ec0575ca",
+      "url": "https://thefilteredfeed.substack.com/p/most-unfair-advantages-arent-given",
+      "title": "most unfair advantages aren't given. you build them",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-12-02T14:14:26+00:00",
+      "topics": [],
+      "opening_line": "\"unfair advantage\" sounds like something that just lands on you. you either got it or you didn't. and i don't think that's true for most of it.",
+      "read_minutes": 3,
+      "paywall": "metered"
+    },
+    {
+      "id": "4857b1932025cd61",
+      "url": "https://shaadisalarystability.substack.com/p/as-an-indian-gen-z-why-i-feel-like",
+      "title": "As an Indian Gen Z, why I feel like I’m being played",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-12-01T06:49:14+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5708c6ff4dd573e3",
+      "url": "https://www.s-anand.net/blog/the-agent-quit-the-student-made-the-top-10/",
+      "title": "The Agent Quit. The Student Made the Top 10%.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "dc7f9a942c672c46",
+      "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
+      "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Tommy C, Erik Gaasedelen, &amp; Rachel Thomas",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "348a9f545785ec45",
+      "url": "https://www.s-anand.net/blog/things-i-learned-29-nov-2026/",
+      "title": "Things I Learned - 29 Nov 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "3939648d1efb9aa4",
+      "url": "https://behindthefeature.substack.com/p/16-to-earn-1-can-you-run-a-dark-store",
+      "title": "₹16 to earn ₹1: can you run a dark store on people?",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-28T03:30:44+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "669e1fd1f1e48ab6",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title": "Bob’s Company",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "33318e58cdd3fdfe",
+      "url": "https://thefilteredfeed.substack.com/p/soft-life-on-a-budget-what-i-figured",
+      "title": "soft life on a budget: what i figured out as a girl in my twenties",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-11-27T06:53:03+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "d0bba22962f74113",
+      "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
+      "title": "Abolish Lock Poisoning",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "28822e7cb9f51183",
+      "url": "https://shaadisalarystability.substack.com/p/week-4-of-unemployment-taking-a-step",
+      "title": "Week 4 of unemployment: Taking a step back",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-11-24T14:44:59+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b3cb7ff9330f0cc1",
+      "url": "https://thefilteredfeed.substack.com/p/why-india-needs-more-museums",
+      "title": "i came back from europe wanting one thing for india: more museums",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-11-23T12:34:55+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "fbf23c7c9e5cf624",
+      "url": "https://www.s-anand.net/blog/the-rat-race-has-a-team-door/",
+      "title": "The Rat Race Has a Team Door",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-23T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "9b706cfbce856c7e",
+      "url": "https://www.s-anand.net/blog/annotating-push-ups/",
+      "title": "Annotating push-ups",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-23T00:04:21+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "143c1ee8fdb7d97e",
+      "url": "https://thefilteredfeed.substack.com/p/another-week-of-funemployment",
+      "title": "i quit my ai job. here's what a week of funemployment looks like",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-11-22T12:59:10+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "3397d225afadaafe",
+      "url": "https://shaadisalarystability.substack.com/p/week-3-of-unemployment-as-an-indian",
+      "title": "Week 3 of Unemployment as an Indian Gen Z",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-11-22T07:03:16+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "31e4ba4b795357c5",
+      "url": "https://www.s-anand.net/blog/same-hands-different-machines/",
+      "title": "Same Hands, Different Machines",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-21T06:30:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "56b6c35387da207f",
+      "url": "https://behindthefeature.substack.com/p/crocs-makes-4bn-being-ugly-why-cant",
+      "title": "Crocs makes $4bn being ugly. Why can’t India?",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-21T03:31:00+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "2e9d76930961e8b3",
+      "url": "https://shaadisalarystability.substack.com/p/transition-being-unemployed-in-indian",
+      "title": "Transition - Being Unemployed in Indian Society",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-11-20T15:41:02+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "b0eb25dc99a83bde",
+      "url": "https://behindthefeature.substack.com/p/start-here-if-youre-building-a-company",
+      "title": "Start here if you’re building a company",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-18T10:14:25+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "4a77f44e5ce09723",
+      "url": "https://behindthefeature.substack.com/p/start-here-if-youre-marketing-a-product",
+      "title": "Start here if you’re marketing a product",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-18T10:13:07+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "84cf0e405a26c24d",
+      "url": "https://invertedpassion.substack.com/p/making-sense-of-recursive-self-improvement",
+      "title": "Making sense of Recursive Self Improvement",
+      "source_id": "inverted-passion",
+      "source_name": "Inverted Passion (Paras Chopra)",
+      "author": "Paras Chopra",
+      "published_at": "2026-11-17T15:02:56+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "63118286ac0e9540",
+      "url": "https://www.s-anand.net/blog/the-agent-passed-the-test-failed-who-verifies-the-verifier/",
+      "title": "The Agent Passed. The Test Failed. Who Verifies the Verifier?",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-17T06:30:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "a6c1e35f973d93f1",
+      "url": "https://newsletter.languagemodels.co/p/our-new-book-on-ai-agents-is-out",
+      "title": "Our new book on AI agents is out, and it hit #1",
+      "source_id": "language-models-co",
+      "source_name": "Language Models & Co. (Jay Alammar)",
+      "author": "Jay Alammar",
+      "published_at": "2026-11-16T14:51:01+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "604f248455d61ecd",
+      "url": "https://thefilteredfeed.substack.com/p/its-been-almost-a-month-since-i-left",
+      "title": "it's been almost a month since i left india's biggest ai lab",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-11-16T14:23:39+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "1291710a251d38bb",
+      "url": "https://www.s-anand.net/blog/the-score-cant-see-who-built-the-solver/",
+      "title": "The Score Can’t See Who Built the Solver",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-16T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "b7df8fb54d0c9ec5",
+      "url": "https://www.fast.ai/posts/2026-11-16-solveit-launch/",
+      "title": "Announcing the Public Launch of SolveIt",
+      "source_id": "fastai",
+      "source_name": "fast.ai (Jeremy Howard, Rachel Thomas)",
+      "author": "Jeremy Howard &amp; Rachel Thomas",
+      "published_at": "2026-11-15T14:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "c8bc70fd554ea97d",
+      "url": "https://www.s-anand.net/blog/every-agent-did-its-job-the-food-court-still-lost/",
+      "title": "Every Agent Did Its Job. The Food Court Still Lost.",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-15T03:30:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "6537f7092dee781d",
+      "url": "https://www.s-anand.net/blog/guardian-agents/",
+      "title": "Guardian Agents",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-14T06:50:04+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "0e8c53e4061e9c7f",
+      "url": "https://shaadisalarystability.substack.com/p/why-i-quit-my-45-lpa-finance-job",
+      "title": "Why I quit my ₹ 45 LPA finance job after 6 years of corporate life",
+      "source_id": "shaadi-salary-stability",
+      "source_name": "Shaadi, Salary, Stability (Raj Mehta)",
+      "author": "Raj Mehta",
+      "published_at": "2026-11-14T06:29:38+00:00",
+      "topics": [
+        "personal-finance"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "fb4040372b91c558",
+      "url": "https://behindthefeature.substack.com/p/jaguar-held-giva-pulled-heres-the",
+      "title": "Jaguar held. Giva pulled. Here’s the difference.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-14T03:31:31+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "eb6217d672eb7de1",
+      "url": "https://www.s-anand.net/blog/my-browser-is-my-notebook-and-task-list/",
+      "title": "My browser is my notebook and task list",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-10T07:10:47+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "a3869ad21877aba8",
+      "url": "https://www.s-anand.net/blog/linkedin-list-feeds/",
+      "title": "Linkedin List Feeds",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-10T05:17:24+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "a475c53134e9b38c",
+      "url": "https://www.s-anand.net/blog/who-watches-the-deadline-watchers/",
+      "title": "Who Watches the Deadline Watchers?",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-09T12:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "afd1b3e8eec26f50",
+      "url": "https://www.s-anand.net/blog/converting-tus-nesstar-files/",
+      "title": "Converting TUS Nesstar Files",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2026-11-09T08:00:12+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "8535ee72d5219243",
+      "url": "https://lucumr.pocoo.org/2026/11/9/irontown/",
+      "title": "AI and Irontown",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2026-11-09T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bf7f7fb081ff1429",
+      "url": "https://subinsb.com/patches/",
+      "title": "Patches",
+      "source_id": "subin-siby",
+      "source_name": "Subin Siby",
+      "author": "Subin Siby",
+      "published_at": "2026-11-07T18:30:00+00:00",
+      "topics": [
+        "open-source",
+        "indic-malayalam"
+      ]
+    },
+    {
+      "id": "d70c9ec5ae1aa02e",
+      "url": "https://behindthefeature.substack.com/p/i-planned-nothing-this-diwali-thats",
+      "title": "I planned nothing this Diwali. That’s the whole business.",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2026-11-07T03:31:32+00:00",
+      "topics": [],
+      "paywall": "metered"
+    },
+    {
+      "id": "558d7b5908502432",
+      "url": "https://thefilteredfeed.substack.com/p/i-gave-ai-full-agency-over-my-europe",
+      "title": "i gave ai full agency over my europe trip. here’s everything it did",
+      "source_id": "sneha-still-thinking",
+      "source_name": "i'm still thinking about this (Sneha)",
+      "author": "Sneha",
+      "published_at": "2026-11-03T06:02:55+00:00",
+      "topics": [],
+      "paywall": "metered"
+    }
+  ],
+  "new": [
+    {
+      "id": "9ee1f151064623e1",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "title": "Quoting Ben Collins",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2027-01-01T01:39:12+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "60135369e873e930",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "title": "unkernel",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "c63b89b5cd01be89",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "title": "Grok 5 and River-1-Base",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "1a2d7126a2916d4f",
+      "url": "https://lwn.net/Articles/1117214/",
+      "title": "Security updates for Friday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2027-01-01T14:09:11+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a604f93b21a2074a",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "c25c3c7841c57cc7",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "title": "Removal of Additional Disclosure Framework",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "3131114b7645f9a0",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "cd73a5f999979184",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "58834320b1fd9b23",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+      "title": "Auction of Government of India Dated Securities",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "9c8538fde873d68d",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+      "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+      "source_id": "rbi-press",
+      "source_name": "RBI press releases",
+      "author": null,
+      "published_at": "2026-12-31T20:01:51+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "1179b5c727201d8f",
+      "url": "https://abnormalreturns.com/2026/12/31/thursday-links-a-chronic-debt-crisis/",
+      "title": "Thursday links: a chronic debt crisis",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-31T18:05:45+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "27309b4e658de7b6",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "title": "Lisp interpreter in SQL",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "explainextended.com via squadette",
+      "published_at": "2027-01-01T18:54:41+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "665d04f26c8f2cb5",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "title": "Doing more with less in the age of AI",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "paulox.net by pauloxnet",
+      "published_at": "2027-01-01T18:20:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "c2029f9d87a315da",
+      "url": "https://abnormalreturns.com/2026/12/31/longform-links-nutritional-math/",
+      "title": "Longform links: nutritional math",
+      "source_id": "abnormal-returns",
+      "source_name": "Abnormal Returns",
+      "author": "abnormalreturns",
+      "published_at": "2026-12-31T15:47:13+00:00",
+      "topics": [
+        "markets-us"
+      ]
+    },
+    {
+      "id": "7dad8cf786180bf8",
+      "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html",
+      "title": "Chartered Speed files draft papers for ₹600 crore initial offering",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:58:53+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "845da9b17983d515",
+      "url": "https://www.business-standard.com/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html",
+      "title": "Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:54:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "196cb18518e5ed63",
+      "url": "https://www.business-standard.com/markets/news/mcx-to-launch-crude-oil-lite-futures-for-smaller-businesses-on-jan-18-127010100898_1.html",
+      "title": "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:24:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "29aa5e7b0eebfd42",
+      "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
+      "title": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:22:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "28c642d6e4e645bc",
+      "url": "https://lwn.net/Articles/1117144/",
+      "title": "Niri 26.12 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-31T14:17:58+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "40df58faa15bc3a7",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "title": "TRELLIS.3",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "lasajar",
+      "published_at": "2027-01-01T17:06:58+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "f890295b995f3b42",
+      "url": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
+      "title": "A Hash Table for Data-Intensive Work",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "consurgent.net by ashtonsix",
+      "published_at": "2027-01-01T16:26:41+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "e589d4991207926b",
+      "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+      "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-01T16:08:07+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "93ee6d62c32f9ab5",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
+      "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2027-01-01T16:00:40+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "0f5cb44e2129a3cf",
+      "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+      "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-01T15:52:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f8b7466ec75125eb",
+      "url": "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece",
+      "title": "New year starts on lacklustre note for Sensex, Nifty",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2027-01-01T15:47:37+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3591278674d972ff",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2027-01-01T15:14:25+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "718b10187c81967e",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "kordlessagain",
+      "published_at": "2027-01-01T15:04:49+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ed14fa62b4071a76",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-01T14:53:07+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "e1a42a5ef2390ef9",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2027-01-01T13:44:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "dbbd3c42aeea20ef",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2027-01-01T13:29:12+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    }
+  ],
+  "long_reads": [
+    {
+      "id": "1c49c8b3fb0eefbb",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "source_id": "sebastian-raschka",
+      "source_name": "Ahead of AI",
+      "author": "Sebastian Raschka, PhD",
+      "published_at": "2026-12-31T12:06:14+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress.",
+      "read_minutes": 53
+    },
+    {
+      "id": "e4def34558283c5b",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build.",
+      "read_minutes": 51,
+      "paywall": "metered"
+    },
+    {
+      "id": "6cbdb78af0df7de3",
+      "url": "https://freefincal.com/building-a-market-independent-investment-process-my-talk-at-the-mint-money-festival/",
+      "title": "Building a Market-Independent Investment Process – My talk at the Mint Money Festival",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2027-01-01T00:30:10+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "I was invited to give a talk at the Mint Money Festival on Nov 28th, held at the NSE and organised by the Mint newspaper.",
+      "read_minutes": 6
+    },
+    {
+      "id": "078cc72701ab572f",
+      "url": "https://latent.space/p/2026-recap/",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "Latent.Space",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "I spent a year tweeting about JavaScript, TypeScript and React.",
+      "read_minutes": 3,
+      "paywall": "metered"
+    },
+    {
+      "id": "6304fdb78a9cc9b4",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "author": "swyx .ai",
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers.",
+      "read_minutes": 43,
+      "paywall": "metered"
+    },
+    {
+      "id": "2fe1c20379334ee3",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published_at": "2026-12-30T16:11:37+00:00",
+      "topics": [
+        "python-devtools"
+      ],
+      "opening_line": "Before we start: I had planned to log off for the year, but then remembered there is still one episode of the podcast waiting to be published(!).",
+      "read_minutes": 12,
+      "paywall": "metered"
+    },
+    {
+      "id": "ba6765d389e848b1",
+      "url": "https://freefincal.com/a-letter-from-the-you-of-2050/",
+      "title": "A Letter From the You of 2050",
+      "source_id": "freefincal",
+      "source_name": "freefincal",
+      "author": "M. Pattabiraman",
+      "published_at": "2026-12-30T00:30:24+00:00",
+      "topics": [
+        "markets-india",
+        "personal-finance"
+      ],
+      "opening_line": "Imagine receiving a letter one morning. You recognise your own handwriting.",
+      "read_minutes": 4
+    },
+    {
+      "id": "70961d99ec51cab7",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "title": "2026 Interconnects year in review",
+      "source_id": "interconnects",
+      "source_name": "Interconnects",
+      "author": "Nathan Lambert",
+      "published_at": "2026-12-29T21:40:05+00:00",
+      "topics": [
+        "ai-ml"
+      ],
+      "opening_line": "This was an unexpected transition year for me. I left Ai2, where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs.",
+      "read_minutes": 9,
+      "paywall": "metered"
+    }
+  ],
+  "books": [
+    {
+      "id": "4332db6c232c4a24",
+      "url": "https://samalochan.com/top-15-books-in-world-literature-in-2026/",
+      "title": "विश्व साहित्य से 2026 की 15 महत्त्वपूर्ण पुस्तकें : त्रिभुवन",
+      "source_id": "samalochan",
+      "source_name": "Samalochan (Hindi)",
+      "author": "arun dev",
+      "published_at": "2027-01-01T00:21:54+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Home » विश्व साहित्य से 2026 की 15 महत्त्वपूर्ण पुस्तकें : त्रिभुवन",
+      "read_minutes": 67
+    },
+    {
+      "id": "c7b91899dba9f24b",
+      "url": "https://scroll.in/article/1098050/side-quest-in-search-of-fried-silkworms-across-nagaland-and-meghalaya",
+      "title": "Side quest: In search of fried silkworms, across Nagaland and Meghalaya",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Last January, I persuaded my parents to turn their trip to Nagaland into a little North East road trip, taking in Assam and Meghalaya along the way.",
+      "read_minutes": 1
+    },
+    {
+      "id": "b5044da0a5f5fd1c",
+      "url": "https://scroll.in/article/1098043/side-quest-seeking-kolkata-biryani-in-delhi-inspires-many-adventures",
+      "title": "Side quest: Seeking Kolkata biryani in Delhi inspires many adventures",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The breakthrough came a couple of years ago, when online food delivery services promised to bring food from other cities home.",
+      "read_minutes": 2
+    },
+    {
+      "id": "cdcee964d1280027",
+      "url": "https://jankipul.com/kumari-rohini-on-anamikas-novel.html",
+      "title": "दूर देश के परिन्दे: इतिहास में मनुष्यता के बचे हुए निशान",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-30T02:36:00+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "इस साल आये उपन्यासों में साल के अंत तक जो उपन्यास बार बार याद आता रहा वह अनामिका का उपन्यास ‘दूर देश के परिन्दे’ है। हिंसा, भेदभाव के इस दौर में अनामिका अपने उपन्यासों में मेलज़ोल के सूत्र ढूँढती दिखाई देती हैं। पहले ‘आईनासाज़’, फिर ‘तृण धरि ओट’ और अब ‘दूर देश के परिन्दे’।…",
+      "read_minutes": 12
+    },
+    {
+      "id": "c138a544e7efe08f",
+      "url": "https://kitaab.org/2026/12/31/book-review-the-man-who-made-plants-write-a-collection-of-essays-by-j-c-bose/",
+      "title": "Book Review: The Man Who Made Plants Write- A collection of essays by J.C. Bose",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-31T10:35:48+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "Shalini Gupta reviews The Man Who Made Plants Write: A collection of essays by J.C.",
+      "read_minutes": 6
+    },
+    {
+      "id": "2dad97354005c9d2",
+      "url": "https://www.thehindu.com/books/books-reviews/review-of-mammals-of-india-by-ajt-johnsingh-po-nameer/article71864800.ece",
+      "title": "Our kin in the jungle | Review of Mammals of India by A.J.T. Johnsingh, P.O. Nameer",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-31T08:58:12+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "70f423a78c72f16d",
+      "url": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece",
+      "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+      "source_id": "hindu-book-reviews",
+      "source_name": "The Hindu: Book reviews",
+      "author": null,
+      "published_at": "2026-12-31T03:48:59+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "7be4b242b2814a48",
+      "url": "https://jankipul.com/a-review-of-ashok-kumar-pandeys-book.html",
+      "title": "क्या गांधी भगत सिंह को बचा सकते थे?",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2026-12-29T03:03:18+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "बहुत दिनों बाद किसी किताब की समीक्षा लिखी है। किताब है अशोक कुमार पाण्डेय की ‘हिंसा अहिंसा और भगत सिंह’। पढ़कर बताइएगा- प्रभात रंजन",
+      "read_minutes": 4
+    },
+    {
+      "id": "34b8318e8488b65f",
+      "url": "https://www.hindustantimes.com/books/report-avakai-amaravati-festival-of-cinema-culture-literature-101798812364246.html",
+      "title": "Report: Avakai – Amaravati Festival of Cinema, Culture & Literature",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2027-01-01T14:06:03+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The second edition of Avakai – Amaravati Festival of Cinema, Culture & Literature, held from December 17 to 19, 2026, at Vijayawada’s Ambedkar Kala Vedika, was a vibrant celebration of the rich literary, cinematic and cultural traditions of Andhra Pradesh.",
+      "read_minutes": 5
+    },
+    {
+      "id": "4770392997cff0fe",
+      "url": "https://indianexpress.com/article/books-and-literature/7-indian-origin-writers-books-essays-fiction-2027-11029481/",
+      "title": "A queer Hamlet, a modern witch-hunt: 7 books by Indian writers to read in 2027",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2027-01-01T12:31:38+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "48207942776b759e",
+      "url": "https://www.hindustantimes.com/books/ht-editors-pick-their-best-reads-of-2026-101798803402902.html",
+      "title": "HT Editors pick their best reads of 2026",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2027-01-01T11:36:42+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "17684233fb2b85db",
+      "url": "https://kitaab.org/2026/12/29/essay-an-egyptian-moment/",
+      "title": "Essay: An Egyptian Moment",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2026-12-29T13:38:05+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In this personal essay + prose poetry, Cécile Rischmann shares an unexpected experience of trying to write a dance sequence for her novel and discovering a new inspiration.",
+      "read_minutes": 2
+    }
+  ],
+  "papers": [
+    {
+      "id": "7c9c33fcb33a840c",
+      "url": "https://arxiv.org/abs/2612.48804",
+      "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Mohana Ramnath, Srividhya Asuvathraman, Jyotiraditya Cheemakurthi, Avisha Das",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech.",
+      "preprint": true
+    },
+    {
+      "id": "2543850eb3a805e3",
+      "url": "https://arxiv.org/abs/2612.48813",
+      "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "indic-malayalam",
+        "speech-audio"
+      ],
+      "opening_line": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code.",
+      "preprint": true
+    },
+    {
+      "id": "a14b5700e71fbb04",
+      "url": "https://arxiv.org/abs/2612.49388",
+      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Jingmin An, Qian Wang, Fang Fang",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Distant languages often put two meanings under one word (colexification), such as moon/month, even when grammars differ.",
+      "preprint": true
+    },
+    {
+      "id": "b064ce6399610d5f",
+      "url": "https://arxiv.org/abs/2612.49429",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Dejan \\v{C}ugalj",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26.",
+      "preprint": true
+    },
+    {
+      "id": "ff6c5e08331a46b7",
+      "url": "https://arxiv.org/abs/2612.50431",
+      "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Soumia Bouyahiaoui, Nesrine Abdelhak, Isra Benchoufi, Bouchra Manar Benkehil, Nihal Hocine",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers.",
+      "preprint": true
+    },
+    {
+      "id": "48c7c63e3ca09e1e",
+      "url": "https://arxiv.org/abs/2612.50560",
+      "title": "Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Mahmud Isa Yola",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "AI agents are starting to make payments from messages typed in everyday language.",
+      "preprint": true
+    },
+    {
+      "id": "6005273e17217796",
+      "url": "https://arxiv.org/abs/2612.50764",
+      "title": "StreamAffect: Reading Emotion from a Language Model While It Writes",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Wentao Liu, Siyu Song, Biao Yuan, Yu Zhang, Youjia Li, Xiaokun Wang, Min Ji, Ji Wang",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Emotion moves within a reply. A speaker can open in regret, smile a clause later, and close with care, yet emotion analysis usually gives the finished text one label.",
+      "preprint": true
+    },
+    {
+      "id": "04d795cce46393e2",
+      "url": "https://arxiv.org/abs/2612.49855",
+      "title": "MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Runze Sun, Bofei Han, Zexuan Xiong, Yu Zheng, Lei Chen, Zhenyu Cui, Jie Zhou, Jiwen Lu",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Vision--language models (VLMs) perform well across diverse multimodal tasks, while their ability to recognize implied meaning remains questionable, which is important for safety-critical tasks such as detecting coded hate and toxic language.",
+      "preprint": true
+    },
+    {
+      "id": "b8a4d42180aac30b",
+      "url": "https://arxiv.org/abs/2612.50110",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Yewei Zhou, Xinru Wang, Yihua Teng, Xudong Xie, Linpeng Chen, Hao Chen, Shaojun Zhang, Guoliang Fan, Bin Zhang, Zhiwei Xu, Pengjie Ren",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations.",
+      "preprint": true
+    },
+    {
+      "id": "af43807dcc905f38",
+      "url": "https://arxiv.org/abs/2612.50494",
+      "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "source_id": "arxiv-cs-cl",
+      "source_name": "arXiv cs.CL",
+      "author": "Caoyuan Ma, Zhimin Zhang, Ji Zhao, Taiqiang Wu, Wenzheng Chang, Haiyuan Wan, Shuai Dong, Xuehui Wang, Yongfu Zhu, Wenqi Shao, Yinqiang Zheng",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "topics": [
+        "ai-ml",
+        "speech-audio"
+      ],
+      "opening_line": "OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch.",
+      "preprint": true
+    }
+  ],
+  "source_count": 102,
+  "failing_sources": [
+    "indian-book-club"
+  ]
+}

@@ -1,8 +1,54 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T07:30:45+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T20:14:02+00:00",
   "following": [
+    {
+      "id": "2690263ecccc6da6",
+      "url": "https://nehasharma.dev/posts/2026-wrap-up",
+      "title": "2026 wrap up",
+      "source_id": "neha-sharma",
+      "source_name": "Neha Sharma",
+      "author": "Neha Sharma",
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "2026 will be an unforgettable year for me. This is the year God has blessed me with motherhood.",
+      "read_minutes": 1
+    },
+    {
+      "id": "dad83304d820609b",
+      "url": "https://www.s-anand.net/blog/how-i-used-ai-in-2026/",
+      "title": "How I used AI in 2026",
+      "source_id": "s-anand",
+      "source_name": "S Anand",
+      "author": "S Anand",
+      "published_at": "2027-01-01T16:43:04+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools"
+      ],
+      "opening_line": "I had ChatGPT and Claude analyze my AI usage in 2026 for insights.",
+      "read_minutes": 1
+    },
+    {
+      "id": "71794e08255710c6",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "title": "Agents Don’t Hallucinate",
+      "source_id": "armin-ronacher",
+      "source_name": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "topics": [
+        "python-devtools",
+        "open-source",
+        "ai-ml"
+      ],
+      "opening_line": "“LLMs are bad at X” is a pretty common trope I see very often when it comes to people talking about what LLMs can do.",
+      "read_minutes": 7
+    },
     {
       "id": "09a1da5c9c5bc68c",
       "url": "https://www.s-anand.net/blog/my-year-in-2026/",
@@ -1045,6 +1091,55 @@
       ]
     },
     {
+      "id": "1a2d7126a2916d4f",
+      "url": "https://lwn.net/Articles/1117214/",
+      "title": "Security updates for Friday",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2027-01-01T14:09:11+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a604f93b21a2074a",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "c25c3c7841c57cc7",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "title": "Removal of Additional Disclosure Framework",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "3131114b7645f9a0",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
       "id": "cd73a5f999979184",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
       "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
@@ -1093,6 +1188,32 @@
       ]
     },
     {
+      "id": "27309b4e658de7b6",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "title": "Lisp interpreter in SQL",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "explainextended.com via squadette",
+      "published_at": "2027-01-01T18:54:41+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
+      "id": "665d04f26c8f2cb5",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "title": "Doing more with less in the age of AI",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "paulox.net by pauloxnet",
+      "published_at": "2027-01-01T18:20:05+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
+      ]
+    },
+    {
       "id": "c2029f9d87a315da",
       "url": "https://abnormalreturns.com/2026/12/31/longform-links-nutritional-math/",
       "title": "Longform links: nutritional math",
@@ -1103,6 +1224,58 @@
       "topics": [
         "markets-us"
       ]
+    },
+    {
+      "id": "7dad8cf786180bf8",
+      "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html",
+      "title": "Chartered Speed files draft papers for ₹600 crore initial offering",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:58:53+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "845da9b17983d515",
+      "url": "https://www.business-standard.com/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html",
+      "title": "Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:54:19+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "196cb18518e5ed63",
+      "url": "https://www.business-standard.com/markets/news/mcx-to-launch-crude-oil-lite-futures-for-smaller-businesses-on-jan-18-127010100898_1.html",
+      "title": "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:24:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "29aa5e7b0eebfd42",
+      "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
+      "title": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2027-01-01T17:22:33+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     },
     {
       "id": "28c642d6e4e645bc",
@@ -1118,274 +1291,147 @@
       "paywall": "metered"
     },
     {
-      "id": "d9278e653510ee83",
-      "url": "https://lwn.net/Articles/1117143/",
-      "title": "Security updates for Thursday",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-31T14:03:58+00:00",
+      "id": "40df58faa15bc3a7",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "title": "TRELLIS.3",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "lasajar",
+      "published_at": "2027-01-01T17:06:58+00:00",
       "topics": [
-        "open-source"
-      ],
-      "paywall": "metered"
+        "open-source",
+        "ai-ml"
+      ]
     },
     {
-      "id": "0cc4b104b772ac9c",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html",
-      "title": "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2027-01-01T07:24:05+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e907711c721f7a85",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-hit-record-high-on-earnings-hopes/article71879395.ece",
-      "title": "Meesho shares hit record high on earnings hopes",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2027-01-01T07:17:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "180c3874a06a16c6",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
-      "title": "Sensex today | Stock Market Live Updates: Sensex gains 25 points to 82,274, Nifty slips 5 points to 25,305",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2027-01-01T07:16:11+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "50ce0fd2e982ed88",
-      "url": "https://www.business-standard.com/markets/news/baazar-style-tanks-5-down-32-in-5-days-board-meet-for-stock-split-eyed-127010100350_1.html",
-      "title": "Baazar Style tanks 5%, down 32% in 5 days; board meet for stock split eyed",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2027-01-01T07:14:52+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "c162a427c39a29e5",
-      "url": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html",
-      "title": "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2027-01-01T07:00:39+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "2e4c18278d145d6e",
-      "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
-      "title": "Supporting UTF-16/32 in ClickHouse",
+      "id": "f890295b995f3b42",
+      "url": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
+      "title": "A Hash Table for Data-Intensive Work",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "hp77-creator.github.io by hp77",
-      "published_at": "2027-01-01T06:57:35+00:00",
+      "author": "consurgent.net by ashtonsix",
+      "published_at": "2027-01-01T16:26:41+00:00",
       "topics": [
         "open-source",
         "python-devtools"
       ]
     },
     {
-      "id": "d2637ca91cbe4fff",
-      "url": "https://www.business-standard.com/markets/news/mofsl-groww-rally-up-to-49-in-two-months-trade-at-life-time-highs-127010100304_1.html",
-      "title": "MOFSL, Groww rally up to 49% in two months; trade at life-time highs",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2027-01-01T06:51:58+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3d88acb84bbb8444",
-      "url": "https://www.business-standard.com/markets/news/bajel-projects-shares-jump-over-15-on-350-crore-karnataka-order-127010100321_1.html",
-      "title": "Bajel Projects shares jump over 15% on ₹350 crore Karnataka order",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2027-01-01T06:50:27+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8b0f8a1be7424a47",
-      "url": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
-      "title": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
+      "id": "e589d4991207926b",
+      "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+      "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
       "source_id": "livemint-markets",
       "source_name": "Mint: markets",
       "author": null,
-      "published_at": "2027-01-01T06:47:55+00:00",
+      "published_at": "2027-01-01T16:08:07+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "5ccd6865d50f733d",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece",
-      "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
+      "id": "93ee6d62c32f9ab5",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
+      "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
       "source_id": "businessline-markets",
       "source_name": "BusinessLine: markets",
       "author": null,
-      "published_at": "2027-01-01T06:24:28+00:00",
+      "published_at": "2027-01-01T16:00:40+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "5484a9e52ef53c1c",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
-      "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+      "id": "0f5cb44e2129a3cf",
+      "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+      "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-01T15:52:24+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "f8b7466ec75125eb",
+      "url": "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece",
+      "title": "New year starts on lacklustre note for Sensex, Nifty",
+      "source_id": "businessline-markets",
+      "source_name": "BusinessLine: markets",
+      "author": null,
+      "published_at": "2027-01-01T15:47:37+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "3591278674d972ff",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
       "source_id": "et-markets",
       "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2027-01-01T06:13:51+00:00",
+      "published_at": "2027-01-01T15:14:25+00:00",
       "topics": [
         "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "c4076acb725d83bb",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
-      "title": "Why are Anthropic shares falling? 10 things investors need to know",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2027-01-01T05:56:56+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3aaee3eff243c7b1",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2027-01-01T05:50:00+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "8fae97a2f64f62a7",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "source_id": "federal-reserve",
-      "source_name": "Federal Reserve press releases",
-      "author": null,
-      "published_at": "2026-12-30T19:00:00+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "e693b410c8b8f6c8",
-      "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
-      "title": "Cookies refreshed: RFC 10025",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "daniel.haxx.se via ndr",
-      "published_at": "2027-01-01T00:34:36+00:00",
+      "id": "718b10187c81967e",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "kordlessagain",
+      "published_at": "2027-01-01T15:04:49+00:00",
       "topics": [
         "open-source",
-        "python-devtools"
+        "ai-ml"
       ]
     },
     {
-      "id": "57dd37371c9fb579",
-      "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
-      "title": "Meta: Should Lobsters allow LaTeX in comments?",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "by slightknack",
-      "published_at": "2026-12-31T23:56:15+00:00",
+      "id": "ed14fa62b4071a76",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-01T14:53:07+00:00",
       "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "7b33ebaee32ba2f6",
-      "url": "https://lwn.net/Articles/1107829/",
-      "title": "[$] Paperless-ngx: a document-management system",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-30T14:55:28+00:00",
-      "topics": [
-        "open-source"
+        "markets-india"
       ],
       "paywall": "metered"
     },
     {
-      "id": "3d4378717316a885",
-      "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
-      "title": "Animal Spirits: We’re Cooked",
-      "source_id": "wealth-common-sense",
-      "source_name": "A Wealth of Common Sense",
-      "author": "Ben Carlson",
-      "published_at": "2026-12-30T13:00:37+00:00",
-      "topics": [
-        "markets-us",
-        "personal-finance"
-      ]
-    },
-    {
-      "id": "748a9043f843f9fa",
-      "url": "https://abnormalreturns.com/2026/12/30/personal-finance-links-who-you-wish-you-were/",
-      "title": "Personal finance links: who you wish you were",
-      "source_id": "abnormal-returns",
-      "source_name": "Abnormal Returns",
-      "author": "abnormalreturns",
-      "published_at": "2026-12-30T12:15:08+00:00",
-      "topics": [
-        "markets-us"
-      ]
-    },
-    {
-      "id": "3f4d0c64bdc9f2ed",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
-      "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
+      "id": "e1a42a5ef2390ef9",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2026-12-31T20:01:51+00:00",
+      "published_at": "2027-01-01T13:44:33+00:00",
       "topics": [
         "markets-india"
-      ]
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "dbbd3c42aeea20ef",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2027-01-01T13:29:12+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
     }
   ],
   "long_reads": [
@@ -1525,32 +1571,32 @@
       "read_minutes": 67
     },
     {
-      "id": "2756244664318ebd",
-      "url": "https://scroll.in/article/1098121/side-quest-a-bollywood-film-sent-me-to-the-kitchen",
-      "title": "Side quest: A Bollywood film sent me to the kitchen",
+      "id": "c7b91899dba9f24b",
+      "url": "https://scroll.in/article/1098050/side-quest-in-search-of-fried-silkworms-across-nagaland-and-meghalaya",
+      "title": "Side quest: In search of fried silkworms, across Nagaland and Meghalaya",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2027-01-01T07:28:08+00:00",
+      "published_at": "2027-01-01T20:11:57+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "One of the most random things I did in 2026 was cooking a dish that I did not know even existed until actor Saif Ali Khan mentioned it on screen as his favourite dish.",
-      "read_minutes": 2
+      "opening_line": "Last January, I persuaded my parents to turn their trip to Nagaland into a little North East road trip, taking in Assam and Meghalaya along the way.",
+      "read_minutes": 1
     },
     {
-      "id": "b1a45dd66a2530bd",
-      "url": "https://scroll.in/article/1098048/side-quest-glued-to-the-life-of-birds-with-my-new-binoculars",
-      "title": "Side quest: Glued to the life of birds with my new binoculars",
+      "id": "b5044da0a5f5fd1c",
+      "url": "https://scroll.in/article/1098043/side-quest-seeking-kolkata-biryani-in-delhi-inspires-many-adventures",
+      "title": "Side quest: Seeking Kolkata biryani in Delhi inspires many adventures",
       "source_id": "scroll-books",
       "source_name": "Scroll: Books",
       "author": null,
-      "published_at": "2027-01-01T07:28:08+00:00",
+      "published_at": "2027-01-01T20:11:57+00:00",
       "topics": [
         "books-publishing"
       ],
-      "opening_line": "I have a new screen time to be concerned about. It’s not the one on my phone or laptop, it’s the one through my binoculars.",
-      "read_minutes": 1
+      "opening_line": "The breakthrough came a couple of years ago, when online food delivery services promised to bring food from other cities home.",
+      "read_minutes": 2
     },
     {
       "id": "cdcee964d1280027",
@@ -1621,6 +1667,44 @@
       "read_minutes": 4
     },
     {
+      "id": "34b8318e8488b65f",
+      "url": "https://www.hindustantimes.com/books/report-avakai-amaravati-festival-of-cinema-culture-literature-101798812364246.html",
+      "title": "Report: Avakai – Amaravati Festival of Cinema, Culture & Literature",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2027-01-01T14:06:03+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "The second edition of Avakai – Amaravati Festival of Cinema, Culture & Literature, held from December 17 to 19, 2026, at Vijayawada’s Ambedkar Kala Vedika, was a vibrant celebration of the rich literary, cinematic and cultural traditions of Andhra Pradesh.",
+      "read_minutes": 5
+    },
+    {
+      "id": "4770392997cff0fe",
+      "url": "https://indianexpress.com/article/books-and-literature/7-indian-origin-writers-books-essays-fiction-2027-11029481/",
+      "title": "A queer Hamlet, a modern witch-hunt: 7 books by Indian writers to read in 2027",
+      "source_id": "indian-express-books",
+      "source_name": "Indian Express: Books and literature",
+      "author": "Aishwarya Khosla",
+      "published_at": "2027-01-01T12:31:38+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
+      "id": "48207942776b759e",
+      "url": "https://www.hindustantimes.com/books/ht-editors-pick-their-best-reads-of-2026-101798803402902.html",
+      "title": "HT Editors pick their best reads of 2026",
+      "source_id": "hindustan-times-books",
+      "source_name": "Hindustan Times: Books",
+      "author": null,
+      "published_at": "2027-01-01T11:36:42+00:00",
+      "topics": [
+        "books-publishing"
+      ]
+    },
+    {
       "id": "17684233fb2b85db",
       "url": "https://kitaab.org/2026/12/29/essay-an-egyptian-moment/",
       "title": "Essay: An Egyptian Moment",
@@ -1633,44 +1717,6 @@
       ],
       "opening_line": "In this personal essay + prose poetry, Cécile Rischmann shares an unexpected experience of trying to write a dance sequence for her novel and discovering a new inspiration.",
       "read_minutes": 2
-    },
-    {
-      "id": "5205bd64dc1b6a22",
-      "url": "https://www.hindustantimes.com/books/book-to-screen-pride-and-prejudice-101798728741660.html",
-      "title": "Book to Screen: Pride and Prejudice",
-      "source_id": "hindustan-times-books",
-      "source_name": "Hindustan Times: Books",
-      "author": null,
-      "published_at": "2026-12-31T14:52:21+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "It is a truth universally acknowledged that adapting classics can be tricky.",
-      "read_minutes": 7
-    },
-    {
-      "id": "f5357558392588e8",
-      "url": "https://indianexpress.com/article/books-and-literature/from-the-furphy-to-the-goncourt-major-literary-ai-scandals-plagued-2026-11028614/",
-      "title": "From the Furphy to the Goncourt: Major literary AI scandals plagued 2026",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Aishwarya Khosla",
-      "published_at": "2026-12-31T14:09:17+00:00",
-      "topics": [
-        "books-publishing"
-      ]
-    },
-    {
-      "id": "860f3b8178cc7fcb",
-      "url": "https://indianexpress.com/article/books-and-literature/alexander-ramachandra-guha-10-books-books-2026-11028282/",
-      "title": "From Alexander to Ramachandra Guha: 10 books that stood out in 2026",
-      "source_id": "indian-express-books",
-      "source_name": "Indian Express: Books and literature",
-      "author": "Akriti Rana, Nimish Dubey",
-      "published_at": "2026-12-31T10:26:35+00:00",
-      "topics": [
-        "books-publishing"
-      ]
     }
   ],
   "papers": [
@@ -1828,5 +1874,7 @@
     }
   ],
   "source_count": 102,
-  "failing_sources": []
+  "failing_sources": [
+    "indian-book-club"
+  ]
 }
