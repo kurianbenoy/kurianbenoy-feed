@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-01T20:14:02+00:00",
+  "generated_at": "2027-01-02T06:58:51+00:00",
   "following": [
+    {
+      "id": "ea31ef27a417dbe0",
+      "url": "https://behindthefeature.substack.com/p/3000-crore-to-550-crore-the-brand",
+      "title": "₹3,000 crore to ₹550 crore: the brand that didn’t do much wrong",
+      "source_id": "gtm-files",
+      "source_name": "The GTM Files (Deeksha Anand)",
+      "author": "Deeksha Anand",
+      "published_at": "2027-01-02T03:30:36+00:00",
+      "topics": [],
+      "opening_line": "Wishing you a year full of good health, real happiness, and moments that make you pause and smile.",
+      "read_minutes": 14,
+      "paywall": "metered"
+    },
     {
       "id": "2690263ecccc6da6",
       "url": "https://nehasharma.dev/posts/2026-wrap-up",
@@ -1034,20 +1047,36 @@
       "published_at": "2026-11-07T03:31:32+00:00",
       "topics": [],
       "paywall": "metered"
-    },
-    {
-      "id": "558d7b5908502432",
-      "url": "https://thefilteredfeed.substack.com/p/i-gave-ai-full-agency-over-my-europe",
-      "title": "i gave ai full agency over my europe trip. here’s everything it did",
-      "source_id": "sneha-still-thinking",
-      "source_name": "i'm still thinking about this (Sneha)",
-      "author": "Sneha",
-      "published_at": "2026-11-03T06:02:55+00:00",
-      "topics": [],
-      "paywall": "metered"
     }
   ],
   "new": [
+    {
+      "id": "48c651256a39aa02",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison's Weblog",
+      "author": "Simon Willison",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "topics": [
+        "ai-ml",
+        "python-devtools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "dac0e776505bc776",
+      "url": "https://awealthofcommonsense.com/2027/01/the-math-of-paying-off-your-debt-vs-investing-in-stocks/",
+      "title": "The Math of Paying Off Your Debt vs. Investing in Stocks",
+      "source_id": "wealth-common-sense",
+      "source_name": "A Wealth of Common Sense",
+      "author": "Ben Carlson",
+      "published_at": "2027-01-01T20:22:18+00:00",
+      "topics": [
+        "markets-us",
+        "personal-finance"
+      ]
+    },
     {
       "id": "9ee1f151064623e1",
       "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -1077,20 +1106,6 @@
       ]
     },
     {
-      "id": "c63b89b5cd01be89",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "title": "Grok 5 and River-1-Base",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison's Weblog",
-      "author": "Simon Willison",
-      "published_at": "2026-12-31T23:33:36+00:00",
-      "topics": [
-        "ai-ml",
-        "python-devtools",
-        "open-source"
-      ]
-    },
-    {
       "id": "1a2d7126a2916d4f",
       "url": "https://lwn.net/Articles/1117214/",
       "title": "Security updates for Friday",
@@ -1104,39 +1119,133 @@
       "paywall": "metered"
     },
     {
-      "id": "a604f93b21a2074a",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
-      "title": "Conviction by the Special Court in the prosecution cases",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
+      "id": "db8b63c625b1aa1e",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2027-01-01T20:11:57+00:00",
+      "published_at": "2027-01-02T06:30:06+00:00",
       "topics": [
         "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "9f4493f40692b039",
+      "url": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+      "title": "a busy three months",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "bal-e.org via fanf",
+      "published_at": "2027-01-02T06:25:11+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "c25c3c7841c57cc7",
-      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
-      "title": "Removal of Additional Disclosure Framework",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
+      "id": "4407e5714b900e0f",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+      "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
       "author": null,
-      "published_at": "2027-01-01T20:11:57+00:00",
+      "published_at": "2027-01-02T06:21:20+00:00",
       "topics": [
         "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "37115beda1c37d90",
+      "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+      "title": "IPO Outlook 2027: 141 IPOs raised ₹1.98 lakh cr in 2026, will India's record run continue? PhonePe, Razorpay in focus",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-02T06:11:08+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a08e41364d897399",
+      "url": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html",
+      "title": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-02T05:49:38+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "5f94b3898e71ac54",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+      "title": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+      "source_id": "et-markets",
+      "source_name": "Economic Times: markets",
+      "author": null,
+      "published_at": "2027-01-02T05:22:46+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "53222349306e5f3c",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-jump-8-as-us-israel-strikes-on-iran-raise-supply-concerns-127010200160_1.html",
+      "title": "Oil prices jump 8% as US-Israel strikes on Iran raise supply concerns",
+      "source_id": "bs-markets",
+      "source_name": "Business Standard: markets",
+      "author": null,
+      "published_at": "2027-01-02T04:58:25+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "87b09098d16634d6",
+      "url": "https://www.livemint.com/market/stock-market-news/2027-market-outlook-sahi-s-gaurav-arora-on-top-investment-themes-hidden-opportunities-and-sectors-to-watch-on-dstreet-11798862702447.html",
+      "title": "2027 Market Outlook: SAHI’s Gaurav Arora on top investment themes, hidden opportunities and sectors to watch on D-Street",
+      "source_id": "livemint-markets",
+      "source_name": "Mint: markets",
+      "author": null,
+      "published_at": "2027-01-02T04:48:28+00:00",
+      "topics": [
+        "markets-india"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "4dd7ed700a563401",
+      "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+      "title": "meta: Add a neutral \"I disagree\" flag",
+      "source_id": "lobsters",
+      "source_name": "Lobsters",
+      "author": "by joshka",
+      "published_at": "2027-01-02T03:37:00+00:00",
+      "topics": [
+        "open-source",
+        "python-devtools"
       ]
     },
     {
-      "id": "3131114b7645f9a0",
-      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
-      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
-      "source_id": "sebi",
-      "source_name": "SEBI updates",
-      "author": null,
-      "published_at": "2027-01-01T20:11:57+00:00",
+      "id": "933b2206923fe266",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "title": "Stewart Brand has died",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "loganfrederick",
+      "published_at": "2027-01-02T02:42:33+00:00",
       "topics": [
-        "markets-india"
+        "open-source",
+        "ai-ml"
       ]
     },
     {
@@ -1188,26 +1297,13 @@
       ]
     },
     {
-      "id": "27309b4e658de7b6",
-      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "title": "Lisp interpreter in SQL",
+      "id": "7bfd8bb3d69d9466",
+      "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+      "title": "The synthesis of algorithmic systems (1966)",
       "source_id": "lobsters",
       "source_name": "Lobsters",
-      "author": "explainextended.com via squadette",
-      "published_at": "2027-01-01T18:54:41+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "665d04f26c8f2cb5",
-      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
-      "title": "Doing more with less in the age of AI",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "paulox.net by pauloxnet",
-      "published_at": "2027-01-01T18:20:05+00:00",
+      "author": "dl.acm.org via ontouchstart",
+      "published_at": "2027-01-02T00:23:53+00:00",
       "topics": [
         "open-source",
         "python-devtools"
@@ -1223,6 +1319,68 @@
       "published_at": "2026-12-31T15:47:13+00:00",
       "topics": [
         "markets-us"
+      ]
+    },
+    {
+      "id": "28c642d6e4e645bc",
+      "url": "https://lwn.net/Articles/1117144/",
+      "title": "Niri 26.12 released",
+      "source_id": "lwn",
+      "source_name": "LWN.net headlines",
+      "author": "jzb",
+      "published_at": "2026-12-31T14:17:58+00:00",
+      "topics": [
+        "open-source"
+      ],
+      "paywall": "metered"
+    },
+    {
+      "id": "a604f93b21a2074a",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "c25c3c7841c57cc7",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "title": "Removal of Additional Disclosure Framework",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "3131114b7645f9a0",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "source_id": "sebi",
+      "source_name": "SEBI updates",
+      "author": null,
+      "published_at": "2027-01-01T20:11:57+00:00",
+      "topics": [
+        "markets-india"
+      ]
+    },
+    {
+      "id": "a96bccb46a8cb911",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "source_id": "hacker-news-300",
+      "source_name": "Hacker News (300+ points)",
+      "author": "smsm42",
+      "published_at": "2027-01-01T18:48:35+00:00",
+      "topics": [
+        "open-source",
+        "ai-ml"
       ]
     },
     {
@@ -1252,19 +1410,6 @@
       "paywall": "metered"
     },
     {
-      "id": "196cb18518e5ed63",
-      "url": "https://www.business-standard.com/markets/news/mcx-to-launch-crude-oil-lite-futures-for-smaller-businesses-on-jan-18-127010100898_1.html",
-      "title": "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18",
-      "source_id": "bs-markets",
-      "source_name": "Business Standard: markets",
-      "author": null,
-      "published_at": "2027-01-01T17:24:24+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
       "id": "29aa5e7b0eebfd42",
       "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
       "title": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
@@ -1274,19 +1419,6 @@
       "published_at": "2027-01-01T17:22:33+00:00",
       "topics": [
         "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "28c642d6e4e645bc",
-      "url": "https://lwn.net/Articles/1117144/",
-      "title": "Niri 26.12 released",
-      "source_id": "lwn",
-      "source_name": "LWN.net headlines",
-      "author": "jzb",
-      "published_at": "2026-12-31T14:17:58+00:00",
-      "topics": [
-        "open-source"
       ],
       "paywall": "metered"
     },
@@ -1302,136 +1434,6 @@
         "open-source",
         "ai-ml"
       ]
-    },
-    {
-      "id": "f890295b995f3b42",
-      "url": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
-      "title": "A Hash Table for Data-Intensive Work",
-      "source_id": "lobsters",
-      "source_name": "Lobsters",
-      "author": "consurgent.net by ashtonsix",
-      "published_at": "2027-01-01T16:26:41+00:00",
-      "topics": [
-        "open-source",
-        "python-devtools"
-      ]
-    },
-    {
-      "id": "e589d4991207926b",
-      "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
-      "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2027-01-01T16:08:07+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "93ee6d62c32f9ab5",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
-      "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2027-01-01T16:00:40+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "0f5cb44e2129a3cf",
-      "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
-      "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2027-01-01T15:52:24+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "f8b7466ec75125eb",
-      "url": "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece",
-      "title": "New year starts on lacklustre note for Sensex, Nifty",
-      "source_id": "businessline-markets",
-      "source_name": "BusinessLine: markets",
-      "author": null,
-      "published_at": "2027-01-01T15:47:37+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "3591278674d972ff",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
-      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2027-01-01T15:14:25+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "718b10187c81967e",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "source_id": "hacker-news-300",
-      "source_name": "Hacker News (300+ points)",
-      "author": "kordlessagain",
-      "published_at": "2027-01-01T15:04:49+00:00",
-      "topics": [
-        "open-source",
-        "ai-ml"
-      ]
-    },
-    {
-      "id": "ed14fa62b4071a76",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
-      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
-      "source_id": "livemint-markets",
-      "source_name": "Mint: markets",
-      "author": null,
-      "published_at": "2027-01-01T14:53:07+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "e1a42a5ef2390ef9",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
-      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2027-01-01T13:44:33+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
-    },
-    {
-      "id": "dbbd3c42aeea20ef",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
-      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
-      "source_id": "et-markets",
-      "source_name": "Economic Times: markets",
-      "author": null,
-      "published_at": "2027-01-01T13:29:12+00:00",
-      "topics": [
-        "markets-india"
-      ],
-      "paywall": "metered"
     }
   ],
   "long_reads": [
@@ -1557,6 +1559,62 @@
   ],
   "books": [
     {
+      "id": "ddd520f0b7a21cfc",
+      "url": "https://jankipul.com/autobiographical-notes-of-mrinal-pande-8.html",
+      "title": "मृणाल पाण्डे की आत्मकहानी- 8: इलाहाबाद में दिद्दी और बाबू",
+      "source_id": "jankipul",
+      "source_name": "Jankipul (Hindi)",
+      "author": "Prabhat Ranjan",
+      "published_at": "2027-01-02T05:22:06+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "प्रसिद्ध लेखिका-पत्रकार मृणाल पाण्डे की आत्मकहानी के आठवें खंड में पढ़िए, इलाहाबाद का परिवेश, शिवानी का बढ़ता लेखकीय कद, मृणाल जी की शिक्षा दीक्षा सबके बड़े रोचक वृतांत हैं, और मार्मिक भी। आइये पढ़ते हैं- मॉडरेटर",
+      "read_minutes": 5
+    },
+    {
+      "id": "539b3697c9ecbfac",
+      "url": "https://scroll.in/article/1097922/freebies-for-india-inc-have-led-to-gravity-defying-wealth-accumulation-at-the-top",
+      "title": "‘Freebies’ for India Inc have led to gravity-defying wealth accumulation at the top",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2027-01-02T06:56:29+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "A recent report by S&P Global India Top 200: How To Spend It, analysing 194 companies across 18 sectors, says that their profits are soaring and they are flushed with money, that the next big challenge India Inc faces is, as the title of the report says, “How to spend it”.",
+      "read_minutes": 4
+    },
+    {
+      "id": "a6477cabe9868379",
+      "url": "https://scroll.in/article/1097885/hello-2027-six-new-nonfiction-titles-to-reaffirm-faith-in-the-diversity-of-the-indian-republic",
+      "title": "Hello 2027: Six new nonfiction titles to reaffirm faith in the diversity of the Indian republic",
+      "source_id": "scroll-books",
+      "source_name": "Scroll: Books",
+      "author": null,
+      "published_at": "2027-01-02T06:56:29+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "All information sourced from publishers.",
+      "read_minutes": 7
+    },
+    {
+      "id": "1565b9700c28ff14",
+      "url": "https://kitaab.org/2027/01/02/short-story-the-killing-of-a-corpse/",
+      "title": "Short Story: The Killing of a Corpse",
+      "source_id": "kitaab",
+      "source_name": "Kitaab",
+      "author": "Editor_Kitaab",
+      "published_at": "2027-01-02T06:43:42+00:00",
+      "topics": [
+        "books-publishing"
+      ],
+      "opening_line": "In this short story, Shaheer Pulikkal translates one of his own stories, originally written in Malayalam as शवहत्य (Śavahatya), a haunting tale of life and redemption.",
+      "read_minutes": 8
+    },
+    {
       "id": "4332db6c232c4a24",
       "url": "https://samalochan.com/top-15-books-in-world-literature-in-2026/",
       "title": "विश्व साहित्य से 2026 की 15 महत्त्वपूर्ण पुस्तकें : त्रिभुवन",
@@ -1569,34 +1627,6 @@
       ],
       "opening_line": "Home » विश्व साहित्य से 2026 की 15 महत्त्वपूर्ण पुस्तकें : त्रिभुवन",
       "read_minutes": 67
-    },
-    {
-      "id": "c7b91899dba9f24b",
-      "url": "https://scroll.in/article/1098050/side-quest-in-search-of-fried-silkworms-across-nagaland-and-meghalaya",
-      "title": "Side quest: In search of fried silkworms, across Nagaland and Meghalaya",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2027-01-01T20:11:57+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "Last January, I persuaded my parents to turn their trip to Nagaland into a little North East road trip, taking in Assam and Meghalaya along the way.",
-      "read_minutes": 1
-    },
-    {
-      "id": "b5044da0a5f5fd1c",
-      "url": "https://scroll.in/article/1098043/side-quest-seeking-kolkata-biryani-in-delhi-inspires-many-adventures",
-      "title": "Side quest: Seeking Kolkata biryani in Delhi inspires many adventures",
-      "source_id": "scroll-books",
-      "source_name": "Scroll: Books",
-      "author": null,
-      "published_at": "2027-01-01T20:11:57+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "The breakthrough came a couple of years ago, when online food delivery services promised to bring food from other cities home.",
-      "read_minutes": 2
     },
     {
       "id": "cdcee964d1280027",
@@ -1653,20 +1683,6 @@
       "paywall": "metered"
     },
     {
-      "id": "7be4b242b2814a48",
-      "url": "https://jankipul.com/a-review-of-ashok-kumar-pandeys-book.html",
-      "title": "क्या गांधी भगत सिंह को बचा सकते थे?",
-      "source_id": "jankipul",
-      "source_name": "Jankipul (Hindi)",
-      "author": "Prabhat Ranjan",
-      "published_at": "2026-12-29T03:03:18+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "बहुत दिनों बाद किसी किताब की समीक्षा लिखी है। किताब है अशोक कुमार पाण्डेय की ‘हिंसा अहिंसा और भगत सिंह’। पढ़कर बताइएगा- प्रभात रंजन",
-      "read_minutes": 4
-    },
-    {
       "id": "34b8318e8488b65f",
       "url": "https://www.hindustantimes.com/books/report-avakai-amaravati-festival-of-cinema-culture-literature-101798812364246.html",
       "title": "Report: Avakai – Amaravati Festival of Cinema, Culture & Literature",
@@ -1703,20 +1719,6 @@
       "topics": [
         "books-publishing"
       ]
-    },
-    {
-      "id": "17684233fb2b85db",
-      "url": "https://kitaab.org/2026/12/29/essay-an-egyptian-moment/",
-      "title": "Essay: An Egyptian Moment",
-      "source_id": "kitaab",
-      "source_name": "Kitaab",
-      "author": "Editor_Kitaab",
-      "published_at": "2026-12-29T13:38:05+00:00",
-      "topics": [
-        "books-publishing"
-      ],
-      "opening_line": "In this personal essay + prose poetry, Cécile Rischmann shares an unexpected experience of trying to write a dance sequence for her novel and discovering a new inspiration.",
-      "read_minutes": 2
     }
   ],
   "papers": [
@@ -1875,6 +1877,7 @@
   ],
   "source_count": 102,
   "failing_sources": [
+    "rbi-press",
     "indian-book-club"
   ]
 }
